@@ -1,0 +1,21 @@
+# vim: set filetype=conf
+
+# Html
+
+*.html
+
+# Tags
+
+doc/tags
+
+# Unison backup
+
+.unison
+
+# Greniers
+
+autoload/wheel/Grenier
+doc/Grenier
+
+tags
+Grenier

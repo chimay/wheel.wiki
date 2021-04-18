@@ -1,1 +1,3 @@
-Welcome to the wheel wiki!
+<!-- vim: set filetype=markdown: -->
+
+[[examples]]
