@@ -1,13 +1,11 @@
 <!-- vim: set filetype=markdown: -->
 
-# Examples
-
-## Display some locations in tabs
+# Display some locations in tabs
 
 Just press `<M-w><space>` to launch the location navigator, select the
 locations you want and press `t`
 
-## Display matching files in splits
+# Display matching files in splits
 
 - `<M-w><space>` to launch the location navigator
 - `i` to go to insert mode
@@ -17,7 +15,7 @@ locations you want and press `t`
 - `*` to select all the visible (filtered) locations
 - `v` to open all selected locations in vertical splits
 
-## Add a tab with a similar file
+# Add a tab with a similar file
 
 - press `<M-w>W` to launch the tabs & windows organizer
 - copy the line with the tab you want to duplicate
@@ -28,7 +26,7 @@ locations you want and press `t`
   + you can even use `<C-x><C-f>` to use vim file completion
 - apply your changes with `:write`
 
-## Search and replace
+# Search and replace
 
 Let's say you want to refactory some shell scripts, and replace
 `old_var_name` by `new_var_name`.
