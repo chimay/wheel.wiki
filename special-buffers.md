@@ -132,7 +132,8 @@ Available on most special buffers.
 # Layer stack
 
 Each time you launch a wheel function involving a special buffer, a new
-associated layer is added to a stack local to the buffer. You can :
+associated layer is added to a stack local to the buffer. You can see it
+as a kind of special buffer history. You can :
 
 - go back to the previous layer (and associated wheel function) by pressing `H`
 - go forward to the next layer by pressing `L`
@@ -145,10 +146,15 @@ The maximum size of the layer stack is determined by `g:wheel_config.maxim.layer
 Wheel manages a special buffers stack. You can :
 
 - Save your current special buffer with `<M-w><Tab>`
+  + A new special buffer will be the default one for the wheel functions
 - Cycle the special buffers with `<M-w>@` (left) or `<M-w><M-@>` (right)
 - Remove the current special buffer with `<M-w><Backspace>`
+  + It is removed from the stack and wiped from vim buffers
 
-This way, you can save a special buffer in case you need it later.
+So, there are two stack levels :
+
+- a layer stack in each special buffer
+- a bufer stack
 
 # Menu buffers
 
