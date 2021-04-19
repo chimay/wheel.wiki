@@ -1,5 +1,7 @@
 <!-- vim: set filetype=markdown: -->
 
+# Introduction
+
 Special buffers allow you to perform Wheel operations intuitively, using
 full power of your editor : search, yank, paste, completion, and so on.
 
@@ -18,14 +20,18 @@ The available actions depend on the buffer type :
   + Be sure you know what you’re doing
 - Reorganize tabs and windows
 
-# Wrapping up things
+Mandala~
+
+A mandala is a synonym for a wheel special buffer.
+
+Wrapping up things~
 
 In normal mode, the keys `j`/`k` and `<up>`/`<down>` wrap the buffer :
 
 - If on the first line, `k` or `<up>` will go to the last line
 - If on the last line, `j` or `<down>` will go to the first line
 
-# Filtering
+Filtering~
 
 In most special buffers, the first line is left empty : it is used as
 an input line to filter the buffer. You can go to insert mode and filter
@@ -43,7 +49,7 @@ display lines containing `one` or `two`.
 A bang "!" beginning a filtering word is a logical not : all lines matching
 this word will be removed from the buffer.
 
-# Input history
+Input history~
 
 An input history is available in insert mode. You can insert the
 previous/next input with `<Up>`/`<Down>` or `<M-p>`/`<M-n>`.
@@ -52,14 +58,14 @@ The keys `<PageUp>`/`PageDown` or `<M-r>`/`<M-s>` will insert the
 previous/next input matching the beginning of the inserted line, until
 the cursor.
 
-# Action
+Action~
 
 The main keys are :
 
 - `<enter>` : trigger the default action, close the special buffer
 - `g<enter>` : trigger the default action, leave the special buffer opened
 
-# Select entries
+Select entries~
 
 Some special buffers will act on selected entries. You can hit :
 
@@ -68,7 +74,7 @@ Some special buffers will act on selected entries. You can hit :
 - `*` to select all visible lines
 - `|` to clear the selection of all visible lines
 
-# Reload
+Reload~
 
 Press `r` and the special buffer will reload its content.
 
@@ -83,7 +89,9 @@ associated layer is added to a stack local to the buffer. You can :
 - go forward to the next layer by pressing `L`
 - destroy current layer and go back to the previous one by pressing `<backspace>`
 
-# Special buffers stack
+The maximum size of the layer stack is determined by `g:wheel_config.maxim.layers`
+
+# Buffers stack
 
 Wheel manages a special buffers stack. You can :
 
@@ -92,3 +100,330 @@ Wheel manages a special buffers stack. You can :
 - Remove the current special buffer with `<M-w><Backspace>`
 
 This way, you can save a special buffer in case you need it later.
+
+# Menu buffers
+
+Each menu has its own dedicated special buffer. You can filter the menu
+lines by entering words in insert mode.
+
+Action~
+
+In menu buffers, `<tab>` is a synonym for `<enter>` : trigger action.
+
+Since there is no need to select multiple elements, `<space>` is a
+shortcut for `g<enter>` : launch action and leave the menu opened.
+
+Main menu~
+
+The main menu is triggered with `<M-w>m` by default. From there, you
+can launch the action you want by pressing `<enter>` on its line. Same
+thing for `g<enter>`, but it will leave the special buffer opened.
+
+The available actions are grouped by themes and folded. Just open a fold to
+access its content.
+
+Meta menu~
+
+Press `<M-w>=` to open the meta menu : each line in this buffer will
+launch a sub-menu. Each sub-menu holds the actions of the same category :
+
+- Add a new element to the wheel
+- Rename an element
+- Delete an element
+- Alternate last two elements
+- Display elements in tabs
+- Display elements in windows
+- Display elements in tabs & windows
+- Reorganize elements
+- Navigation
+- Search in files
+- Run a command and collect its output
+- Paste from yank wheel
+
+In these sub-menus, you can use the keys :
+
+- `<enter>`             : launch the action on the cursor line
+- `g<enter>`, `<space>`   : launch action and leave the menu opened
+- `<backspace>`         : leads you back to the meta menu
+
+# Context menus
+
+Some special buffers have context menu support. In that case, pressing
+`<tab>` will open a menu where you can choose the action you want to
+apply to the selected or cursor line(s).
+
+If you change your mind and wish to come back, just press `<backspace>`.
+
+# Navigation buffers
+
+The navigation buffers allow you to quickly switch to a Wheel location
+by pressing `<enter>` on the matching line. The buffer will be opened
+in previous used window. You can also use the keys :
+
+- `t` : open buffer in a new tab
+- `s` : open buffer in a new split
+- `v` : open buffer in a new vsplit
+- `S` : open buffer in a new split with golden ratio
+- `V` : open buffer in a new vsplit with golden ratio
+
+Same keys as above, but leave the navigation buffer opened :
+
+- `g<enter>` : same as `<enter>`
+- `gt` : same as `t`
+- `gs` : same as `s`
+- `gv` : same as `v`
+- `gS` : same as `S`
+- `gV` : same as `V`
+
+The navigation buffers also have context menus support.
+See |wheel-special-buffers-context|.
+
+Mappings~
+
+The default mappings launching navigation buffers are :
+
+- `<M-w><Space>`   : switch to location
+- `<M-w><C-space>` : switch to current location of the chosen circle
+- `<M-w><S-space>` : switch to current location of the chosen torus
+- `<M-w>x`         : index of toruses > circles > locations
+- `<M-w><C-x>`     : index of toruses > circles
+- `<M-w><M-x>`     : index with folds (see below)
+- `<M-w><M-b>`     : switch to buffer (opened file)
+- `<M-w><M-w>`     : switch to tab & window (tree fold mode)
+- `<M-w><C-w>`     : switch to tab & window (plain mode)
+- `<M-w><M-s>`     : occur in current file
+- `<M-w><M-g>`     : grep in circle files
+- `<M-w><M-o>`     : outline headers in circle files
+- `<M-w><M-t>`     : tags
+- `<M-w><M-m>`     : most recently used files not found in wheel (mru)
+- `<M-w><M-l>`     : search files with `locate`
+- `<M-w><M-f>`     : search files with `find` in async mode
+
+Menus~
+
+The navigation buffers can also be launched from the main & meta menus.
+
+Folding~
+
+The map `<M-w><M-x>` opens a dedicated buffer where folds are used to
+reflect the tree structure of the Wheel : toruses, circles and locations.
+
+Filtering in that buffer will keep surrounding folds ; only non mathing
+empty folds will be removed.
+
+Selection~
+
+Pressing `<Space>` will toggle the selection of the current line. If a
+line is selected, it will begin with an asterisk. You can then open all
+selected files in tabs, splits or vertical splits.
+
+# Reordering buffers
+
+The reordering buffers allow you to quickly reorder Wheel elements by
+reordering the buffer lines. You can use yank/delete/paste operations to
+perform the reordering, or sort them with |:sort|.
+
+Please yank/delete entire lines, or your data could loose their integrity.
+
+To validate your change, simply |:write| the buffer.
+
+The number of lines will be checked and, if there is missing or excedent
+lines, Wheel will refuse to apply your change.
+
+Mappings~
+
+The default mappings launching reordering buffers are :
+
+- `<M-w>o`     : reorder locations
+- `<M-w><C-o>` : reorder circles
+- `<M-w>O`     : reorder toruses
+
+Menus~
+
+The reordering buffers can also be launched from the main & meta menus.
+
+Pressed the wrong button ?~
+
+If something goes wrong, you can quit the buffer and re-read the wheel
+variables with `<M-w>r`.
+
+# Reorganizing buffers
+
+The reorganizing buffer allows you to quickly reorganize the Wheel
+elements. All elements of the wheel are represented, and folds are used
+to reflect the tree structure of the Wheel :
+
+- torus names
+- circle names
+- locations (the dictionary lines)
+
+You can :
+
+- copy or move elements by copying or moving the buffer lines
+  + copy or move a location to another circle
+  + copy or move a circle to another torus
+  + reordering elements (but without check)
+- rename elements
+- change line or column of a location
+
+Please move or copy entire lines, or your data could loose their
+integrity. Be aware that removing a line will remove the corresponding
+element from the wheel.
+
+To validate your change, simply |:write| the buffer.
+
+Mappings~
+
+The default mapping is `<M-w><M-r>`.
+
+Menus~
+
+The reorganizing buffer can also be launched from the main & meta menus.
+
+Pressed the wrong button ?~
+
+If something goes wrong, you can quit the buffer and re-read the wheel
+variables with `<M-w>r`.
+
+# Reorganize tabs and windows
+
+In this buffer, you can :
+
+- add new tabs
+- add files in new windows
+  + the split will be horizontal or vertical, depending
+    on the aspect ratio of the preceding window
+- move, copy or delete tabs
+- move, copy or delete windows
+
+To validate your change, simply |:write| the buffer.
+
+Mappings~
+
+The default mapping is `<M-w>W`.
+
+Menus~
+
+This buffer can also be launched from the main & meta menus.
+
+From context menu~
+
+This buffer can also be launched from the context menu of a tabs & windows
+navigation buffer.
+
+# Grep buffer
+
+The default mapping is `<M-w><M-g>`.
+
+The navigation mappings are the same as usual : activate a buffer line
+will open the right file at the right place.
+
+Context menu~
+
+The context menu contains :
+
+- the usual navigation functionalities
+- an edit mode
+- a quickfix window opener
+
+The edit mode will save your search and open a new buffer where you can
+edit the grep lines. If you write this buffer, the plugin will propagate
+your changes to the grepped file(s). There are some limitations, however :
+
+- you cannot add or remove entire lines
+- if you exchange or shuffle lines, they will be exchanged or shuffled in your
+  files too, which can lead to an undesired mess.
+
+Note that :
+
+- the plugin will not write the grepped files for you.
+- you can of course undo the changes you made if you are not happy with it
+
+Anyway, it's always a good thing to do a backup of your files first,
+or even better, to work within a VCS repository, like git.
+
+Outline~
+
+The default mapping is `<M-w><M-o>`.
+
+An outline buffer is a grep buffer where all your headers are displayed. You
+can choose between the following header formats :
+
+- vim folds
+- markdown
+- org mode
+- vimwiki
+
+# Find buffer
+
+Search files with find.
+
+It runs in async mode. You can stop the process by using `<c-s>` in the
+special buffer.
+
+# Yank buffer
+
+As usual, you can filter the elements in insert mode.
+The available local maps are :
+
+ - `<enter>` : paste a yank after cursor
+ - `g<enter>` : paste a yank after cursor, leave yank wheel opened
+ - `p` : paste a yank after cursor, leave yank wheel opened
+ - `P` : paste a yank before cursor, leave yank wheel opened
+
+List mode~
+
+The yank wheel buffer in list mode is launched by `<M-w>y`.
+
+Each line of the special buffer is one of your yanks, represented as a
+list, one element per line.
+
+Plain mode~
+
+The yank wheel buffer in plain mode is launched by `<M-w>p`.
+
+All your yanks are concatenated and displayed in the special buffer.
+
+In normal mode, the paste is done linewise or characterwise, depending
+on the mapping used :
+
+ - `p` : paste a yank linewise after cursor, leave yank wheel opened
+ - `P` : paste a yank linewise before cursor, leave yank wheel opened
+ - `gp` : paste a yank characterwise after cursor, leave yank wheel opened
+ - `gP` : paste a yank characterwise before cursor, leave yank wheel opened
+
+Visual mode~
+
+You can also go to visual mode and paste your selection. The paste is
+done characterwise.
+
+Menus~
+
+The yank wheel buffers can also be launched from the main & meta menus.
+
+# Batch buffer
+
+See |wheel-batch-command|.
+
+# Command output buffer
+
+You can execute an ex or shell command and display the output in a wheel
+special buffer. Shell commands must be prefixed by a `!`.
+
+Default mapping : `<M-w>:`
+
+Examples :
+
+- `<M-w>:<plug>(wheel-`
+- `<M-w>:<M-w>`
+- `<M-w>:!ls -l % #`
+
+Async mode~
+
+You can run a shell command in async mode and display the output in a
+special buffer.
+
+Default mapping : `<M-w>&`
+
+You can stop the process by using `<c-s>` in the special buffer.
+
