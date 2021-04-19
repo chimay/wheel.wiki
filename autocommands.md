@@ -8,7 +8,7 @@ To enable autoread, you need to add an autocommand on vim enter :
     autocmd VimEnter * call wheel#void#init()
 ```
 
-Auto write
+# Auto write
 
 To enable autowrite, you need to add an autocommand on vim leave :
 
@@ -16,7 +16,7 @@ To enable autowrite, you need to add an autocommand on vim leave :
     autocmd VimLeave * call wheel#void#exit()
 ```
 
-After jump
+# After jump
 
 The user autocommands `WheelAfterJump` are executed at the end of each
 navigation operation in the Wheel ; basically, each time you jump to
@@ -28,7 +28,7 @@ This example fold everything except the cursor line :
     autocmd User WheelAfterJump norm zMzx
 ```
 
-Auto follow
+# Auto follow
 
 If you wish the wheel to auto-follow the buffers you enter, you can add
 this autocommand :
