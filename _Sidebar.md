@@ -2,4 +2,6 @@
 
 [[examples]]
 
+[[bindings]]
+
 [[special-buffers]]
