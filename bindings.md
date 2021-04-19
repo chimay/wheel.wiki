@@ -27,10 +27,10 @@ looking for ideas of non-prefix mappings.
 Prefix for mappings of level 0, 1, 2 :
 
 ```
- let g:wheel_config.prefix = '[M-w]'
+ let g:wheel_config.prefix = '<M-w>'
  ```
 
-It's `[M-w]` by default.
+It's `<M-w>` by default.
 
 In the following discussion, I assume that you have kept the default
 prefix.
@@ -40,15 +40,15 @@ prefix.
 Most mappings respect the following convention :
 
 - prefix + `letter`     : location operation
-- prefix + `[C-letter]` : circle operation
-- prefix + `[S-letter]` : torus operation
-- prefix + `[M-letter]` : alternative operation
+- prefix + `<C-letter>` : circle operation
+- prefix + `<S-letter>` : torus operation
+- prefix + `<M-letter>` : alternative operation
 
 # Level 0
 
 ## Menus
 
-The most important mapping is `[M-w]m` : it launches a menu in a
+The most important mapping is `<M-w>m` : it launches a menu in a
 special buffer, and from there you can trigger all sort of actions on
 the Wheel. See |wheel-special-buffers-menu| for more information.
 
