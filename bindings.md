@@ -1,0 +1,439 @@
+<!-- vim: set filetype=markdown: -->
+
+# Levels
+
+The mappings are organized in levels :
+
+- Level 0  : basic
+- Level 1  : common
+- Level 2  : advanced
+- Level 10 : non-prefix mappings
+
+If you set the option `g:wheel_config.mappings` to an integer `N`, all
+mappings of level less or equal to `N` will be bound to keys. So, the
+higher this option, the more mappings available.
+
+E.g., if you set it to 2 :
+
+    let g:wheel_config.prefix = 2
+
+mappings levels 0, 1 and 2 will be available.
+
+Level 1 or 2 is fine for most usages. Level 10 is interesting if you are
+looking for ideas of non-prefix mappings.
+
+# Prefix
+
+Prefix for mappings of level 0, 1, 2 :
+
+```
+ let g:wheel_config.prefix = '<M-w>'
+ ```
+
+It's `<M-w>` by default.
+
+In the following discussion, I assume that you have kept the default
+prefix.
+
+# Mnemonic
+
+Most mappings respect the following convention :
+
+- prefix + `letter`     : location operation
+- prefix + `<C-letter>` : circle operation
+- prefix + `<S-letter>` : torus operation
+- prefix + `<M-letter>` : alternative operation
+
+# Level 0
+
+## Menus
+
+The most important mapping is `<M-w>m` : it launches a menu in a
+special buffer, and from there you can trigger all sort of actions on
+the Wheel. See |wheel-special-buffers-menu| for more information.
+
+| Prefix + | With default prefix | Action                  |
+| -------- | ------------------- | ----------------------- |
+| m        | <M-w>m              | Main menu               |
+| =        | <M-w>=              | Meta menu               |
+
+## Add
+
+| Prefix +   | With default prefix   | Action                             |
+| ---------- | --------------------- | ---------------------------------- |
+| a          | <M-w>a                | Add location to the current circle |
+| <C-a>      | <M-w><C-a>            | Add circle to the current torus    |
+| A          | <M-w>A                | Add torus to the wheel             |
+| ---------- | --------------------- | ---------------------------------- |
+| f          | <M-w>f                | Add file                           |
+| b          | <M-w>b                | Add buffer                         |
+| *          | <M-w>*                | Add files matching glob            |
+
+## Next / previous
+
+| Prefix +   | With default prefix   | Action                  |
+| ---------- | --------------------- | ------------------------|
+| <left>     | <M-w><left>           | Go to previous location |
+| <right>    | <M-w><right>          | Go to next location     |
+| ---------- | --------------------- | ------------------------|
+| <C-left>   | <M-w><C-left>         | Go to previous circle   |
+| <C-right>  | <M-w><C-right>        | Go to next circle       |
+| ---------- | --------------------- | ------------------------|
+| <S-left>   | <M-w><S-left>         | Go to previous torus    |
+| <S-right>  | <M-w><S-right>        | Go to next torus        |
+
+## Read / Write file
+
+| Prefix + | With default prefix | Action             |
+| r        | <M-w>r              | Load wheel file    |
+| w        | <M-w>w              | Save wheel in file |
+
+# Level 1
+
+## Special buffers
+
+| Prefix +   | With default prefix   | Action                                 |
+| ---------- | --------------------- | -------------------------------------- |
+| <Space>    | <M-w><Space>          | Go to location                         |
+| <C-Space>  | <M-w><C-Space>        | Go to circle                           |
+| <S-Space>  | <M-w><S-Space>        | Go to torus                            |
+| ---------- | --------------------- | -------------------------------------- |
+| x          | <M-w>x                | Index of toruses > circles > locations |
+| <C-x>      | <M-w><C-x>            | Index of toruses > circles             |
+| <M-x>      | <M-w><M-x>            | Treeish index with folds               |
+| ---------- | --------------------- | -------------------------------------- |
+| h          | <M-w>h                | History index                          |
+| ---------- | --------------------- | -------------------------------------- |
+| o          | <M-w>o                | Reorder locations in current circle    |
+| <C-o>      | <M-w><C-o>            | Reorder circles in current torus       |
+| O          | <M-w>O                | Reorder toruses in wheel               |
+
+## Rename
+
+| Prefix + | With default prefix | Action                  |
+| -------- | ------------------- | ----------------------- |
+| n        | <M-w>n              | Rename current location |
+| <C-n>    | <M-w><C-n>          | Rename current circle   |
+| N        | <M-w>N              | Rename current torus    |
+
+## Delete
+
+| Prefix + | With default prefix | Action                  |
+| -------- | ------------------- | ----------------------- |
+| d        | <M-w>d              | Delete current location |
+| <C-d>    | <M-w><C-d>          | Delete current circle   |
+| D        | <M-w>D              | Delete current torus    |
+
+## Switch
+
+| Prefix +  | With default prefix | Action                             |
+| --------- | ------------------- | ---------------------------------- |
+| <Enter>   | <M-w><Enter>        | Switch to location with completion |
+| <C-CR>    | <M-w><C-Enter>      | Switch to circle with completion   |
+| <S-CR>    | <M-w><S-Enter>      | Switch to torus with completion    |
+
+## History
+
+| Prefix +    | With default prefix | Action                          |
+| ----------- | ------------------- | ------------------------------- |
+| <PageUp>    | <M-w><PageUp>       | Go to newer location in history |
+| <PageDown>  | <M-w><PageDown>     | Go to older location in history |
+| ^           | <M-w>^              | Alternate menu                  |
+
+# Level 2
+
+## Search inside files
+
+| Prefix + | With default prefix | Action                               |
+| -------- | ------------------- | ------------------------------------ |
+| <M-s>    | <M-w><M-s>          | Search lines in current file         |
+| <M-g>    | <M-w><M-g>          | Search in circle files with grep     |
+| <M-o>    | <M-w><M-o>          | Outline : folds, markdown, org mode  |
+| <M-t>    | <M-w><M-t>          | Tags                                 |
+| j        | <M-w>j              | Jumps                                |
+| c        | <M-w>c              | Changes                              |
+
+## Search for files
+
+| Prefix + | With default prefix | Action                                           |
+| -------- | ------------------- | ------------------------------------------------ |
+| <M-b>    | <M-w><M-b>          | Opened files (buffers)                           |
+| <C-w>    | <M-w><C-w>          | Buffers displayed in tabs & windows              |
+| <M-w>    | <M-w><M-w>          | Tree view of buffers displayed in tabs & windows |
+| <M-m>    | <M-w><M-m>          | Most recently used files not found in wheel      |
+| <M-l>    | <M-w><M-l>          | Search files with locate                         |
+| <M-f>    | <M-w><M-f>          | Search files with find in async mode             |
+
+## Command output buffer
+
+| Prefix + | With default prefix | Action                      |
+| -------- | ------------------- | ----------------------------|
+| :        | <M-w>:              | Display ex or !shell output |
+| &        | <M-w>&              | Async sheel command         |
+
+## Yank wheel
+
+| Prefix + | With default prefix | Action                    |
+| -------- | ------------------- | ------------------------- |
+| y        | <M-w>y              | Yank wheel in list mode   |
+| p        | <M-w>p              | Yank wheel in plain mode  |
+
+## Reorganizing buffer
+
+| Prefix + | With default prefix | Action                    |
+| -------- | ------------------- | ------------------------- |
+| <M-r>    | <M-w><M-r>          | Reorganize wheel elements |
+| W        | <M-w>W              | Reorganize tabs & windows |
+
+## Managing special buffers
+
+| Prefix +    | With default prefix | Action                            |
+| --------    | ------------------- | --------------------------------- |
+| <Tab>       | <M-w><Tab>          | Save (push) special buffer        |
+| <Backspace> | <M-w><Backspace>    | Remove (pop) special buffer       |
+| @           | <M-w>@              | Cycle special buffers, rightward  |
+| <M-@>       | <M-w><M-@>          | Cycle special buffers, leftward   |
+
+## Tabs
+
+You can display all locations of the current circle, one location per
+tab. Same idea with circles and toruses.
+
+| Prefix + | With default prefix | Action               |
+| -------- | ------------------- | -------------------- |
+| t        | <M-w>t              | One location per tab |
+| <C-t>    | <M-w><C-t>          | One circle per tab   |
+| T        | <M-w>T              | One torus per tab    |
+
+## Windows
+
+You can display all locations of the current circle, one location per
+window. Same idea with circles and toruses.
+
+| Prefix +   | With default prefix   | Action                           |
+| ---------- | --------------------- | -------------------------------- |
+| s          | <M-w>s                | Locations in horizontal splits   |
+| <C-s>      | <M-w><C-s>            | Circles in horizontal splits     |
+| S          | <M-w>S                | Toruses in horizontal splits     |
+| ---------- | --------------------- | -------------------------------- |
+| v          | <M-w>v                | Location in vertical splits      |
+| <C-v>      | <M-w><C-v>            | Circles in vertical splits       |
+| V          | <M-w>V                | Toruses in vertical splits       |
+| ---------- | --------------------- | -------------------------------- |
+| l          | <M-w>l                | Locations in main left layout    |
+| <C-l>      | <M-w><C-l>            | Circles in main left layout      |
+| L          | <M-w>L                | Toruses in main left layout      |
+| ---------- | --------------------- | -------------------------------- |
+| g          | <M-w>g                | Locations in grid layout         |
+| <C-g>      | <M-w><C-g>            | Circles in grid layout           |
+| G          | <M-w>G                | Toruses in grid layout           |
+| ---------- | --------------------- | -------------------------------- |
+| <up>       | <M-w><up>             | Rotate windows counter-clockwise |
+| <down>     | <M-w><down>           | Rotate windows clockwise         |
+
+## Tabs & Windows
+
+| Prefix + | With default prefix | Action                               |
+| -------- | ------------------- | ------------------------------------ |
+| z        | <M-w>z              | Zoom : one tab, one window           |
+| P        | <M-w>P              | Toruses in tabs, circles in windows  |
+| <C-p>    | <M-w><C-p>          | Circes in tabs, locations in windows |
+
+# Level 10
+
+The level 10 offers quicker mappings for the most used wheel functions. You
+can set the mapping level to 10 to activate them, or adapt them to your taste
+and add them to your init file.
+
+| Mapping        | Action                                        |
+| -------------- | --------------------------------------------- |
+| <M-=>          | Meta menu                                     |
+| <M-m>          | Main menu                                     |
+| -------------- | --------------------------------------------- |
+| <M-Insert>     | Add location to the current circle            |
+| <M-Del>        | Delete current location                       |
+| -------------- | --------------------------------------------- |
+| <C-PageUp>     | Go to previous location                       |
+| <C-PageDown>   | Go to next location                           |
+| <C-Home>       | Go to previous circle                         |
+| <C-End>        | Go to next circle                             |
+| <S-Home>       | Go to previous torus                          |
+| <S-End>        | Go to next torus                              |
+| -------------- | --------------------------------------------- |
+| <S-PageUp>     | Go to newer location in history               |
+| <S-PageDown>   | Go to older location in history               |
+| -------------- | --------------------------------------------- |
+| <C-^>          | Alternate last two locations                  |
+| <M-C-^>        | Alternate in same torus, other circle         |
+| <M-PageUp>     | Alternate in same torus                       |
+| <M-PageDown>   | Alternate in same circle                      |
+| <M-Home>       | Alternate in other torus                      |
+| <M-End>        | Alternate in other circle                     |
+| -------------- | --------------------------------------------- |
+| <Space>        | Choose location in special buffer             |
+| <C-Space>      | Choose circle in special buffer               |
+| <S-Space>      | Choose torus in special buffer                |
+| <M-x>          | Choose element in wheel folding tree          |
+| <M-C-x>        | Index of toruses > circles > locations        |
+| <M-h>          | History index                                 |
+| -------------- | --------------------------------------------- |
+| <M-s>          | Occur in current file                         |
+| <M-g>          | Grep in current circle files                  |
+| <M-o>          | Outline in current circle files               |
+| <M-t>          | Tags                                          |
+| <M-j>          | Jumps                                         |
+| <M-c>          | Changes                                       |
+| -------------- | --------------------------------------------- |
+| <M-b>          | Buffers (opened files)                        |
+| <M-v>          | Tabs & windows in tree mode : visible buffers |
+| -------------- | --------------------------------------------- |
+| <M-u>          | Most Recently Used files not found in wheel   |
+| <M-l>          | Locate                                        |
+| <M-f>          | Find                                          |
+| -------------- | --------------------------------------------- |
+| <M-!>          | Buffer with output of ex or shell command     |
+| <M-&>          | Async shell command in special buffer         |
+| -------------- | --------------------------------------------- |
+| <M-r>          | Reorganize wheel elements                     |
+| <M-C-v>        | Reorganize tabs and windows                   |
+| -------------- | --------------------------------------------- |
+| <M-y>          | Paste yank wheel element in list mode         |
+| <M-p>          | Paste yank wheel element in plain mode        |
+| -------------- | --------------------------------------------- |
+| <M-z>          | Zoom : one tab, one window                    |
+| <C-S-Home>     | One location per tab                          |
+| <C-S-End>      | One location per window, main left layout     |
+| -------------- | --------------------------------------------- |
+| <C-S-PageUp>   | Rotate windows counter-clockwise              |
+| <C-S-PageDown> | Rotate windows clockwise                      |
+| -------------- | --------------------------------------------- |
+| <M-Tab>        | Save (push) special buffer                    |
+| <M-Backspace>  | Remove (pop) special buffer                   |
+| <M-Space>      | Cycle special buffers, rightward              |
+
+Below is the default level 10. To customize it, first set your
+mapping level to less than 10, then copy and adapt the following lines :
+
+```
+    " Menus
+    nmap <m-m>        <plug>(wheel-menu-main)
+    nmap <m-=>        <plug>(wheel-menu-meta)
+    " Add, Delete
+    nmap <m-insert>   <plug>(wheel-add-here)
+    nmap <m-del>      <plug>(wheel-delete-location)
+    " Next / Previous
+    nmap <c-pageup>   <plug>(wheel-previous-location)
+    nmap <c-pagedown> <plug>(wheel-next-location)
+    nmap <c-home>     <plug>(wheel-previous-circle)
+    nmap <c-end>      <plug>(wheel-next-circle)
+    nmap <s-home>     <plug>(wheel-previous-torus)
+    nmap <s-end>      <plug>(wheel-next-torus)
+    " History
+    nmap <s-pageup>     <plug>(wheel-history-newer)
+    nmap <s-pagedown>   <plug>(wheel-history-older)
+    " Alternate
+    nmap <c-^>        <plug>(wheel-alternate-anywhere)
+    nmap <m-c-^>      <plug>(wheel-alternate-same-torus-other-circle)
+    nmap <m-pageup>   <plug>(wheel-alternate-same-torus)
+    nmap <m-pagedown> <plug>(wheel-alternate-same-circle)
+    nmap <m-home>     <plug>(wheel-alternate-other-torus)
+    nmap <m-end>      <plug>(wheel-alternate-other-circle)
+    " Navigation buffers
+    nmap <space>      <plug>(wheel-navigation-location)
+    nmap <c-space>    <plug>(wheel-navigation-circle)
+    nmap <s-space>    <plug>(wheel-navigation-torus)
+    nmap <m-x>        <plug>(wheel-tree)
+    nmap <m-c-x>      <plug>(wheel-index-locations)
+    nmap <m-h>        <plug>(wheel-history)
+    " Opened files
+    nmap <m-b>          <plug>(wheel-opened-files)
+    " Tabs & windows : visible buffers in tree mode
+    nmap <m-v>          <plug>(wheel-tabwins-tree)
+    nmap <m-c-v>        <plug>(wheel-reorg-tabwins)
+    " Search inside files
+    nmap <m-s>          <plug>(wheel-occur)
+    nmap <m-g>          <plug>(wheel-grep)
+    nmap <m-o>          <plug>(wheel-outline)
+    nmap <m-t>          <plug>(wheel-tags)
+    nmap <m-j>          <plug>(wheel-jumps)
+    nmap <m-c>          <plug>(wheel-changes)
+    " Search for files
+    nmap <m-u>          <plug>(wheel-mru)
+    nmap <m-l>          <plug>(wheel-locate)
+    nmap <m-f>          <plug>(wheel-find)
+    " Command
+    nmap <m-!>          <plug>(wheel-command)
+    nmap <m-&>          <plug>(wheel-async)
+    " Reshaping buffers
+    nmap <m-r>          <plug>(wheel-reorganize)
+    " Yank
+    nmap <m-y>          <plug>(wheel-yank-list)
+    nmap <m-p>          <plug>(wheel-yank-plain)
+    " Windows
+    nmap <m-z>          <plug>(wheel-zoom)
+    nmap <c-s-home>     <plug>(wheel-tabs-locations)
+    nmap <c-s-end>      <plug>(wheel-mainleft-locations)
+    " Rotate windows
+    nmap <c-s-pageup>   <plug>(wheel-rotate-counter-clockwise)
+    nmap <c-s-pagedown> <plug>(wheel-rotate-clockwise)
+    " Save (push) mandala buffer
+    nmap <m-Tab>        <plug>(wheel-mandala-push)
+    " Remove (pop) mandala buffer
+    nmap <m-Backspace>  <plug>(wheel-mandala-pop)
+    " Cycle mandala buffers
+    nmap <m-space>      <plug>(wheel-mandala-forward)
+```
+
+# Level 20
+
+For debug only.
+
+| Prefix + | With default prefix | Action                               |
+| Z        | <M-w>Z              | Reset wheel variables to empty wheel |
+
+# Other ideas
+
+Some bindings that you may find useful :
+
+```
+    " switch element, with completion
+    nmap <cr> <plug>(wheel-switch-location)
+    " or
+    nmap <m-cr> <plug>(wheel-switch-location)
+    nmap <c-cr> <plug>(wheel-switch-circle)
+    nmap <s-cr> <plug>(wheel-switch-torus)
+
+    nmap <d-^> <plug>(wheel-alternate-same-torus-other-circle)
+    " index of locations in torus > circle > location format
+    nmap <d-x> <plug>(wheel-index-locations)
+    " cycle special buffers backward
+    nmap <d-space> <plug>(wheel-mandala-backward)
+
+    " k on the beginning of the buffer -> end
+    nmap <silent> k :call wheel#mandala#wrap_up()<cr>
+    " j on the end of the buffer -> beginning
+    nmap <silent> j :call wheel#mandala#wrap_down()<cr>
+
+    " clear search highlight and center the cursor with Fibonacci ratio
+    nmap <silent> <c-l> :nohl<cr><plug>(wheel-spiral-cursor)
+    " same in insert mode
+    imap <silent> <c-l> <esc>:nohl<cr><plug>(wheel-spiral-cursor)a
+```
+
+# List of plug maps
+
+To display the list of available plug mappings, just execute the following ex
+command :
+
+```
+    map <Plug>(wheel-
+```
+
+You can also find them in the file `autoload/wheel/centre.vim`, function
+`wheel#centre#plugs`. Their names are self explanatory.
+
+Example of binding using a plug map :
+
+```
+    nmap <M-m> <Plug>(wheel-menu-main)
+```
