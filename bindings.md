@@ -35,13 +35,13 @@ It's `<M-w>` by default.
 In the following discussion, I assume that you have kept the default
 prefix.
 
-# List of plug maps
+# List of available mappings
 
 To display the list of available plug mappings, press `<M-w>:`,
 then answer :
 
 ```
-    map <Plug>(wheel-
+map <Plug>(wheel-
 ```
 
 to the prompt. You can then browse the plug wheel maps in a special
@@ -50,7 +50,7 @@ wheel buffer.
 To see mapped keys, you can also use `<M-w>:`, and answer :
 
 ```
-    map <M-w>
+map <M-w>
 ```
 
 to the prompt.
@@ -61,7 +61,7 @@ You can also find them in the file `autoload/wheel/centre.vim`, function
 Example of binding using a plug map :
 
 ```
-    nmap <M-m> <Plug>(wheel-menu-main)
+nmap <M-m> <Plug>(wheel-menu-main)
 ```
 
 # Mnemonic
@@ -321,73 +321,73 @@ Below is the default level 10. To customize it, first set your
 mapping level to less than 10, then copy and adapt the following lines :
 
 ```
-    " Menus
-    nmap <m-m>        <plug>(wheel-menu-main)
-    nmap <m-=>        <plug>(wheel-menu-meta)
-    " Add, Delete
-    nmap <m-insert>   <plug>(wheel-add-here)
-    nmap <m-del>      <plug>(wheel-delete-location)
-    " Next / Previous
-    nmap <c-pageup>   <plug>(wheel-previous-location)
-    nmap <c-pagedown> <plug>(wheel-next-location)
-    nmap <c-home>     <plug>(wheel-previous-circle)
-    nmap <c-end>      <plug>(wheel-next-circle)
-    nmap <s-home>     <plug>(wheel-previous-torus)
-    nmap <s-end>      <plug>(wheel-next-torus)
-    " History
-    nmap <s-pageup>     <plug>(wheel-history-newer)
-    nmap <s-pagedown>   <plug>(wheel-history-older)
-    " Alternate
-    nmap <c-^>        <plug>(wheel-alternate-anywhere)
-    nmap <m-c-^>      <plug>(wheel-alternate-same-torus-other-circle)
-    nmap <m-pageup>   <plug>(wheel-alternate-same-torus)
-    nmap <m-pagedown> <plug>(wheel-alternate-same-circle)
-    nmap <m-home>     <plug>(wheel-alternate-other-torus)
-    nmap <m-end>      <plug>(wheel-alternate-other-circle)
-    " Navigation buffers
-    nmap <space>      <plug>(wheel-navigation-location)
-    nmap <c-space>    <plug>(wheel-navigation-circle)
-    nmap <s-space>    <plug>(wheel-navigation-torus)
-    nmap <m-x>        <plug>(wheel-tree)
-    nmap <m-c-x>      <plug>(wheel-index-locations)
-    nmap <m-h>        <plug>(wheel-history)
-    " Opened files
-    nmap <m-b>          <plug>(wheel-opened-files)
-    " Tabs & windows : visible buffers in tree mode
-    nmap <m-v>          <plug>(wheel-tabwins-tree)
-    nmap <m-c-v>        <plug>(wheel-reorg-tabwins)
-    " Search inside files
-    nmap <m-s>          <plug>(wheel-occur)
-    nmap <m-g>          <plug>(wheel-grep)
-    nmap <m-o>          <plug>(wheel-outline)
-    nmap <m-t>          <plug>(wheel-tags)
-    nmap <m-j>          <plug>(wheel-jumps)
-    nmap <m-c>          <plug>(wheel-changes)
-    " Search for files
-    nmap <m-u>          <plug>(wheel-mru)
-    nmap <m-l>          <plug>(wheel-locate)
-    nmap <m-f>          <plug>(wheel-find)
-    " Command
-    nmap <m-!>          <plug>(wheel-command)
-    nmap <m-&>          <plug>(wheel-async)
-    " Reshaping buffers
-    nmap <m-r>          <plug>(wheel-reorganize)
-    " Yank
-    nmap <m-y>          <plug>(wheel-yank-list)
-    nmap <m-p>          <plug>(wheel-yank-plain)
-    " Windows
-    nmap <m-z>          <plug>(wheel-zoom)
-    nmap <c-s-home>     <plug>(wheel-tabs-locations)
-    nmap <c-s-end>      <plug>(wheel-mainleft-locations)
-    " Rotate windows
-    nmap <c-s-pageup>   <plug>(wheel-rotate-counter-clockwise)
-    nmap <c-s-pagedown> <plug>(wheel-rotate-clockwise)
-    " Save (push) mandala buffer
-    nmap <m-Tab>        <plug>(wheel-mandala-push)
-    " Remove (pop) mandala buffer
-    nmap <m-Backspace>  <plug>(wheel-mandala-pop)
-    " Cycle mandala buffers
-    nmap <m-space>      <plug>(wheel-mandala-forward)
+" Menus
+nmap <m-m>        <plug>(wheel-menu-main)
+nmap <m-=>        <plug>(wheel-menu-meta)
+" Add, Delete
+nmap <m-insert>   <plug>(wheel-add-here)
+nmap <m-del>      <plug>(wheel-delete-location)
+" Next / Previous
+nmap <c-pageup>   <plug>(wheel-previous-location)
+nmap <c-pagedown> <plug>(wheel-next-location)
+nmap <c-home>     <plug>(wheel-previous-circle)
+nmap <c-end>      <plug>(wheel-next-circle)
+nmap <s-home>     <plug>(wheel-previous-torus)
+nmap <s-end>      <plug>(wheel-next-torus)
+" History
+nmap <s-pageup>     <plug>(wheel-history-newer)
+nmap <s-pagedown>   <plug>(wheel-history-older)
+" Alternate
+nmap <c-^>        <plug>(wheel-alternate-anywhere)
+nmap <m-c-^>      <plug>(wheel-alternate-same-torus-other-circle)
+nmap <m-pageup>   <plug>(wheel-alternate-same-torus)
+nmap <m-pagedown> <plug>(wheel-alternate-same-circle)
+nmap <m-home>     <plug>(wheel-alternate-other-torus)
+nmap <m-end>      <plug>(wheel-alternate-other-circle)
+" Navigation buffers
+nmap <space>      <plug>(wheel-navigation-location)
+nmap <c-space>    <plug>(wheel-navigation-circle)
+nmap <s-space>    <plug>(wheel-navigation-torus)
+nmap <m-x>        <plug>(wheel-tree)
+nmap <m-c-x>      <plug>(wheel-index-locations)
+nmap <m-h>        <plug>(wheel-history)
+" Opened files
+nmap <m-b>          <plug>(wheel-opened-files)
+" Tabs & windows : visible buffers in tree mode
+nmap <m-v>          <plug>(wheel-tabwins-tree)
+nmap <m-c-v>        <plug>(wheel-reorg-tabwins)
+" Search inside files
+nmap <m-s>          <plug>(wheel-occur)
+nmap <m-g>          <plug>(wheel-grep)
+nmap <m-o>          <plug>(wheel-outline)
+nmap <m-t>          <plug>(wheel-tags)
+nmap <m-j>          <plug>(wheel-jumps)
+nmap <m-c>          <plug>(wheel-changes)
+" Search for files
+nmap <m-u>          <plug>(wheel-mru)
+nmap <m-l>          <plug>(wheel-locate)
+nmap <m-f>          <plug>(wheel-find)
+" Command
+nmap <m-!>          <plug>(wheel-command)
+nmap <m-&>          <plug>(wheel-async)
+" Reshaping buffers
+nmap <m-r>          <plug>(wheel-reorganize)
+" Yank
+nmap <m-y>          <plug>(wheel-yank-list)
+nmap <m-p>          <plug>(wheel-yank-plain)
+" Windows
+nmap <m-z>          <plug>(wheel-zoom)
+nmap <c-s-home>     <plug>(wheel-tabs-locations)
+nmap <c-s-end>      <plug>(wheel-mainleft-locations)
+" Rotate windows
+nmap <c-s-pageup>   <plug>(wheel-rotate-counter-clockwise)
+nmap <c-s-pagedown> <plug>(wheel-rotate-clockwise)
+" Save (push) mandala buffer
+nmap <m-Tab>        <plug>(wheel-mandala-push)
+" Remove (pop) mandala buffer
+nmap <m-Backspace>  <plug>(wheel-mandala-pop)
+" Cycle mandala buffers
+nmap <m-space>      <plug>(wheel-mandala-forward)
 ```
 
 # Level 20
@@ -403,29 +403,29 @@ For debug only.
 Some bindings that you may find useful :
 
 ```
-    " switch element, with completion
-    nmap <cr> <plug>(wheel-switch-location)
-    " or
-    nmap <m-cr> <plug>(wheel-switch-location)
-	" same, with circles
-    nmap <c-cr> <plug>(wheel-switch-circle)
-	" same, with toruses
-    nmap <s-cr> <plug>(wheel-switch-torus)
+" switch element, with completion
+nmap <cr> <plug>(wheel-switch-location)
+" or
+nmap <m-cr> <plug>(wheel-switch-location)
+" same, with circles
+nmap <c-cr> <plug>(wheel-switch-circle)
+" same, with toruses
+nmap <s-cr> <plug>(wheel-switch-torus)
 
-    nmap <d-^> <plug>(wheel-alternate-same-torus-other-circle)
-    " index of locations in torus > circle > location format
-    nmap <d-x> <plug>(wheel-index-locations)
-    " cycle special buffers backward
-    nmap <d-space> <plug>(wheel-mandala-backward)
+nmap <d-^> <plug>(wheel-alternate-same-torus-other-circle)
+" index of locations in torus > circle > location format
+nmap <d-x> <plug>(wheel-index-locations)
+" cycle special buffers backward
+nmap <d-space> <plug>(wheel-mandala-backward)
 
-    " k on the beginning of a buffer -> end
-    nmap <silent> k :call wheel#mandala#wrap_up()<cr>
-    " j on the end of a buffer -> beginning
-    nmap <silent> j :call wheel#mandala#wrap_down()<cr>
+" k on the beginning of a buffer -> end
+nmap <silent> k :call wheel#mandala#wrap_up()<cr>
+" j on the end of a buffer -> beginning
+nmap <silent> j :call wheel#mandala#wrap_down()<cr>
 
-    " clear search highlight and center the cursor with Fibonacci ratio
-    nmap <silent> <c-l> :nohl<cr><plug>(wheel-spiral-cursor)
-    " same in insert mode
-    imap <silent> <c-l> <esc>:nohl<cr><plug>(wheel-spiral-cursor)a
+" clear search highlight and center the cursor with Fibonacci ratio
+nmap <silent> <c-l> :nohl<cr><plug>(wheel-spiral-cursor)
+" same in insert mode
+imap <silent> <c-l> <esc>:nohl<cr><plug>(wheel-spiral-cursor)a
 ```
 
