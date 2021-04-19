@@ -82,6 +82,7 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 ## Read / Write file
 
 | Prefix + | With default prefix | Action             |
+| -------- | ------------------- | -------------------|
 | r        | <M-w>r              | Load wheel file    |
 | w        | <M-w>w              | Save wheel in file |
 
