@@ -410,6 +410,14 @@ then answer :
 to the prompt. You can then browse the plug wheel maps in a special
 wheel buffer.
 
+To see mapped keys, you can also use `<M-w>:`, and answer :
+
+```
+    map <M-w>
+```
+
+to the prompt.
+
 You can also find them in the file `autoload/wheel/centre.vim`, function
 `wheel#centre#plugs`. Their names are self explanatory.
 
