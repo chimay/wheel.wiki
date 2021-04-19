@@ -54,8 +54,8 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 
 | Prefix + | With default prefix | Action                  |
 | -------- | ------------------- | ----------------------- |
-| m        | `<M-w>`m              | Main menu               |
-| =        | `<M-w>`=              | Meta menu               |
+| m        | `<M-w>`m            | Main menu               |
+| =        | `<M-w>`=            | Meta menu               |
 
 ## Add
 
@@ -366,7 +366,8 @@ mapping level to less than 10, then copy and adapt the following lines :
 For debug only.
 
 | Prefix + | With default prefix | Action                               |
-| Z        | `<M-w>`Z              | Reset wheel variables to empty wheel |
+| ---------| ------------------- | ------------------------------------ |
+| Z        | `<M-w>`Z            | Reset wheel variables to empty wheel |
 
 # Other ideas
 
