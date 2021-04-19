@@ -418,9 +418,9 @@ Some bindings that you may find useful :
     " cycle special buffers backward
     nmap <d-space> <plug>(wheel-mandala-backward)
 
-    " k on the beginning of the buffer -> end
+    " k on the beginning of a buffer -> end
     nmap <silent> k :call wheel#mandala#wrap_up()<cr>
-    " j on the end of the buffer -> beginning
+    " j on the end of a buffer -> beginning
     nmap <silent> j :call wheel#mandala#wrap_down()<cr>
 
     " clear search highlight and center the cursor with Fibonacci ratio
