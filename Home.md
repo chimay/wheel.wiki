@@ -4,6 +4,8 @@
 
 [[bindings]]
 
+[[step-by-step]]
+
 [[special-buffers]]
 
 [[autocommands]]
