@@ -9,3 +9,5 @@
 [[autocommands]]
 
 [[examples]]
+
+[[files]]

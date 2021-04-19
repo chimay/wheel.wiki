@@ -1,6 +1,6 @@
 <!-- vim: set filetype=markdown: -->
 
-Vim options
+# Vim options
 
 To facilitate the navigation between buffers, the following vim options
 can be useful :
@@ -20,7 +20,7 @@ a |wheel-special-buffers|, you can either :
 - activate the |'number'| and |'relativenumber'| options,
   and set |hl-CursorLineNr| to a different color than |hl-LineNr|
 
-Dictionary
+# Dictionary
 
 Customization is done using the `g:wheel_config` dictionary. You must
 first initialize it :
@@ -30,7 +30,7 @@ let g:wheel_config       = {}
 let g:wheel_config.maxim = {}
 ```
 
-File
+# File
 
 File to save or load the wheel :
 
@@ -43,7 +43,7 @@ Note that the directory `~/.local/share/wheel` must exist.
 It is highly recommended to define this file and regularly save it,
 either manually or automatically, using the autowrite config.
 
-Autoread
+# Autoread
 
 Auto read torus file on startup if non null :
 
@@ -57,7 +57,7 @@ To enable it, you need to add an autocommand on vim enter :
 autocmd VimEnter * call wheel#void#init()
 ```
 
-Autowrite
+# Autowrite
 
 Auto write torus file on exit if non null :
 
@@ -71,7 +71,7 @@ To enable it, you need to add an autocommand on vim leave :
 autocmd VimLeave * call wheel#void#exit()
 ```
 
-Backups
+# Backups
 
 Number of backup for the wheel file :
 
@@ -85,7 +85,7 @@ Assuming your wheel file is `auto.vim`, the backups will be named
 It is recommended to use backups, in case things get messed up
 accidentally.
 
-Mappings
+# Mappings
 
 Determine how many default mappings are available :
 
@@ -95,7 +95,7 @@ let g:wheel_config.mappings = 10
 
 See |wheel-mappings-levels| for more information.
 
-Prefix
+# Prefix
 
 Prefix for mappings of level 0, 1, 2 :
 
@@ -106,7 +106,7 @@ let g:wheel_config.prefix = '<my-wonderful-prefix>'
 It's `<M-w>` by default.  See |wheel-mappings-prefix| for more
 information.
 
-Cd project
+# Cd project
 
 Try to change directory to project root if > 0 :
 
@@ -117,7 +117,7 @@ let g:wheel_config.cd_project = 1
 To find the right folder, the plugin looks at files or dirs listed in
 `g:wheel_config.project_markers`, see below.
 
-Project markers
+# Project markers
 
 File(s) or directories(s) marking a project root. Can take a string or
 list value. :
@@ -127,7 +127,7 @@ let g:wheel_config.project_markers = '.git'
 let g:wheel_config.project_markers = ['.git', '.my-project-root']
 ```
 
-Locate database
+# Locate database
 
 If you want to use a custom database when using `locate` :
 
@@ -135,7 +135,7 @@ If you want to use a custom database when using `locate` :
 let g:wheel_config.locate_db = '~/my_locate.db'
 ```
 
-Max number of elements in history
+# Max number of elements in history
 
 Maximum number of elements in the wheel history :
 
@@ -143,15 +143,15 @@ Maximum number of elements in the wheel history :
 let g:wheel_config.maxim.history = 50
 ```
 
-Max number of elements in input history
+# Max number of elements in input history
 
-Maximum number of elements in the wheel history :
+Maximum number of elements in the input history :
 
 ```vim
 let g:wheel_config.maxim.input = 100
 ```
 
-Max number of elements in mru
+# Max number of elements in mru
 
 Maximum number of elements in mru :
 
@@ -159,7 +159,7 @@ Maximum number of elements in mru :
 let g:wheel_config.maxim.mru = 120
 ```
 
-Max number of elements in yank wheel
+# Max number of elements in yank wheel
 
 Maximum number of elements in the yank wheel :
 
@@ -167,7 +167,7 @@ Maximum number of elements in the yank wheel :
 let g:wheel_config.maxim.yanks = 300
 ```
 
-Max size of a yank in yank wheel
+# Max size of a yank in yank wheel
 
 Maximum size of elements in the yank wheel :
 
@@ -175,7 +175,7 @@ Maximum size of elements in the yank wheel :
 let g:wheel_config.maxim.yank_size = 3000
 ```
 
-Max layers in special buffers
+# Max layers in special buffers
 
 Maximum size of layer stack in special buffers :
 
@@ -183,7 +183,7 @@ Maximum size of layer stack in special buffers :
 let g:wheel_config.maxim.layers = 10
 ```
 
-Max number of tabs
+# Max number of tabs
 
 Maximum number of tabs in tab layouts :
 
@@ -191,7 +191,7 @@ Maximum number of tabs in tab layouts :
 let g:wheel_config.maxim.tabs = 12
 ```
 
-Max number or horizontal splits
+# Max number or horizontal splits
 
 Maximum number of horizontal splits in layouts :
 
@@ -199,7 +199,7 @@ Maximum number of horizontal splits in layouts :
 let g:wheel_config.maxim.horizontal = 3
 ```
 
-Max number or vertical splits
+# Max number or vertical splits
 
 Maximum number of vertical splits in layouts :
 
@@ -207,7 +207,7 @@ Maximum number of vertical splits in layouts :
 let g:wheel_config.maxim.vertical = 4
 ```
 
-Tabline
+# Tabline
 
 ## Text
 
@@ -230,7 +230,7 @@ set guitablabel=%{wheel#status#guitablabel()}
 
 TODO
 
-Example
+# Example
 
 Here is an example of a complete configuration :
 
