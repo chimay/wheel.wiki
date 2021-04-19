@@ -1,7 +1,7 @@
 <!-- vim: set filetype=markdown: -->
 
-[[examples]]
-
 [[bindings]]
+
+[[examples]]
 
 [[special-buffers]]
