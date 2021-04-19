@@ -62,7 +62,7 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | Prefix +   | With default prefix   | Action                             |
 | ---------- | --------------------- | ---------------------------------- |
 | a          | <M-w>a                | Add location to the current circle |
-| <C-a>      | <M-w><C-a>            | Add circle to the current torus    |
+| `<C-a>`      | <M-w><C-a>            | Add circle to the current torus    |
 | A          | <M-w>A                | Add torus to the wheel             |
 | f          | <M-w>f                | Add file                           |
 | b          | <M-w>b                | Add buffer                         |
