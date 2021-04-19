@@ -18,7 +18,7 @@
 To enable autoread, you need to add an autocommand on vim enter :
 
 ```vim
-    autocmd VimEnter * call wheel#void#init()
+autocmd VimEnter * call wheel#void#init()
 ```
 
 # Auto write
@@ -26,7 +26,7 @@ To enable autoread, you need to add an autocommand on vim enter :
 To enable autowrite, you need to add an autocommand on vim leave :
 
 ```vim
-    autocmd VimLeave * call wheel#void#exit()
+autocmd VimLeave * call wheel#void#exit()
 ```
 
 # After jump
@@ -37,8 +37,8 @@ another file using wheel group functions.
 
 This example fold everything except the cursor line :
 
-```
-    autocmd User WheelAfterJump norm zMzx
+```vim
+autocmd User WheelAfterJump norm zMzx
 ```
 
 # Auto follow
@@ -47,7 +47,7 @@ If you wish the wheel to auto-follow the buffers you enter, you can add
 this autocommand :
 
 ```vim
-    autocmd BufEnter * call wheel#projection#follow()
+autocmd BufEnter * call wheel#projection#follow()
 ```
 
 This means that each time you enter a buffer, the plugin will check if
@@ -73,7 +73,7 @@ To edit and add a buffer, you can use `<plug>(wheel-add-buffer)`, bound to
 If you want to update your cursor position each time you leave a buffer :
 
 ```vim
-  autocmd BufLeave * call wheel#vortex#update()
+autocmd BufLeave * call wheel#vortex#update()
 ```
 
 # MRU files
@@ -82,7 +82,7 @@ If you want to record a list of the files you edited without adding them
 to the wheel :
 
 ```vim
-  autocmd BufRead * call wheel#attic#record()
+autocmd BufRead * call wheel#attic#record()
 ```
 
 # Yank wheel
@@ -91,7 +91,7 @@ If you want to record your yanks/delete, you can add this autommand to
 your init file :
 
 ```vim
- autocmd TextYankPost * call wheel#codex#add()
+autocmd TextYankPost * call wheel#codex#add()
 ```
 
 # Example
@@ -99,18 +99,18 @@ your init file :
 Here is an example of a complete autocommands configuration :
 
 ```vim
-  " On vim enter, for autoreading
-  autocmd VimEnter * call wheel#void#init()
-  " On vim leave, for autowriting
-  autocmd VimLeave * call wheel#void#exit()
-  " Executed after jumping to a location
-  autocmd User WheelAfterJump norm zMzx
-  " For current wheel location to auto follow buffer change
-  autocmd BufEnter * call wheel#projection#follow()
-  " Update location line & col before leaving a window
-  autocmd BufLeave * call wheel#vortex#update()
-  " Add current file to MRU files
-  autocmd BufRead * call wheel#attic#record()
-  " To record your yanks in the yank wheel
-  autocmd TextYankPost * call wheel#codex#add()
+" On vim enter, for autoreading
+autocmd VimEnter * call wheel#void#init()
+" On vim leave, for autowriting
+autocmd VimLeave * call wheel#void#exit()
+" Executed after jumping to a location
+autocmd User WheelAfterJump norm zMzx
+" For current wheel location to auto follow buffer change
+autocmd BufEnter * call wheel#projection#follow()
+" Update location line & col before leaving a window
+autocmd BufLeave * call wheel#vortex#update()
+" Add current file to MRU files
+autocmd BufRead * call wheel#attic#record()
+" To record your yanks in the yank wheel
+autocmd TextYankPost * call wheel#codex#add()
 ```
