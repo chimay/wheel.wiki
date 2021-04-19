@@ -59,7 +59,7 @@ looking for ideas of non-prefix mappings.
 
 Prefix for mappings of level 0, 1, 2 :
 
-```
+```vim
  let g:wheel_config.prefix = '<M-w>'
 ```
 
@@ -73,7 +73,7 @@ prefix.
 To display the list of available plug mappings, press `<M-w>:`,
 then answer :
 
-```
+```vim
 map <Plug>(wheel-
 ```
 
@@ -82,7 +82,7 @@ wheel buffer.
 
 To see mapped keys, you can also use `<M-w>:`, and answer :
 
-```
+```vim
 map <M-w>
 ```
 
@@ -93,7 +93,7 @@ You can also find them in the file `autoload/wheel/centre.vim`, function
 
 Example of binding using a plug map :
 
-```
+```vim
 nmap <M-m> <Plug>(wheel-menu-main)
 ```
 
@@ -435,7 +435,7 @@ For debug only.
 
 Some bindings that you may find useful :
 
-```
+```vim
 " switch element, with completion
 nmap <cr> <plug>(wheel-switch-location)
 " or
