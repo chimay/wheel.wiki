@@ -4,4 +4,6 @@
 
 [[special-buffers]]
 
+[[autocommands]]
+
 [[examples]]

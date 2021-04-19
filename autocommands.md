@@ -1,0 +1,103 @@
+<!-- vim: set filetype=markdown: -->
+
+# Auto read
+
+To enable autoread, you need to add an autocommand on vim enter :
+
+```vim
+    autocmd VimEnter * call wheel#void#init()
+```
+
+Auto write
+
+To enable autowrite, you need to add an autocommand on vim leave :
+
+```vim
+    autocmd VimLeave * call wheel#void#exit()
+```
+
+After jump
+
+The user autocommands `WheelAfterJump` are executed at the end of each
+navigation operation in the Wheel ; basically, each time you jump to
+another file using wheel group functions.
+
+This example fold everything except the cursor line :
+
+```
+    autocmd User WheelAfterJump norm zMzx
+```
+
+Auto follow
+
+If you wish the wheel to auto-follow the buffers you enter, you can add
+this autocommand :
+
+```vim
+    autocmd BufEnter * call wheel#projection#follow()
+```
+
+This means that each time you enter a buffer, the plugin will check if
+the filename is in the wheel. If true, it will adjust its state to match
+the current file.
+
+It is useful when you search with grep and the quickfix window, or when
+you edit a file with a classic vim command.
+
+Be aware that it will update the wheel cursor position of your previous
+buffer, which makes sense.
+
+Also note that if the file you edit is not in the wheel, the follow
+routine will do nothing.  If you want to edit a file and add it to the
+current group (circle), you can use `<plug>(wheel-add-file)`. It is
+bound to `<M-w>f` by default.
+
+To edit and add a buffer, you can use `<plug>(wheel-add-buffer)`, bound to
+`<M-w>b` by default.
+
+# Auto update
+
+If you want to update your cursor position each time you leave a buffer :
+
+```vim
+  autocmd BufLeave * call wheel#vortex#update()
+```
+
+# MRU files
+
+If you want to record a list of the files you edited without adding them
+to the wheel :
+
+```vim
+  autocmd BufRead * call wheel#attic#record()
+```
+
+# Yank wheel
+
+If you want to record your yanks/delete, you can add this autommand to
+your init file :
+
+```vim
+ autocmd TextYankPost * call wheel#codex#add()
+```
+
+# Example
+
+Here is an example of a complete autocommands configuration :
+
+```vim
+  " On vim enter, for autoreading
+  autocmd VimEnter * call wheel#void#init()
+  " On vim leave, for autowriting
+  autocmd VimLeave * call wheel#void#exit()
+  " Executed after jumping to a location
+  autocmd User WheelAfterJump norm zMzx
+  " For current wheel location to auto follow buffer change
+  autocmd BufEnter * call wheel#projection#follow()
+  " Update location line & col before leaving a window
+  autocmd BufLeave * call wheel#vortex#update()
+  " Add current file to MRU files
+  autocmd BufRead * call wheel#attic#record()
+  " To record your yanks in the yank wheel
+  autocmd TextYankPost * call wheel#codex#add()
+```
