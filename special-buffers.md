@@ -92,10 +92,10 @@ the filter function.
 A space between two words is a logical and. So, `one two` will
 display lines containing both `one` and `two`.
 
-A pipe "|" in the middle of a word is a logical or. So, `one|two` will
+A pipe `|` in the middle of a word is a logical or. So, `one|two` will
 display lines containing `one` or `two`.
 
-A bang "!" beginning a filtering word is a logical not : all lines matching
+A bang `!` beginning a filtering word is a logical not : all lines matching
 this word will be removed from the buffer.
 
 ## Input history
