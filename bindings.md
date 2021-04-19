@@ -48,7 +48,9 @@ higher this option, the more mappings available.
 
 E.g., if you set it to 2 :
 
-    let g:wheel_config.prefix = 2
+```vim
+let g:wheel_config.prefix = 2
+```
 
 mappings levels 0, 1 and 2 will be available.
 
