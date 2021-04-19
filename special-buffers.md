@@ -20,18 +20,18 @@ The available actions depend on the buffer type :
   + Be sure you know what you’re doing
 - Reorganize tabs and windows
 
-Mandala~
+## Mandala
 
 A mandala is a synonym for a wheel special buffer.
 
-Wrapping up things~
+## Wrapping up things
 
 In normal mode, the keys `j`/`k` and `<up>`/`<down>` wrap the buffer :
 
 - If on the first line, `k` or `<up>` will go to the last line
 - If on the last line, `j` or `<down>` will go to the first line
 
-Filtering~
+## Filtering
 
 In most special buffers, the first line is left empty : it is used as
 an input line to filter the buffer. You can go to insert mode and filter
@@ -49,7 +49,7 @@ display lines containing `one` or `two`.
 A bang "!" beginning a filtering word is a logical not : all lines matching
 this word will be removed from the buffer.
 
-Input history~
+## Input history
 
 An input history is available in insert mode. You can insert the
 previous/next input with `<Up>`/`<Down>` or `<M-p>`/`<M-n>`.
@@ -58,14 +58,14 @@ The keys `<PageUp>`/`PageDown` or `<M-r>`/`<M-s>` will insert the
 previous/next input matching the beginning of the inserted line, until
 the cursor.
 
-Action~
+## Action
 
 The main keys are :
 
 - `<enter>` : trigger the default action, close the special buffer
 - `g<enter>` : trigger the default action, leave the special buffer opened
 
-Select entries~
+## Select entries
 
 Some special buffers will act on selected entries. You can hit :
 
@@ -74,7 +74,7 @@ Some special buffers will act on selected entries. You can hit :
 - `*` to select all visible lines
 - `|` to clear the selection of all visible lines
 
-Reload~
+## Reload
 
 Press `r` and the special buffer will reload its content.
 
@@ -106,14 +106,14 @@ This way, you can save a special buffer in case you need it later.
 Each menu has its own dedicated special buffer. You can filter the menu
 lines by entering words in insert mode.
 
-Action~
+## Action
 
 In menu buffers, `<tab>` is a synonym for `<enter>` : trigger action.
 
 Since there is no need to select multiple elements, `<space>` is a
 shortcut for `g<enter>` : launch action and leave the menu opened.
 
-Main menu~
+## Main menu
 
 The main menu is triggered with `<M-w>m` by default. From there, you
 can launch the action you want by pressing `<enter>` on its line. Same
@@ -122,7 +122,7 @@ thing for `g<enter>`, but it will leave the special buffer opened.
 The available actions are grouped by themes and folded. Just open a fold to
 access its content.
 
-Meta menu~
+## Meta menu
 
 Press `<M-w>=` to open the meta menu : each line in this buffer will
 launch a sub-menu. Each sub-menu holds the actions of the same category :
@@ -178,7 +178,7 @@ Same keys as above, but leave the navigation buffer opened :
 The navigation buffers also have context menus support.
 See |wheel-special-buffers-context|.
 
-Mappings~
+## Mappings
 
 The default mappings launching navigation buffers are :
 
@@ -199,11 +199,11 @@ The default mappings launching navigation buffers are :
 - `<M-w><M-l>`     : search files with `locate`
 - `<M-w><M-f>`     : search files with `find` in async mode
 
-Menus~
+## Menus
 
 The navigation buffers can also be launched from the main & meta menus.
 
-Folding~
+## Folding
 
 The map `<M-w><M-x>` opens a dedicated buffer where folds are used to
 reflect the tree structure of the Wheel : toruses, circles and locations.
@@ -211,7 +211,7 @@ reflect the tree structure of the Wheel : toruses, circles and locations.
 Filtering in that buffer will keep surrounding folds ; only non mathing
 empty folds will be removed.
 
-Selection~
+## Selection
 
 Pressing `<Space>` will toggle the selection of the current line. If a
 line is selected, it will begin with an asterisk. You can then open all
@@ -230,7 +230,7 @@ To validate your change, simply |:write| the buffer.
 The number of lines will be checked and, if there is missing or excedent
 lines, Wheel will refuse to apply your change.
 
-Mappings~
+## Mappings
 
 The default mappings launching reordering buffers are :
 
@@ -238,11 +238,11 @@ The default mappings launching reordering buffers are :
 - `<M-w><C-o>` : reorder circles
 - `<M-w>O`     : reorder toruses
 
-Menus~
+## Menus
 
 The reordering buffers can also be launched from the main & meta menus.
 
-Pressed the wrong button ?~
+## Pressed the wrong button ?
 
 If something goes wrong, you can quit the buffer and re-read the wheel
 variables with `<M-w>r`.
@@ -272,15 +272,15 @@ element from the wheel.
 
 To validate your change, simply |:write| the buffer.
 
-Mappings~
+## Mappings
 
 The default mapping is `<M-w><M-r>`.
 
-Menus~
+## Menus
 
 The reorganizing buffer can also be launched from the main & meta menus.
 
-Pressed the wrong button ?~
+## Pressed the wrong button ?
 
 If something goes wrong, you can quit the buffer and re-read the wheel
 variables with `<M-w>r`.
@@ -298,15 +298,15 @@ In this buffer, you can :
 
 To validate your change, simply |:write| the buffer.
 
-Mappings~
+## Mappings
 
 The default mapping is `<M-w>W`.
 
-Menus~
+## Menus
 
 This buffer can also be launched from the main & meta menus.
 
-From context menu~
+## From context menu
 
 This buffer can also be launched from the context menu of a tabs & windows
 navigation buffer.
@@ -318,7 +318,7 @@ The default mapping is `<M-w><M-g>`.
 The navigation mappings are the same as usual : activate a buffer line
 will open the right file at the right place.
 
-Context menu~
+## Context menu
 
 The context menu contains :
 
@@ -342,7 +342,7 @@ Note that :
 Anyway, it's always a good thing to do a backup of your files first,
 or even better, to work within a VCS repository, like git.
 
-Outline~
+## Outline
 
 The default mapping is `<M-w><M-o>`.
 
@@ -371,14 +371,14 @@ The available local maps are :
  - `p` : paste a yank after cursor, leave yank wheel opened
  - `P` : paste a yank before cursor, leave yank wheel opened
 
-List mode~
+## List mode
 
 The yank wheel buffer in list mode is launched by `<M-w>y`.
 
 Each line of the special buffer is one of your yanks, represented as a
 list, one element per line.
 
-Plain mode~
+## Plain mode
 
 The yank wheel buffer in plain mode is launched by `<M-w>p`.
 
@@ -392,12 +392,12 @@ on the mapping used :
  - `gp` : paste a yank characterwise after cursor, leave yank wheel opened
  - `gP` : paste a yank characterwise before cursor, leave yank wheel opened
 
-Visual mode~
+## Visual mode
 
 You can also go to visual mode and paste your selection. The paste is
 done characterwise.
 
-Menus~
+## Menus
 
 The yank wheel buffers can also be launched from the main & meta menus.
 
@@ -418,7 +418,7 @@ Examples :
 - `<M-w>:<M-w>`
 - `<M-w>:!ls -l % #`
 
-Async mode~
+## Async mode
 
 You can run a shell command in async mode and display the output in a
 special buffer.
