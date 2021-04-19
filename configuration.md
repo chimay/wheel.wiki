@@ -6,8 +6,8 @@ To facilitate the navigation between buffers, the following vim options
 can be useful :
 
 ```vim
-    set hidden
-    set bufhidden=hide
+set hidden
+set bufhidden=hide
 ```
 
 If you don't want to activate these options, remember to write your
@@ -26,8 +26,8 @@ Customization is done using the `g:wheel_config` dictionary. You must
 first initialize it :
 
 ```vim
-    let g:wheel_config       = {}
-    let g:wheel_config.maxim = {}
+let g:wheel_config       = {}
+let g:wheel_config.maxim = {}
 ```
 
 File
@@ -35,7 +35,7 @@ File
 File to save or load the wheel :
 
 ```vim
-    let g:wheel_config.file = '~/.local/share/wheel/auto.vim'
+let g:wheel_config.file = '~/.local/share/wheel/auto.vim'
 ```
 
 Note that the directory `~/.local/share/wheel` must exist.
@@ -48,13 +48,13 @@ Autoread
 Auto read torus file on startup if non null :
 
 ```vim
-    let g:wheel_config.autoread = 1
+let g:wheel_config.autoread = 1
 ```
 
 To enable it, you need to add an autocommand on vim enter :
 
 ```vim
-  autocmd VimEnter * call wheel#void#init()
+autocmd VimEnter * call wheel#void#init()
 ```
 
 Autowrite
@@ -62,13 +62,13 @@ Autowrite
 Auto write torus file on exit if non null :
 
 ```vim
-    let g:wheel_config.autowrite = 1
+let g:wheel_config.autowrite = 1
 ```
 
 To enable it, you need to add an autocommand on vim leave :
 
 ```vim
-    autocmd VimLeave * call wheel#void#exit()
+autocmd VimLeave * call wheel#void#exit()
 ```
 
 Backups
@@ -76,7 +76,7 @@ Backups
 Number of backup for the wheel file :
 
 ```vim
-    let g:wheel_config.backups = 3
+let g:wheel_config.backups = 3
 ```
 
 Assuming your wheel file is `auto.vim`, the backups will be named
@@ -90,7 +90,7 @@ Mappings
 Determine how many default mappings are available :
 
 ```vim
-    let g:wheel_config.mappings = 10
+let g:wheel_config.mappings = 10
 ```
 
 See |wheel-mappings-levels| for more information.
@@ -100,7 +100,7 @@ Prefix
 Prefix for mappings of level 0, 1, 2 :
 
 ```vim
-    let g:wheel_config.prefix = '<my-wonderful-prefix>'
+let g:wheel_config.prefix = '<my-wonderful-prefix>'
 ```
 
 It's `<M-w>` by default.  See |wheel-mappings-prefix| for more
@@ -111,7 +111,7 @@ Cd project
 Try to change directory to project root if > 0 :
 
 ```vim
-    let g:wheel_config.cd_project = 1
+let g:wheel_config.cd_project = 1
 ```
 
 To find the right folder, the plugin looks at files or dirs listed in
@@ -123,8 +123,8 @@ File(s) or directories(s) marking a project root. Can take a string or
 list value. :
 
 ```vim
-    let g:wheel_config.project_markers = '.git'
-    let g:wheel_config.project_markers = ['.git', '.my-project-root']
+let g:wheel_config.project_markers = '.git'
+let g:wheel_config.project_markers = ['.git', '.my-project-root']
 ```
 
 Locate database
@@ -132,7 +132,7 @@ Locate database
 If you want to use a custom database when using `locate` :
 
 ```vim
-  let g:wheel_config.locate_db = '~/my_locate.db'
+let g:wheel_config.locate_db = '~/my_locate.db'
 ```
 
 Max number of elements in history
@@ -140,7 +140,7 @@ Max number of elements in history
 Maximum number of elements in the wheel history :
 
 ```vim
-    let g:wheel_config.maxim.history = 50
+let g:wheel_config.maxim.history = 50
 ```
 
 Max number of elements in input history
@@ -148,7 +148,7 @@ Max number of elements in input history
 Maximum number of elements in the wheel history :
 
 ```vim
-    let g:wheel_config.maxim.input = 100
+let g:wheel_config.maxim.input = 100
 ```
 
 Max number of elements in mru
@@ -156,7 +156,7 @@ Max number of elements in mru
 Maximum number of elements in mru :
 
 ```vim
-  let g:wheel_config.maxim.mru = 120
+let g:wheel_config.maxim.mru = 120
 ```
 
 Max number of elements in yank wheel
@@ -164,7 +164,7 @@ Max number of elements in yank wheel
 Maximum number of elements in the yank wheel :
 
 ```vim
-    let g:wheel_config.maxim.yanks = 300
+let g:wheel_config.maxim.yanks = 300
 ```
 
 Max size of a yank in yank wheel
@@ -172,7 +172,7 @@ Max size of a yank in yank wheel
 Maximum size of elements in the yank wheel :
 
 ```vim
-    let g:wheel_config.maxim.yank_size = 3000
+let g:wheel_config.maxim.yank_size = 3000
 ```
 
 Max layers in special buffers
@@ -180,7 +180,7 @@ Max layers in special buffers
 Maximum size of layer stack in special buffers :
 
 ```vim
-	let g:wheel_config.maxim.layers = 10
+let g:wheel_config.maxim.layers = 10
 ```
 
 Max number of tabs
@@ -188,7 +188,7 @@ Max number of tabs
 Maximum number of tabs in tab layouts :
 
 ```vim
-  let g:wheel_config.maxim.tabs = 12
+let g:wheel_config.maxim.tabs = 12
 ```
 
 Max number or horizontal splits
@@ -196,7 +196,7 @@ Max number or horizontal splits
 Maximum number of horizontal splits in layouts :
 
 ```vim
-  let g:wheel_config.maxim.horizontal = 3
+let g:wheel_config.maxim.horizontal = 3
 ```
 
 Max number or vertical splits
@@ -204,7 +204,7 @@ Max number or vertical splits
 Maximum number of vertical splits in layouts :
 
 ```vim
-  let g:wheel_config.maxim.vertical = 4
+let g:wheel_config.maxim.vertical = 4
 ```
 
 Tabline
@@ -214,7 +214,7 @@ Tabline
 If you want wheel to manage your tabline, use this function :
 
 ```vim
-  set tabline=%!wheel#status#tabline()
+set tabline=%!wheel#status#tabline()
 ```
 
 ## Gui tabs of gvim
@@ -223,7 +223,7 @@ If you are using gui tabs in gvim, you can ask wheel to manage the
 labels :
 
 ```vim
-  set guitablabel=%{wheel#status#guitablabel()}
+set guitablabel=%{wheel#status#guitablabel()}
 ```
 
 ## Gui tabs of nvim-qt
@@ -235,9 +235,9 @@ Example
 Here is an example of a complete configuration :
 
 ```vim
-  " Init
-  let g:wheel_config={}
-  let g:wheel_config.maxim={}
+" Init
+let g:wheel_config={}
+let g:wheel_config.maxim={}
 
   " The file where toruses and circles will be stored and read
   let g:wheel_config.file = '~/.local/share/wheel/auto.vim'
