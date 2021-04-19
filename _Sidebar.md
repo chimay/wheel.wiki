@@ -3,5 +3,3 @@
 [[examples]]
 
 [[special-buffers]]
-
-[[menus]]
