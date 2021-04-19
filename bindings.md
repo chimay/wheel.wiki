@@ -28,7 +28,7 @@ Prefix for mappings of level 0, 1, 2 :
 
 ```
  let g:wheel_config.prefix = '<M-w>'
- ```
+```
 
 It's `<M-w>` by default.
 
@@ -320,7 +320,7 @@ and add them to your init file.
 Below is the default level 10. To customize it, first set your
 mapping level to less than 10, then copy and adapt the following lines :
 
-```
+~~~vim
 " Menus
 nmap <m-m>        <plug>(wheel-menu-main)
 nmap <m-=>        <plug>(wheel-menu-meta)
@@ -388,7 +388,7 @@ nmap <m-Tab>        <plug>(wheel-mandala-push)
 nmap <m-Backspace>  <plug>(wheel-mandala-pop)
 " Cycle mandala buffers
 nmap <m-space>      <plug>(wheel-mandala-forward)
-```
+~~~
 
 # Level 20
 
@@ -428,4 +428,3 @@ nmap <silent> <c-l> :nohl<cr><plug>(wheel-spiral-cursor)
 " same in insert mode
 imap <silent> <c-l> <esc>:nohl<cr><plug>(wheel-spiral-cursor)a
 ```
-
