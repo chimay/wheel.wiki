@@ -1,5 +1,54 @@
 <!-- vim: set filetype=markdown: -->
 
+<!-- vim-markdown-toc GFM -->
+
++ [Introduction](#introduction)
+	* [Mandala](#mandala)
+	* [Wrapping up things](#wrapping-up-things)
+	* [Filtering](#filtering)
+	* [Input history](#input-history)
+	* [Action](#action)
+	* [Select entries](#select-entries)
+	* [Reload](#reload)
++ [Layer stack](#layer-stack)
++ [Buffers stack](#buffers-stack)
++ [Menu buffers](#menu-buffers)
+	* [Action](#action-1)
+	* [Main menu](#main-menu)
+	* [Meta menu](#meta-menu)
++ [Context menus](#context-menus)
++ [Navigation buffers](#navigation-buffers)
+	* [Mappings](#mappings)
+	* [Menus](#menus)
+	* [Folding](#folding)
+	* [Selection](#selection)
++ [Reordering buffers](#reordering-buffers)
+	* [Mappings](#mappings-1)
+	* [Menus](#menus-1)
+	* [Pressed the wrong button ?](#pressed-the-wrong-button-)
++ [Reorganizing buffers](#reorganizing-buffers)
+	* [Mappings](#mappings-2)
+	* [Menus](#menus-2)
+	* [Pressed the wrong button ?](#pressed-the-wrong-button--1)
++ [Reorganize tabs and windows](#reorganize-tabs-and-windows)
+	* [Mappings](#mappings-3)
+	* [Menus](#menus-3)
+	* [From context menu](#from-context-menu)
++ [Grep buffer](#grep-buffer)
+	* [Context menu](#context-menu)
+	* [Outline](#outline)
++ [Find buffer](#find-buffer)
++ [Yank buffer](#yank-buffer)
+	* [List mode](#list-mode)
+	* [Plain mode](#plain-mode)
+	* [Visual mode](#visual-mode)
+	* [Menus](#menus-4)
++ [Batch buffer](#batch-buffer)
++ [Command output buffer](#command-output-buffer)
+	* [Async mode](#async-mode)
+
+<!-- vim-markdown-toc -->
+
 # Introduction
 
 Special buffers allow you to perform Wheel operations intuitively, using

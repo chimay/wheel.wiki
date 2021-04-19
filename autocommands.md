@@ -1,5 +1,18 @@
 <!-- vim: set filetype=markdown: -->
 
+<!-- vim-markdown-toc GFM -->
+
++ [Auto read](#auto-read)
++ [Auto write](#auto-write)
++ [After jump](#after-jump)
++ [Auto follow](#auto-follow)
++ [Auto update](#auto-update)
++ [MRU files](#mru-files)
++ [Yank wheel](#yank-wheel)
++ [Example](#example)
+
+<!-- vim-markdown-toc -->
+
 # Auto read
 
 To enable autoread, you need to add an autocommand on vim enter :

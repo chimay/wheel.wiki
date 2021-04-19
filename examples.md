@@ -1,5 +1,14 @@
 <!-- vim: set filetype=markdown: -->
 
+<!-- vim-markdown-toc GFM -->
+
++ [Display some locations in tabs](#display-some-locations-in-tabs)
++ [Display matching files in splits](#display-matching-files-in-splits)
++ [Add a tab with a similar file](#add-a-tab-with-a-similar-file)
++ [Search and replace](#search-and-replace)
+
+<!-- vim-markdown-toc -->
+
 # Display some locations in tabs
 
 Just press `<M-w><space>` to launch the location navigator, select the

@@ -1,5 +1,38 @@
 `<!-- vim: set filetype=markdown: -->`
 
+<!-- vim-markdown-toc GFM -->
+
++ [Levels](#levels)
++ [Prefix](#prefix)
++ [List of available mappings](#list-of-available-mappings)
++ [Mnemonic](#mnemonic)
++ [Level 0](#level-0)
+	* [Menus](#menus)
+	* [Add](#add)
+	* [Next / previous](#next--previous)
+	* [Read / Write file](#read--write-file)
++ [Level 1](#level-1)
+	* [Special buffers](#special-buffers)
+	* [Rename](#rename)
+	* [Delete](#delete)
+	* [Switch](#switch)
+	* [History](#history)
++ [Level 2](#level-2)
+	* [Search inside files](#search-inside-files)
+	* [Search for files](#search-for-files)
+	* [Command output buffer](#command-output-buffer)
+	* [Yank wheel](#yank-wheel)
+	* [Reorganizing buffer](#reorganizing-buffer)
+	* [Managing special buffers](#managing-special-buffers)
+	* [Tabs](#tabs)
+	* [Windows](#windows)
+	* [Tabs & Windows](#tabs--windows)
++ [Level 10](#level-10)
++ [Level 20](#level-20)
++ [Other ideas](#other-ideas)
+
+<!-- vim-markdown-toc -->
+
 # Levels
 
 The mappings are organized in levels :
