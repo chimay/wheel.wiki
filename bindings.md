@@ -400,12 +400,15 @@ Some bindings that you may find useful :
 
 # List of plug maps
 
-To display the list of available plug mappings, just execute the following ex
-command :
+To display the list of available plug mappings, press `<M-w>:`,
+then answer :
 
 ```
     map <Plug>(wheel-
 ```
+
+to the prompt. You can then browse the plug wheel maps in a special
+wheel buffer.
 
 You can also find them in the file `autoload/wheel/centre.vim`, function
 `wheel#centre#plugs`. Their names are self explanatory.
