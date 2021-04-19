@@ -64,7 +64,6 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | a          | <M-w>a                | Add location to the current circle |
 | <C-a>      | <M-w><C-a>            | Add circle to the current torus    |
 | A          | <M-w>A                | Add torus to the wheel             |
-| ---------- | --------------------- | ---------------------------------- |
 | f          | <M-w>f                | Add file                           |
 | b          | <M-w>b                | Add buffer                         |
 | *          | <M-w>*                | Add files matching glob            |
@@ -75,10 +74,8 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | ---------- | --------------------- | ------------------------|
 | <left>     | <M-w><left>           | Go to previous location |
 | <right>    | <M-w><right>          | Go to next location     |
-| ---------- | --------------------- | ------------------------|
 | <C-left>   | <M-w><C-left>         | Go to previous circle   |
 | <C-right>  | <M-w><C-right>        | Go to next circle       |
-| ---------- | --------------------- | ------------------------|
 | <S-left>   | <M-w><S-left>         | Go to previous torus    |
 | <S-right>  | <M-w><S-right>        | Go to next torus        |
 
@@ -97,13 +94,10 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | <Space>    | <M-w><Space>          | Go to location                         |
 | <C-Space>  | <M-w><C-Space>        | Go to circle                           |
 | <S-Space>  | <M-w><S-Space>        | Go to torus                            |
-| ---------- | --------------------- | -------------------------------------- |
 | x          | <M-w>x                | Index of toruses > circles > locations |
 | <C-x>      | <M-w><C-x>            | Index of toruses > circles             |
 | <M-x>      | <M-w><M-x>            | Treeish index with folds               |
-| ---------- | --------------------- | -------------------------------------- |
 | h          | <M-w>h                | History index                          |
-| ---------- | --------------------- | -------------------------------------- |
 | o          | <M-w>o                | Reorder locations in current circle    |
 | <C-o>      | <M-w><C-o>            | Reorder circles in current torus       |
 | O          | <M-w>O                | Reorder toruses in wheel               |
@@ -215,19 +209,15 @@ window. Same idea with circles and toruses.
 | s          | <M-w>s                | Locations in horizontal splits   |
 | <C-s>      | <M-w><C-s>            | Circles in horizontal splits     |
 | S          | <M-w>S                | Toruses in horizontal splits     |
-| ---------- | --------------------- | -------------------------------- |
 | v          | <M-w>v                | Location in vertical splits      |
 | <C-v>      | <M-w><C-v>            | Circles in vertical splits       |
 | V          | <M-w>V                | Toruses in vertical splits       |
-| ---------- | --------------------- | -------------------------------- |
 | l          | <M-w>l                | Locations in main left layout    |
 | <C-l>      | <M-w><C-l>            | Circles in main left layout      |
 | L          | <M-w>L                | Toruses in main left layout      |
-| ---------- | --------------------- | -------------------------------- |
 | g          | <M-w>g                | Locations in grid layout         |
 | <C-g>      | <M-w><C-g>            | Circles in grid layout           |
 | G          | <M-w>G                | Toruses in grid layout           |
-| ---------- | --------------------- | -------------------------------- |
 | <up>       | <M-w><up>             | Rotate windows counter-clockwise |
 | <down>     | <M-w><down>           | Rotate windows clockwise         |
 
@@ -249,64 +239,50 @@ and add them to your init file.
 | -------------- | --------------------------------------------- |
 | <M-=>          | Meta menu                                     |
 | <M-m>          | Main menu                                     |
-| -------------- | --------------------------------------------- |
 | <M-Insert>     | Add location to the current circle            |
 | <M-Del>        | Delete current location                       |
-| -------------- | --------------------------------------------- |
 | <C-PageUp>     | Go to previous location                       |
 | <C-PageDown>   | Go to next location                           |
 | <C-Home>       | Go to previous circle                         |
 | <C-End>        | Go to next circle                             |
 | <S-Home>       | Go to previous torus                          |
 | <S-End>        | Go to next torus                              |
-| -------------- | --------------------------------------------- |
 | <S-PageUp>     | Go to newer location in history               |
 | <S-PageDown>   | Go to older location in history               |
-| -------------- | --------------------------------------------- |
 | <C-^>          | Alternate last two locations                  |
 | <M-C-^>        | Alternate in same torus, other circle         |
 | <M-PageUp>     | Alternate in same torus                       |
 | <M-PageDown>   | Alternate in same circle                      |
 | <M-Home>       | Alternate in other torus                      |
 | <M-End>        | Alternate in other circle                     |
-| -------------- | --------------------------------------------- |
 | <Space>        | Choose location in special buffer             |
 | <C-Space>      | Choose circle in special buffer               |
 | <S-Space>      | Choose torus in special buffer                |
 | <M-x>          | Choose element in wheel folding tree          |
 | <M-C-x>        | Index of toruses > circles > locations        |
 | <M-h>          | History index                                 |
-| -------------- | --------------------------------------------- |
 | <M-s>          | Occur in current file                         |
 | <M-g>          | Grep in current circle files                  |
 | <M-o>          | Outline in current circle files               |
 | <M-t>          | Tags                                          |
 | <M-j>          | Jumps                                         |
 | <M-c>          | Changes                                       |
-| -------------- | --------------------------------------------- |
 | <M-b>          | Buffers (opened files)                        |
 | <M-v>          | Tabs & windows in tree mode : visible buffers |
-| -------------- | --------------------------------------------- |
 | <M-u>          | Most Recently Used files not found in wheel   |
 | <M-l>          | Locate                                        |
 | <M-f>          | Find                                          |
-| -------------- | --------------------------------------------- |
 | <M-!>          | Buffer with output of ex or shell command     |
 | <M-&>          | Async shell command in special buffer         |
-| -------------- | --------------------------------------------- |
 | <M-r>          | Reorganize wheel elements                     |
 | <M-C-v>        | Reorganize tabs and windows                   |
-| -------------- | --------------------------------------------- |
 | <M-y>          | Paste yank wheel element in list mode         |
 | <M-p>          | Paste yank wheel element in plain mode        |
-| -------------- | --------------------------------------------- |
 | <M-z>          | Zoom : one tab, one window                    |
 | <C-S-Home>     | One location per tab                          |
 | <C-S-End>      | One location per window, main left layout     |
-| -------------- | --------------------------------------------- |
 | <C-S-PageUp>   | Rotate windows counter-clockwise              |
 | <C-S-PageDown> | Rotate windows clockwise                      |
-| -------------- | --------------------------------------------- |
 | <M-Tab>        | Save (push) special buffer                    |
 | <M-Backspace>  | Remove (pop) special buffer                   |
 | <M-Space>      | Cycle special buffers, rightward              |
