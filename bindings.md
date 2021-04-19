@@ -35,6 +35,35 @@ It's `<M-w>` by default.
 In the following discussion, I assume that you have kept the default
 prefix.
 
+# List of plug maps
+
+To display the list of available plug mappings, press `<M-w>:`,
+then answer :
+
+```
+    map <Plug>(wheel-
+```
+
+to the prompt. You can then browse the plug wheel maps in a special
+wheel buffer.
+
+To see mapped keys, you can also use `<M-w>:`, and answer :
+
+```
+    map <M-w>
+```
+
+to the prompt.
+
+You can also find them in the file `autoload/wheel/centre.vim`, function
+`wheel#centre#plugs`. Their names are self explanatory.
+
+Example of binding using a plug map :
+
+```
+    nmap <M-m> <Plug>(wheel-menu-main)
+```
+
 # Mnemonic
 
 Most mappings respect the following convention :
@@ -398,31 +427,3 @@ Some bindings that you may find useful :
     imap <silent> <c-l> <esc>:nohl<cr><plug>(wheel-spiral-cursor)a
 ```
 
-# List of plug maps
-
-To display the list of available plug mappings, press `<M-w>:`,
-then answer :
-
-```
-    map <Plug>(wheel-
-```
-
-to the prompt. You can then browse the plug wheel maps in a special
-wheel buffer.
-
-To see mapped keys, you can also use `<M-w>:`, and answer :
-
-```
-    map <M-w>
-```
-
-to the prompt.
-
-You can also find them in the file `autoload/wheel/centre.vim`, function
-`wheel#centre#plugs`. Their names are self explanatory.
-
-Example of binding using a plug map :
-
-```
-    nmap <M-m> <Plug>(wheel-menu-main)
-```
