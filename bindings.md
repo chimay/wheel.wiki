@@ -145,8 +145,8 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 
 | Prefix + | With default prefix | Action             |
 | -------- | ------------------- | -------------------|
-| r        | `<M-w>`r            | Load wheel file    |
-| w        | `<M-w>`w            | Save wheel in file |
+| `r`      | `<M-w>r`            | Load wheel file    |
+| `w`      | `<M-w>w`            | Save wheel in file |
 
 # Level 1
 ## Special buffers
@@ -156,29 +156,29 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | `<Space>`   | `<M-w><Space>`        | Go to location                         |
 | `<C-Space>` | `<M-w><C-Space>`      | Go to circle                           |
 | `<S-Space>` | `<M-w><S-Space>`      | Go to torus                            |
-| x           | `<M-w>`x              | Index of toruses > circles > locations |
+| `x`         | `<M-w>x`              | Index of toruses > circles > locations |
 | `<C-x>`     | `<M-w><C-x>`          | Index of toruses > circles             |
 | `<M-x>`     | `<M-w><M-x>`          | Treeish index with folds               |
-| h           | `<M-w>`h              | History index                          |
-| o           | `<M-w>`o              | Reorder locations in current circle    |
+| `h`         | `<M-w>h`              | History index                          |
+| `o`         | `<M-w>o`              | Reorder locations in current circle    |
 | `<C-o>`     | `<M-w><C-o>`          | Reorder circles in current torus       |
-| O           | `<M-w>`O              | Reorder toruses in wheel               |
+| `O`         | `<M-w>O`              | Reorder toruses in wheel               |
 
 ## Rename
 
 | Prefix + | With default prefix | Action                  |
 | -------- | ------------------- | ----------------------- |
-| n        | `<M-w>`n            | Rename current location |
+| `n`      | `<M-w>n`            | Rename current location |
 | `<C-n>`  | `<M-w><C-n>`        | Rename current circle   |
-| N        | `<M-w>`N            | Rename current torus    |
+| `N`      | `<M-w>N`            | Rename current torus    |
 
 ## Delete
 
 | Prefix + | With default prefix | Action                  |
 | -------- | ------------------- | ----------------------- |
-| d        | `<M-w>`d            | Delete current location |
+| `d`      | `<M-w>d`            | Delete current location |
 | `<C-d>`  | `<M-w><C-d>`        | Delete current circle   |
-| D        | `<M-w>`D            | Delete current torus    |
+| `D`      | `<M-w>D`            | Delete current torus    |
 
 ## Switch
 
@@ -194,7 +194,7 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | -----------  | ------------------- | ------------------------------- |
 | `<PageUp>`   | `<M-w><PageUp>`     | Go to newer location in history |
 | `<PageDown>` | `<M-w><PageDown>`   | Go to older location in history |
-| ^            | `<M-w>`^            | Alternate menu                  |
+| `^`            | `<M-w>`^            | Alternate menu                  |
 
 # Level 2
 ## Search inside files
@@ -205,8 +205,8 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | `<M-g>`  | `<M-w><M-g>`        | Search in circle files with grep     |
 | `<M-o>`  | `<M-w><M-o>`        | Outline : folds, markdown, org mode  |
 | `<M-t>`  | `<M-w><M-t>`        | Tags                                 |
-| j        | `<M-w>`j            | Jumps                                |
-| c        | `<M-w>`c            | Changes                              |
+| `j`      | `<M-w>j`            | Jumps                                |
+| `c`      | `<M-w>c`            | Changes                              |
 
 ## Search for files
 
@@ -223,22 +223,22 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 
 | Prefix + | With default prefix | Action                                           |
 | -------- | ------------------- | ------------------------------------------------ |
-| v        | `<M-w>`v            | Visible buffers displayed in tabs & windows      |
+| `v`      | `<M-w>v`            | Visible buffers displayed in tabs & windows      |
 | `<M-v>`  | `<M-w><M-v>`        | Tree view of buffers displayed in tabs & windows |
 
 ## Command output buffer
 
 | Prefix + | With default prefix | Action                      |
 | -------- | ------------------- | ----------------------------|
-| :        | `<M-w>`:            | Display ex or !shell output |
-| &        | `<M-w>`&            | Async sheel command         |
+| `:`      | `<M-w>:`            | Display ex or !shell output |
+| `&`      | `<M-w>&`            | Async sheel command         |
 
 ## Yank wheel
 
 | Prefix + | With default prefix | Action                    |
 | -------- | ------------------- | ------------------------- |
-| y        | `<M-w>`y            | Yank wheel in list mode   |
-| p        | `<M-w>`p            | Yank wheel in plain mode  |
+| `y`      | `<M-w>y`            | Yank wheel in list mode   |
+| `p`      | `<M-w>p`            | Yank wheel in plain mode  |
 
 ## Reorganizing buffer
 
@@ -253,7 +253,7 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | --------      | ------------------- | --------------------------------- |
 | `<Tab>`       | `<M-w><Tab>`        | Save (push) special buffer        |
 | `<Backspace>` | `<M-w><Backspace>`  | Remove (pop) special buffer       |
-| @             | `<M-w>`@            | Cycle special buffers, rightward  |
+| `@`           | `<M-w>@`            | Cycle special buffers, rightward  |
 | `<M-@>`       | `<M-w><M-@>`        | Cycle special buffers, leftward   |
 
 ## Layouts
@@ -270,31 +270,31 @@ one torus per tab and one circle per window.
 Note that all layout mappings use the subprefix `z`, so all layout maps begin
 with `<M-w>z`.
 
-| Prefix +   | With default prefix   | Action                                |
-| --------   | -------------------   | --------------------                  |
-| zz         |`<M-w>`z               | Zoom : one tab, one window            |
-| zt         |`<M-w>`t               | One location per tab                  |
-| `<C-t>`    |`<M-w><C-t>`           | One circle per tab                    |
-| zT         |`<M-w>`T               | One torus per tab                     |
-| zs         |`<M-w>`s               | Locations in horizontal splits        |
-| `<C-s>`    |`<M-w><C-s>`           | Circles in horizontal splits          |
-| zS         |`<M-w>`S               | Toruses in horizontal splits          |
-| zv         |`<M-w>`v               | Location in vertical splits           |
-| `<C-v>`    |`<M-w><C-v>`           | Circles in vertical splits            |
-| zV         |`<M-w>`V               | Toruses in vertical splits            |
-| zm         |`<M-w>`m               | Locations in main top layout          |
-| `<C-m>`    |`<M-w><C-m>`           | Circles in main top layout            |
-| zM         |`<M-w>`M               | Toruses in main top layout            |
-| zl         |`<M-w>`l               | Locations in main left layout         |
-| `<C-l>`    |`<M-w><C-l>`           | Circles in main left layout           |
-| zL         |`<M-w>`L               | Toruses in main left layout           |
-| zg         |`<M-w>`g               | Locations in grid layout              |
-| `<C-g>`    |`<M-w>`<C-g>           | Circles in grid layout                |
-| zG         |`<M-w>`G               | Toruses in grid layout                |
-| z&         |`<M-w>`&               | Circles in tabs, locations in windows |
-| `<M-&>`    |`<M-w><M-&>`           | Toruses in tabs, circles in windows   |
-| `<up>`     |`<M-w><up>`            | Rotate windows counter-clockwise      |
-| `<down>`   |`<M-w><down>`          | Rotate windows clockwise              |
+| Prefix + | With default prefix | Action                                |
+| -------- | ------------------- | ------------------------------------- |
+| `zz`     | `<M-w>z`            | Zoom : one tab, one window            |
+| `zt`     | `<M-w>t`            | One location per tab                  |
+| `<C-t>`  | `<M-w><C-t>`        | One circle per tab                    |
+| `zT`     | `<M-w>T`            | One torus per tab                     |
+| `zs`     | `<M-w>s`            | Locations in horizontal splits        |
+| `<C-s>`  | `<M-w><C-s>`        | Circles in horizontal splits          |
+| `zS`     | `<M-w>S`            | Toruses in horizontal splits          |
+| `zv`     | `<M-w>v`            | Location in vertical splits           |
+| `<C-v>`  | `<M-w><C-v>`        | Circles in vertical splits            |
+| `zV`     | `<M-w>V`            | Toruses in vertical splits            |
+| `zm`     | `<M-w>m`            | Locations in main top layout          |
+| `<C-m>`  | `<M-w><C-m>`        | Circles in main top layout            |
+| `zM`     | `<M-w>M`            | Toruses in main top layout            |
+| `zl`     | `<M-w>l`            | Locations in main left layout         |
+| `<C-l>`  | `<M-w><C-l>`        | Circles in main left layout           |
+| `zL`     | `<M-w>L`            | Toruses in main left layout           |
+| `zg`     | `<M-w>g`            | Locations in grid layout              |
+| `<C-g>`  | `<M-w>`<C-g>        | Circles in grid layout                |
+| `zG`     | `<M-w>G`            | Toruses in grid layout                |
+| `z`&     | `<M-w>&`            | Circles in tabs, locations in windows |
+| `<M-&>`  | `<M-w><M-&>`        | Toruses in tabs, circles in windows   |
+| `<up>`   | `<M-w><up>`         | Rotate windows counter-clockwise      |
+| `<down>` | `<M-w><down>`       | Rotate windows clockwise              |
 
 # Level 10
 
@@ -435,7 +435,7 @@ For debug only.
 
 | Prefix + | With default prefix | Action                               |
 | ---------| ------------------- | ------------------------------------ |
-| Z        | `<M-w>`Z            | Reset wheel variables to empty wheel |
+| `Z`        | `<M-w>`Z            | Reset wheel variables to empty wheel |
 
 # Other ideas
 
