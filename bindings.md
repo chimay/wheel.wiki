@@ -440,7 +440,8 @@ For debug only.
 
 Some bindings that you may find useful :
 
-   vim
+```vim
+let nmap = 'nmap <silent>'
 " switch element, with completion
 nmap <cr> <plug>(wheel-switch-location)
 " or
