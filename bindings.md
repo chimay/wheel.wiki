@@ -20,6 +20,7 @@
 + [Level 2](#level-2)
 	* [Search inside files](#search-inside-files)
 	* [Search for files](#search-for-files)
+	* [Tabs & windows](#tabs--windows)
 	* [Command output buffer](#command-output-buffer)
 	* [Yank wheel](#yank-wheel)
 	* [Reorganizing buffer](#reorganizing-buffer)
@@ -218,6 +219,13 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | `<M-l>`    | `<M-w><M-l>`      | Search files with locate                         |
 | `<M-f>`    | `<M-w><M-f>`      | Search files with find in async mode             |
 
+## Tabs & windows
+
+| Prefix + | With default prefix | Action                                           |
+| -------- | ------------------- | ------------------------------------------------ |
+| v        | `<M-w>`v            | Visible buffers displayed in tabs & windows      |
+| `<M-v>`  | `<M-w><M-v>`        | Tree view of buffers displayed in tabs & windows |
+
 ## Command output buffer
 
 | Prefix + | With default prefix | Action                      |
@@ -237,7 +245,7 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | Prefix + | With default prefix | Action                    |
 | -------- | ------------------- | ------------------------- |
 | `<M-r>`  | `<M-w><M-r>`        | Reorganize wheel elements |
-| W        | `<M-w>`W            | Reorganize tabs & windows |
+| `<C-r>`  | `<M-w><C-r>`        | Reorganize tabs & windows |
 
 ## Managing special buffers
 
@@ -351,72 +359,74 @@ mapping level to less than 10, then copy and adapt the following lines :
 
 ~~~vim
 " Menus
-nmap`<m-m>`      `<plug>`wheel-menu-main)
-nmap`<m-=>`      `<plug>`wheel-menu-meta)
+exe nmap '<m-m>          <plug>(wheel-menu-main)'
+exe nmap '<m-=>          <plug>(wheel-menu-meta)'
 " Add, Delete
-nmap`<m-insert>` `<plug>`wheel-add-here)
-nmap`<m-del>`    `<plug>`wheel-delete-location)
+exe nmap '<m-insert>     <plug>(wheel-add-here)'
+exe nmap '<m-del>        <plug>(wheel-delete-location)'
 " Next / Previous
-nmap`<c-pageup>` `<plug>`wheel-previous-location)
-nmap`<c-pagedown>`<plug>(wheel-next-location)
-nmap`<c-home>`   `<plug>`wheel-previous-circle)
-nmap`<c-end>`    `<plug>`wheel-next-circle)
-nmap`<s-home>`   `<plug>`wheel-previous-torus)
-nmap`<s-end>`    `<plug>`wheel-next-torus)
+exe nmap '<c-pageup>     <plug>(wheel-previous-location)'
+exe nmap '<c-pagedown>   <plug>(wheel-next-location)'
+exe nmap '<c-home>       <plug>(wheel-previous-circle)'
+exe nmap '<c-end>        <plug>(wheel-next-circle)'
+exe nmap '<s-home>       <plug>(wheel-previous-torus)'
+exe nmap '<s-end>        <plug>(wheel-next-torus)'
 " History
-nmap`<s-pageup>`   `<plug>`wheel-history-newer)
-nmap`<s-pagedown>` `<plug>`wheel-history-older)
+exe nmap '<s-pageup>     <plug>(wheel-history-newer)'
+exe nmap '<s-pagedown>   <plug>(wheel-history-older)'
 " Alternate
-nmap`<c-^>`      `<plug>`wheel-alternate-anywhere)
-nmap`<m-c-^>`    `<plug>`wheel-alternate-same-torus-other-circle)
-nmap`<m-pageup>` `<plug>`wheel-alternate-same-torus)
-nmap`<m-pagedown>`<plug>(wheel-alternate-same-circle)
-nmap`<m-home>`   `<plug>`wheel-alternate-other-torus)
-nmap`<m-end>`    `<plug>`wheel-alternate-other-circle)
+exe nmap '<c-^>          <plug>(wheel-alternate-anywhere)'
+exe nmap '<m-c-^>        <plug>(wheel-alternate-same-torus-other-circle)'
+exe nmap '<m-pageup>     <plug>(wheel-alternate-same-torus)'
+exe nmap '<m-pagedown>   <plug>(wheel-alternate-same-circle)'
+exe nmap '<m-home>       <plug>(wheel-alternate-other-torus)'
+exe nmap '<m-end>        <plug>(wheel-alternate-other-circle)'
 " Navigation buffers
-nmap`<space>`    `<plug>`wheel-navigation-location)
-nmap`<c-space>`  `<plug>`wheel-navigation-circle)
-nmap`<s-space>`  `<plug>`wheel-navigation-torus)
-nmap`<m-x>`      `<plug>`wheel-tree)
-nmap`<m-c-x>`    `<plug>`wheel-index-locations)
-nmap`<m-h>`      `<plug>`wheel-history)
+exe nmap '<space>        <plug>(wheel-navigation-location)'
+exe nmap '<c-space>      <plug>(wheel-navigation-circle)'
+exe nmap '<s-space>      <plug>(wheel-navigation-torus)'
+exe nmap '<m-x>          <plug>(wheel-tree)'
+exe nmap '<m-c-x>        <plug>(wheel-index-locations)'
+exe nmap '<m-h>          <plug>(wheel-history)'
 " Opened files
-nmap`<m-b>`        `<plug>`wheel-opened-files)
+exe nmap '<m-b>          <plug>(wheel-opened-files)'
 " Tabs & windows : visible buffers in tree mode
-nmap`<m-v>`        `<plug>`wheel-tabwins-tree)
-nmap`<m-c-v>`      `<plug>`wheel-reorg-tabwins)
+exe nmap '<m-v>          <plug>(wheel-tabwins-tree)'
 " Search inside files
-nmap`<m-s>`        `<plug>`wheel-occur)
-nmap`<m-g>`        `<plug>`wheel-grep)
-nmap`<m-o>`        `<plug>`wheel-outline)
-nmap`<m-t>`        `<plug>`wheel-tags)
-nmap`<m-j>`        `<plug>`wheel-jumps)
-nmap`<m-c>`        `<plug>`wheel-changes)
+exe nmap '<m-s>          <plug>(wheel-occur)'
+exe nmap '<m-g>          <plug>(wheel-grep)'
+exe nmap '<m-o>          <plug>(wheel-outline)'
+exe nmap '<m-t>          <plug>(wheel-tags)'
+exe nmap '<m-j>          <plug>(wheel-jumps)'
+exe nmap '<m-c>          <plug>(wheel-changes)'
 " Search for files
-nmap`<m-u>`        `<plug>`wheel-mru)
-nmap`<m-l>`        `<plug>`wheel-locate)
-nmap`<m-f>`        `<plug>`wheel-find)
+exe nmap '<m-u>          <plug>(wheel-mru)'
+exe nmap '<m-l>          <plug>(wheel-locate)'
+exe nmap '<m-f>          <plug>(wheel-find)'
 " Command
-nmap`<m-!>`        `<plug>`wheel-command)
-nmap`<m-&>`        `<plug>`wheel-async)
+exe nmap '<m-!>          <plug>(wheel-command)'
+exe nmap '<m-&>          <plug>(wheel-async)'
 " Reshaping buffers
-nmap`<m-r>`        `<plug>`wheel-reorganize)
+" wheel
+exe nmap '<m-r>          <plug>(wheel-reorganize)'
+" tabs & windows : visible buffers in tree mode
+exe nmap '<m-c-v>        <plug>(wheel-reorg-tabwins)'
 " Yank
-nmap`<m-y>`        `<plug>`wheel-yank-list)
-nmap`<m-p>`        `<plug>`wheel-yank-plain)
+exe nmap '<m-y>          <plug>(wheel-yank-list)'
+exe nmap '<m-p>          <plug>(wheel-yank-plain)'
 " Windows
-nmap`<m-z>`        `<plug>`wheel-zoom)
-nmap`<c-s-home>`   `<plug>`wheel-tabs-locations)
-nmap`<c-s-end>`    `<plug>`wheel-mainleft-locations)
-" Rotate windows
-nmap`<c-s-pageup>` `<plug>`wheel-rotate-counter-clockwise)
-nmap`<c-s-pagedown>`<plug>(wheel-rotate-clockwise)
+exe nmap '<m-z>          <plug>(wheel-zoom)'
+exe nmap '<c-s-home>     <plug>(wheel-tabs-locations)'
+exe nmap '<c-s-end>      <plug>(wheel-main-left-locations)'
+" Rotating windows
+exe nmap '<c-s-pageup>   <plug>(wheel-rotate-counter-clockwise)'
+exe nmap '<c-s-pagedown> <plug>(wheel-rotate-clockwise)'
 " Save (push) mandala buffer
-nmap`<m-Tab>`      `<plug>`wheel-mandala-push)
+exe nmap '<m-Tab>        <plug>(wheel-mandala-push)'
 " Remove (pop) mandala buffer
-nmap`<m-Backspace>``<plug>`wheel-mandala-pop)
+exe nmap '<m-Backspace>  <plug>(wheel-mandala-pop)'
 " Cycle mandala buffers
-nmap`<m-space>`    `<plug>`wheel-mandala-forward)
+exe nmap '<m-space>      <plug>(wheel-mandala-forward)'
 ~~~
 
 # Level 20

@@ -244,8 +244,8 @@ The default mappings launching navigation buffers are :
 - `<M-w><C-x>`     : index of toruses > circles
 - `<M-w><M-x>`     : index with folds (see below)
 - `<M-w><M-b>`     : switch to buffer (opened file)
-- `<M-w><M-w>`     : switch to tab & window (tree fold mode)
-- `<M-w><C-w>`     : switch to tab & window (plain mode)
+- `<M-w>v`         : switch to visible buffer in tab & window (plain mode)
+- `<M-w><M-v>`     : switch to visible buffer in tab & window (tree fold mode)
 - `<M-w><M-s>`     : occur in current file
 - `<M-w><M-g>`     : grep in circle files
 - `<M-w><M-o>`     : outline headers in circle files
