@@ -191,11 +191,14 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 
 ## History
 
-| Prefix +    | With default prefix | Action                          |
-| ----------- | ------------------- | ------------------------------- |
-| `<Up>`      | `<M-w><PageUp>`     | Go to newer location in history |
-| `<Down>`    | `<M-w><PageDown>`   | Go to older location in history |
-| `^`         | `<M-w>`^            | Alternate menu                  |
+| Prefix +    | With default prefix | Action                                        |
+| ----------- | ------------------- | --------------------------------------------- |
+| `<Up>`      | `<M-w><PageUp>`     | Go to newer location in history               |
+| `<Down>`    | `<M-w><PageDown>`   | Go to older location in history               |
+| `^`         | `<M-w>`^            | Alternate menu                                |
+| `<C-^>`     | `<M-w><C-^>`        | Alternate anywhere                            |
+| `<M-^>`     | `<M-w><M-^>`        | Alternate in the same circle                  |
+| `<M-C-^>`   | `<M-w><M-C-^>`      | Alternate in another circle of the same torus |
 
 # Level 2
 ## Search for files
@@ -376,11 +379,8 @@ exe nmap '<s-pageup>     <plug>(wheel-history-newer)'
 exe nmap '<s-pagedown>   <plug>(wheel-history-older)'
 " Alternate
 exe nmap '<c-^>          <plug>(wheel-alternate-anywhere)'
+exe nmap '<m-^>          <plug>(wheel-alternate-same-circle)'
 exe nmap '<m-c-^>        <plug>(wheel-alternate-same-torus-other-circle)'
-exe nmap '<m-pageup>     <plug>(wheel-alternate-same-torus)'
-exe nmap '<m-pagedown>   <plug>(wheel-alternate-same-circle)'
-exe nmap '<m-home>       <plug>(wheel-alternate-other-torus)'
-exe nmap '<m-end>        <plug>(wheel-alternate-other-circle)'
 " Navigation buffers
 exe nmap '<space>        <plug>(wheel-navigation-location)'
 exe nmap '<c-space>      <plug>(wheel-navigation-circle)'
@@ -414,8 +414,10 @@ exe nmap '<m-c-r>        <plug>(wheel-reorg-tabwins)'
 " Yank
 exe nmap '<m-y>          <plug>(wheel-yank-list)'
 exe nmap '<m-p>          <plug>(wheel-yank-plain)'
-" Windows
+" Layouts
 exe nmap '<m-z>          <plug>(wheel-zoom)'
+exe nmap '<m-pageup>     <plug>(wheel-rotate-counter-clockwise)'
+exe nmap '<m-pagedown>   <plug>(wheel-rotate-clockwise)'
 " Save (push) mandala buffer
 exe nmap '<m-Tab>        <plug>(wheel-mandala-push)'
 " Remove (pop) mandala buffer
