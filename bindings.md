@@ -24,9 +24,7 @@
 	* [Yank wheel](#yank-wheel)
 	* [Reorganizing buffer](#reorganizing-buffer)
 	* [Managing special buffers](#managing-special-buffers)
-	* [Tabs](#tabs)
-	* [Windows](#windows)
-	* [Tabs & Windows](#tabs--windows)
+	* [Layouts](#layouts)
 + [Level 10](#level-10)
 + [Level 20](#level-20)
 + [Other ideas](#other-ideas)
@@ -62,7 +60,7 @@ looking for ideas of non-prefix mappings.
 Prefix for mappings of level 0, 1, 2 :
 
 ```vim
- let g:wheel_config.prefix = '<M-w>'
+ let g:wheel_config.prefix = `<M-w>`
 ```
 
 It's `<M-w>` by default.
@@ -76,7 +74,7 @@ To display the list of available plug mappings, press `<M-w>:`,
 then answer :
 
 ```vim
-map <Plug>(wheel-
+map`<Plug>`wheel-
 ```
 
 to the prompt. You can then browse the plug wheel maps in a special
@@ -96,7 +94,7 @@ You can also find them in the file `autoload/wheel/centre.vim`, function
 Example of binding using a plug map :
 
 ```vim
-nmap <M-m> <Plug>(wheel-menu-main)
+nmap`<M-m>`<Plug>(wheel-menu-main)
 ```
 
 # Mnemonic
@@ -109,7 +107,6 @@ Most mappings respect the following convention :
 - prefix + `<M-letter>` : alternative operation
 
 # Level 0
-
 ## Menus
 
 The most important mapping is `<M-w>`m` : it launches a menu in a
@@ -151,7 +148,6 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | w        | `<M-w>`w            | Save wheel in file |
 
 # Level 1
-
 ## Special buffers
 
 | Prefix +    | With default prefix   | Action                                 |
@@ -200,7 +196,6 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | ^            | `<M-w>`^            | Alternate menu                  |
 
 # Level 2
-
 ## Search inside files
 
 | Prefix + | With default prefix | Action                               |
@@ -253,46 +248,53 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | @             | `<M-w>`@            | Cycle special buffers, rightward  |
 | `<M-@>`       | `<M-w><M-@>`        | Cycle special buffers, leftward   |
 
-## Tabs
+## Layouts
 
 You can display all locations of the current circle, one location per
-tab. Same idea with circles and toruses.
+tab or window. Same idea with circles and toruses.
 
-| Prefix + | With default prefix | Action               |
-| -------- | ------------------- | -------------------- |
-| t        | `<M-w>`t            | One location per tab |
-| `<C-t>`  | `<M-w><C-t>`        | One circle per tab   |
-| T        | `<M-w>`T            | One torus per tab    |
+Available layouts are : horizontal or vertical split, main top, main
+left, grid.
 
-## Windows
+You can also display one circle per tab, and one location per window, or
+one torus per tab and one circle per window.
 
-You can display all locations of the current circle, one location per
-window. Same idea with circles and toruses.
+Note that all layout mappings use the subprefix `z`, so all layout maps begin
+with `<M-w>z`.
 
-| Prefix +   | With default prefix   | Action                           |
-| ---------- | --------------------- | -------------------------------- |
-| s          | `<M-w>`s              | Locations in horizontal splits   |
-| `<C-s>`    | `<M-w><C-s>`          | Circles in horizontal splits     |
-| S          | `<M-w>`S              | Toruses in horizontal splits     |
-| v          | `<M-w>`v              | Location in vertical splits      |
-| `<C-v>`    | `<M-w><C-v>`          | Circles in vertical splits       |
-| V          | `<M-w>`V              | Toruses in vertical splits       |
-| l          | `<M-w>`l              | Locations in main left layout    |
-| `<C-l>`    | `<M-w><C-l>`          | Circles in main left layout      |
-| L          | `<M-w>`L              | Toruses in main left layout      |
-| g          | `<M-w>`g              | Locations in grid layout         |
-| `<C-g>`    | `<M-w><C-g>`          | Circles in grid layout           |
-| G          | `<M-w>`G              | Toruses in grid layout           |
-| `<up>`     | `<M-w><up>`           | Rotate windows counter-clockwise |
-| `<down>`   | `<M-w><down>`         | Rotate windows clockwise         |
-
-## Tabs & Windows
-
-| Prefix + | With default prefix | Action                               |
-| -------- | ------------------- | ------------------------------------ |
-| z        | `<M-w>`z            | Zoom : one tab, one window           |
-| P        | `<M-w>`P            | Toruses in tabs, circles in windows  |
-| `<C-p>`  | `<M-w><C-p>`        | Circes in tabs, locations in windows |
+| Prefix +   | With default prefix   | Action                                |
+| --------   | -------------------   | --------------------                  |
+| zz         |`<M-w>`z               | Zoom : one tab, one window            |
+| --------   | -------------------   | --------------------                  |
+| zt         |`<M-w>`t               | One location per tab                  |
+| `<C-t>`    |`<M-w><C-t>`           | One circle per tab                    |
+| zT         |`<M-w>`T               | One torus per tab                     |
+| ---------- | --------------------- | --------------------------------      |
+| zs         |`<M-w>`s               | Locations in horizontal splits        |
+| `<C-s>`    |`<M-w><C-s>`           | Circles in horizontal splits          |
+| zS         |`<M-w>`S               | Toruses in horizontal splits          |
+| ---------- | --------------------- | --------------------------------      |
+| zv         |`<M-w>`v               | Location in vertical splits           |
+| `<C-v>`    |`<M-w><C-v>`           | Circles in vertical splits            |
+| zV         |`<M-w>`V               | Toruses in vertical splits            |
+| ---------- | --------------------- | --------------------------------      |
+| zm         |`<M-w>`m               | Locations in main top layout          |
+| `<C-m>`    |`<M-w><C-m>`           | Circles in main top layout            |
+| zM         |`<M-w>`M               | Toruses in main top layout            |
+| ---------- | --------------------- | --------------------------------      |
+| zl         |`<M-w>`l               | Locations in main left layout         |
+| `<C-l>`    |`<M-w><C-l>`           | Circles in main left layout           |
+| zL         |`<M-w>`L               | Toruses in main left layout           |
+| ---------- | --------------------- | --------------------------------      |
+| zg         |`<M-w>`g               | Locations in grid layout              |
+| `<C-g>`    |`<M-w>`<C-g>           | Circles in grid layout                |
+| zG         |`<M-w>`G               | Toruses in grid layout                |
+| --------   | -------------------   | ------------------------------------  |
+| z&         |`<M-w>`&               | Circles in tabs, locations in windows |
+| `<M-&>`    |`<M-w><M-&>`           | Toruses in tabs, circles in windows   |
+| ---------- | --------------------- | --------------------------------      |
+| `<up>`     |`<M-w><up>`            | Rotate windows counter-clockwise      |
+| `<down>`   |`<M-w><down>`          | Rotate windows clockwise              |
 
 # Level 10
 
@@ -357,72 +359,72 @@ mapping level to less than 10, then copy and adapt the following lines :
 
 ~~~vim
 " Menus
-nmap <m-m>        <plug>(wheel-menu-main)
-nmap <m-=>        <plug>(wheel-menu-meta)
+nmap`<m-m>`      `<plug>`wheel-menu-main)
+nmap`<m-=>`      `<plug>`wheel-menu-meta)
 " Add, Delete
-nmap <m-insert>   <plug>(wheel-add-here)
-nmap <m-del>      <plug>(wheel-delete-location)
+nmap`<m-insert>` `<plug>`wheel-add-here)
+nmap`<m-del>`    `<plug>`wheel-delete-location)
 " Next / Previous
-nmap <c-pageup>   <plug>(wheel-previous-location)
-nmap <c-pagedown> <plug>(wheel-next-location)
-nmap <c-home>     <plug>(wheel-previous-circle)
-nmap <c-end>      <plug>(wheel-next-circle)
-nmap <s-home>     <plug>(wheel-previous-torus)
-nmap <s-end>      <plug>(wheel-next-torus)
+nmap`<c-pageup>` `<plug>`wheel-previous-location)
+nmap`<c-pagedown>`<plug>(wheel-next-location)
+nmap`<c-home>`   `<plug>`wheel-previous-circle)
+nmap`<c-end>`    `<plug>`wheel-next-circle)
+nmap`<s-home>`   `<plug>`wheel-previous-torus)
+nmap`<s-end>`    `<plug>`wheel-next-torus)
 " History
-nmap <s-pageup>     <plug>(wheel-history-newer)
-nmap <s-pagedown>   <plug>(wheel-history-older)
+nmap`<s-pageup>`   `<plug>`wheel-history-newer)
+nmap`<s-pagedown>` `<plug>`wheel-history-older)
 " Alternate
-nmap <c-^>        <plug>(wheel-alternate-anywhere)
-nmap <m-c-^>      <plug>(wheel-alternate-same-torus-other-circle)
-nmap <m-pageup>   <plug>(wheel-alternate-same-torus)
-nmap <m-pagedown> <plug>(wheel-alternate-same-circle)
-nmap <m-home>     <plug>(wheel-alternate-other-torus)
-nmap <m-end>      <plug>(wheel-alternate-other-circle)
+nmap`<c-^>`      `<plug>`wheel-alternate-anywhere)
+nmap`<m-c-^>`    `<plug>`wheel-alternate-same-torus-other-circle)
+nmap`<m-pageup>` `<plug>`wheel-alternate-same-torus)
+nmap`<m-pagedown>`<plug>(wheel-alternate-same-circle)
+nmap`<m-home>`   `<plug>`wheel-alternate-other-torus)
+nmap`<m-end>`    `<plug>`wheel-alternate-other-circle)
 " Navigation buffers
-nmap <space>      <plug>(wheel-navigation-location)
-nmap <c-space>    <plug>(wheel-navigation-circle)
-nmap <s-space>    <plug>(wheel-navigation-torus)
-nmap <m-x>        <plug>(wheel-tree)
-nmap <m-c-x>      <plug>(wheel-index-locations)
-nmap <m-h>        <plug>(wheel-history)
+nmap`<space>`    `<plug>`wheel-navigation-location)
+nmap`<c-space>`  `<plug>`wheel-navigation-circle)
+nmap`<s-space>`  `<plug>`wheel-navigation-torus)
+nmap`<m-x>`      `<plug>`wheel-tree)
+nmap`<m-c-x>`    `<plug>`wheel-index-locations)
+nmap`<m-h>`      `<plug>`wheel-history)
 " Opened files
-nmap <m-b>          <plug>(wheel-opened-files)
+nmap`<m-b>`        `<plug>`wheel-opened-files)
 " Tabs & windows : visible buffers in tree mode
-nmap <m-v>          <plug>(wheel-tabwins-tree)
-nmap <m-c-v>        <plug>(wheel-reorg-tabwins)
+nmap`<m-v>`        `<plug>`wheel-tabwins-tree)
+nmap`<m-c-v>`      `<plug>`wheel-reorg-tabwins)
 " Search inside files
-nmap <m-s>          <plug>(wheel-occur)
-nmap <m-g>          <plug>(wheel-grep)
-nmap <m-o>          <plug>(wheel-outline)
-nmap <m-t>          <plug>(wheel-tags)
-nmap <m-j>          <plug>(wheel-jumps)
-nmap <m-c>          <plug>(wheel-changes)
+nmap`<m-s>`        `<plug>`wheel-occur)
+nmap`<m-g>`        `<plug>`wheel-grep)
+nmap`<m-o>`        `<plug>`wheel-outline)
+nmap`<m-t>`        `<plug>`wheel-tags)
+nmap`<m-j>`        `<plug>`wheel-jumps)
+nmap`<m-c>`        `<plug>`wheel-changes)
 " Search for files
-nmap <m-u>          <plug>(wheel-mru)
-nmap <m-l>          <plug>(wheel-locate)
-nmap <m-f>          <plug>(wheel-find)
+nmap`<m-u>`        `<plug>`wheel-mru)
+nmap`<m-l>`        `<plug>`wheel-locate)
+nmap`<m-f>`        `<plug>`wheel-find)
 " Command
-nmap <m-!>          <plug>(wheel-command)
-nmap <m-&>          <plug>(wheel-async)
+nmap`<m-!>`        `<plug>`wheel-command)
+nmap`<m-&>`        `<plug>`wheel-async)
 " Reshaping buffers
-nmap <m-r>          <plug>(wheel-reorganize)
+nmap`<m-r>`        `<plug>`wheel-reorganize)
 " Yank
-nmap <m-y>          <plug>(wheel-yank-list)
-nmap <m-p>          <plug>(wheel-yank-plain)
+nmap`<m-y>`        `<plug>`wheel-yank-list)
+nmap`<m-p>`        `<plug>`wheel-yank-plain)
 " Windows
-nmap <m-z>          <plug>(wheel-zoom)
-nmap <c-s-home>     <plug>(wheel-tabs-locations)
-nmap <c-s-end>      <plug>(wheel-mainleft-locations)
+nmap`<m-z>`        `<plug>`wheel-zoom)
+nmap`<c-s-home>`   `<plug>`wheel-tabs-locations)
+nmap`<c-s-end>`    `<plug>`wheel-mainleft-locations)
 " Rotate windows
-nmap <c-s-pageup>   <plug>(wheel-rotate-counter-clockwise)
-nmap <c-s-pagedown> <plug>(wheel-rotate-clockwise)
+nmap`<c-s-pageup>` `<plug>`wheel-rotate-counter-clockwise)
+nmap`<c-s-pagedown>`<plug>(wheel-rotate-clockwise)
 " Save (push) mandala buffer
-nmap <m-Tab>        <plug>(wheel-mandala-push)
+nmap`<m-Tab>`      `<plug>`wheel-mandala-push)
 " Remove (pop) mandala buffer
-nmap <m-Backspace>  <plug>(wheel-mandala-pop)
+nmap`<m-Backspace>``<plug>`wheel-mandala-pop)
 " Cycle mandala buffers
-nmap <m-space>      <plug>(wheel-mandala-forward)
+nmap`<m-space>`    `<plug>`wheel-mandala-forward)
 ~~~
 
 # Level 20
@@ -439,27 +441,27 @@ Some bindings that you may find useful :
 
 ```vim
 " switch element, with completion
-nmap <cr> <plug>(wheel-switch-location)
+nmap`<cr>`<plug>(wheel-switch-location)
 " or
-nmap <m-cr> <plug>(wheel-switch-location)
+nmap`<m-cr>`<plug>(wheel-switch-location)
 " same, with circles
-nmap <c-cr> <plug>(wheel-switch-circle)
+nmap`<c-cr>`<plug>(wheel-switch-circle)
 " same, with toruses
-nmap <s-cr> <plug>(wheel-switch-torus)
+nmap`<s-cr>`<plug>(wheel-switch-torus)
 
-nmap <d-^> <plug>(wheel-alternate-same-torus-other-circle)
+nmap`<d-^>`<plug>(wheel-alternate-same-torus-other-circle)
 " index of locations in torus > circle > location format
-nmap <d-x> <plug>(wheel-index-locations)
+nmap`<d-x>`<plug>(wheel-index-locations)
 " cycle special buffers backward
-nmap <d-space> <plug>(wheel-mandala-backward)
+nmap`<d-space>`<plug>(wheel-mandala-backward)
 
 " k on the beginning of a buffer -> end
-nmap <silent> k :call wheel#mandala#wrap_up()<cr>
+nmap`<silent>`k :call wheel#mandala#wrap_up()<cr>
 " j on the end of a buffer -> beginning
-nmap <silent> j :call wheel#mandala#wrap_down()<cr>
+nmap`<silent>`j :call wheel#mandala#wrap_down()<cr>
 
 " clear search highlight and center the cursor with Fibonacci ratio
-nmap <silent> <c-l> :nohl<cr><plug>(wheel-spiral-cursor)
+nmap`<silent>`<c-l> :noh`<cr>`plug>(wheel-spiral-cursor)
 " same in insert mode
-imap <silent> <c-l> <esc>:nohl<cr><plug>(wheel-spiral-cursor)a
+imap`<silent>`<c-l>`<esc>`noh`<cr>`plug>(wheel-spiral-cursor)a
 ```
