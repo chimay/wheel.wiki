@@ -61,7 +61,7 @@ looking for ideas of non-prefix mappings.
 Prefix for mappings of level 0, 1, 2 :
 
 ```vim
- let g:wheel_config.prefix = `<M-w>`
+ let g:wheel_config.prefix = '<M-w>'
 ```
 
 It's `<M-w>` by default.
@@ -75,11 +75,12 @@ To display the list of available plug mappings, press `<M-w>:`,
 then answer :
 
 ```vim
-map`<Plug>`wheel-
+map <Plug>wheel-
 ```
 
 to the prompt. You can then browse the plug wheel maps in a special
-wheel buffer.
+wheel buffer. It's only a command output collector though, you can't
+launch any map from there.
 
 To see mapped keys, you can also use `<M-w>:`, and answer :
 
@@ -95,7 +96,7 @@ You can also find them in the file `autoload/wheel/centre.vim`, function
 Example of binding using a plug map :
 
 ```vim
-nmap`<M-m>`<Plug>(wheel-menu-main)
+nmap <M-m> <Plug>(wheel-menu-main)
 ```
 
 # Mnemonic
@@ -439,29 +440,29 @@ For debug only.
 
 Some bindings that you may find useful :
 
-```vim
+   vim
 " switch element, with completion
-nmap`<cr>`<plug>(wheel-switch-location)
+nmap <cr> <plug>(wheel-switch-location)
 " or
-nmap`<m-cr>`<plug>(wheel-switch-location)
+nmap <m-cr> <plug>(wheel-switch-location)
 " same, with circles
-nmap`<c-cr>`<plug>(wheel-switch-circle)
+nmap <c-cr> <plug>(wheel-switch-circle)
 " same, with toruses
-nmap`<s-cr>`<plug>(wheel-switch-torus)
+nmap <s-cr> <plug>(wheel-switch-torus)
 
-nmap`<d-^>`<plug>(wheel-alternate-same-torus-other-circle)
+nmap <d-^> <plug>(wheel-alternate-same-torus-other-circle)
 " index of locations in torus > circle > location format
-nmap`<d-x>`<plug>(wheel-index-locations)
+nmap <d-x> <plug>(wheel-index-locations)
 " cycle special buffers backward
-nmap`<d-space>`<plug>(wheel-mandala-backward)
+nmap <d-space> <plug>(wheel-mandala-backward)
 
 " k on the beginning of a buffer -> end
-nmap`<silent>`k :call wheel#mandala#wrap_up()<cr>
+nmap <silent> k :call wheel#mandala#wrap_up()<cr>
 " j on the end of a buffer -> beginning
-nmap`<silent>`j :call wheel#mandala#wrap_down()<cr>
+nmap <silent> j :call wheel#mandala#wrap_down()<cr>
 
 " clear search highlight and center the cursor with Fibonacci ratio
-nmap`<silent>`<c-l> :noh`<cr>`plug>(wheel-spiral-cursor)
+nmap <silent> <c-l> :noh <cr> plug>(wheel-spiral-cursor)
 " same in insert mode
-imap`<silent>`<c-l>`<esc>`noh`<cr>`plug>(wheel-spiral-cursor)a
+imap <silent> <c-l> <esc> noh <cr> plug>(wheel-spiral-cursor)a
 ```
