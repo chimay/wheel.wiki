@@ -440,17 +440,26 @@ Some bindings that you may find useful :
 
 ~~~vim
 " switch element, with completion
-nmap <cr> <plug>(wheel-switch-location)
-" or
 nmap <m-cr> <plug>(wheel-switch-location)
+" or
+nmap g<cr> <plug>(wheel-switch-location)
+" don't do this, you'd lose <cr> in q: window
+nmap <cr> <plug>(wheel-switch-location)
+
 " same, with circles
 nmap <c-cr> <plug>(wheel-switch-circle)
 " same, with toruses
 nmap <s-cr> <plug>(wheel-switch-torus)
 
+" alternate
 nmap <d-^> <plug>(wheel-alternate-same-torus-other-circle)
+
 " index of locations in torus > circle > location format
 nmap <d-x> <plug>(wheel-index-locations)
+
+" reorganize tabs & windows
+nmap <d-v> <plug>(wheel-reorg-tabwins)
+
 " cycle special buffers backward
 nmap <d-space> <plug>(wheel-mandala-backward)
 
