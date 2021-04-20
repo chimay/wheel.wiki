@@ -265,34 +265,26 @@ with `<M-w>z`.
 | Prefix +   | With default prefix   | Action                                |
 | --------   | -------------------   | --------------------                  |
 | zz         |`<M-w>`z               | Zoom : one tab, one window            |
-| --------   | -------------------   | --------------------                  |
 | zt         |`<M-w>`t               | One location per tab                  |
 | `<C-t>`    |`<M-w><C-t>`           | One circle per tab                    |
 | zT         |`<M-w>`T               | One torus per tab                     |
-| ---------- | --------------------- | --------------------------------      |
 | zs         |`<M-w>`s               | Locations in horizontal splits        |
 | `<C-s>`    |`<M-w><C-s>`           | Circles in horizontal splits          |
 | zS         |`<M-w>`S               | Toruses in horizontal splits          |
-| ---------- | --------------------- | --------------------------------      |
 | zv         |`<M-w>`v               | Location in vertical splits           |
 | `<C-v>`    |`<M-w><C-v>`           | Circles in vertical splits            |
 | zV         |`<M-w>`V               | Toruses in vertical splits            |
-| ---------- | --------------------- | --------------------------------      |
 | zm         |`<M-w>`m               | Locations in main top layout          |
 | `<C-m>`    |`<M-w><C-m>`           | Circles in main top layout            |
 | zM         |`<M-w>`M               | Toruses in main top layout            |
-| ---------- | --------------------- | --------------------------------      |
 | zl         |`<M-w>`l               | Locations in main left layout         |
 | `<C-l>`    |`<M-w><C-l>`           | Circles in main left layout           |
 | zL         |`<M-w>`L               | Toruses in main left layout           |
-| ---------- | --------------------- | --------------------------------      |
 | zg         |`<M-w>`g               | Locations in grid layout              |
 | `<C-g>`    |`<M-w>`<C-g>           | Circles in grid layout                |
 | zG         |`<M-w>`G               | Toruses in grid layout                |
-| --------   | -------------------   | ------------------------------------  |
 | z&         |`<M-w>`&               | Circles in tabs, locations in windows |
 | `<M-&>`    |`<M-w><M-&>`           | Toruses in tabs, circles in windows   |
-| ---------- | --------------------- | --------------------------------      |
 | `<up>`     |`<M-w><up>`            | Rotate windows counter-clockwise      |
 | `<down>`   |`<M-w><down>`          | Rotate windows clockwise              |
 
