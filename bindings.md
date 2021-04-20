@@ -190,11 +190,11 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 
 ## History
 
-| Prefix +     | With default prefix | Action                          |
-| -----------  | ------------------- | ------------------------------- |
-| `<PageUp>`   | `<M-w><PageUp>`     | Go to newer location in history |
-| `<PageDown>` | `<M-w><PageDown>`   | Go to older location in history |
-| `^`            | `<M-w>`^            | Alternate menu                  |
+| Prefix +    | With default prefix | Action                          |
+| ----------- | ------------------- | ------------------------------- |
+| `<Up>`      | `<M-w><PageUp>`     | Go to newer location in history |
+| `<Down>`    | `<M-w><PageDown>`   | Go to older location in history |
+| `^`         | `<M-w>`^            | Alternate menu                  |
 
 # Level 2
 ## Search for files
