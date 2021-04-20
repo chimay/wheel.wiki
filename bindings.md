@@ -291,7 +291,7 @@ with `<M-w>z`.
 | `zg`     | `<M-w>g`            | Locations in grid layout              |
 | `<C-g>`  | `<M-w>`<C-g>        | Circles in grid layout                |
 | `zG`     | `<M-w>G`            | Toruses in grid layout                |
-| `z`&     | `<M-w>&`            | Circles in tabs, locations in windows |
+| `z&`     | `<M-w>&`            | Circles in tabs, locations in windows |
 | `<M-&>`  | `<M-w><M-&>`        | Toruses in tabs, circles in windows   |
 | `<up>`   | `<M-w><up>`         | Rotate windows counter-clockwise      |
 | `<down>` | `<M-w><down>`       | Rotate windows clockwise              |
