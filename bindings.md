@@ -18,9 +18,9 @@
 	* [Switch](#switch)
 	* [History](#history)
 + [Level 2](#level-2)
-	* [Search inside files](#search-inside-files)
 	* [Search for files](#search-for-files)
 	* [Tabs & windows](#tabs--windows)
+	* [Search inside files](#search-inside-files)
 	* [Command output buffer](#command-output-buffer)
 	* [Yank wheel](#yank-wheel)
 	* [Reorganizing buffer](#reorganizing-buffer)
@@ -197,6 +197,22 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | `^`            | `<M-w>`^            | Alternate menu                  |
 
 # Level 2
+## Search for files
+
+| Prefix + | With default prefix | Action                                           |
+| -------- | ------------------- | ------------------------------------------------ |
+| `<M-b>`  | `<M-w><M-b>`        | Opened files (buffers)                           |
+| `<M-m>`  | `<M-w><M-m>`        | Most recently used files not found in wheel      |
+| `<M-l>`  | `<M-w><M-l>`        | Search files with locate                         |
+| `<M-f>`  | `<M-w><M-f>`        | Search files with find in async mode             |
+
+## Tabs & windows
+
+| Prefix + | With default prefix | Action                                           |
+| -------- | ------------------- | ------------------------------------------------ |
+| `v`      | `<M-w>v`            | Visible buffers displayed in tabs & windows      |
+| `<M-v>`  | `<M-w><M-v>`        | Tree view of buffers displayed in tabs & windows |
+
 ## Search inside files
 
 | Prefix + | With default prefix | Action                               |
@@ -207,24 +223,6 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | `<M-t>`  | `<M-w><M-t>`        | Tags                                 |
 | `j`      | `<M-w>j`            | Jumps                                |
 | `c`      | `<M-w>c`            | Changes                              |
-
-## Search for files
-
-| Prefix + | With default prefix | Action                                           |
-| -------- | ------------------- | ------------------------------------------------ |
-| `<M-b>`    | `<M-w><M-b>`      | Opened files (buffers)                           |
-| `<C-w>`    | `<M-w><C-w>`      | Buffers displayed in tabs & windows              |
-| `<M-w>`    | `<M-w><M-w>`      | Tree view of buffers displayed in tabs & windows |
-| `<M-m>`    | `<M-w><M-m>`      | Most recently used files not found in wheel      |
-| `<M-l>`    | `<M-w><M-l>`      | Search files with locate                         |
-| `<M-f>`    | `<M-w><M-f>`      | Search files with find in async mode             |
-
-## Tabs & windows
-
-| Prefix + | With default prefix | Action                                           |
-| -------- | ------------------- | ------------------------------------------------ |
-| `v`      | `<M-w>v`            | Visible buffers displayed in tabs & windows      |
-| `<M-v>`  | `<M-w><M-v>`        | Tree view of buffers displayed in tabs & windows |
 
 ## Command output buffer
 
@@ -342,7 +340,7 @@ and add them to your init file.
 | `<M-!>`          | Buffer with output of ex or shell command     |
 | `<M-&>`          | Async shell command in special buffer         |
 | `<M-r>`          | Reorganize wheel elements                     |
-| `<M-C-v>`        | Reorganize tabs and windows                   |
+| `<M-C-r>`        | Reorganize tabs and windows                   |
 | `<M-y>`          | Paste yank wheel element in list mode         |
 | `<M-p>`          | Paste yank wheel element in plain mode        |
 | `<M-z>`          | Zoom : one tab, one window                    |
@@ -410,7 +408,7 @@ exe nmap '<m-&>          <plug>(wheel-async)'
 " wheel
 exe nmap '<m-r>          <plug>(wheel-reorganize)'
 " tabs & windows : visible buffers in tree mode
-exe nmap '<m-c-v>        <plug>(wheel-reorg-tabwins)'
+exe nmap '<m-c-r>        <plug>(wheel-reorg-tabwins)'
 " Yank
 exe nmap '<m-y>          <plug>(wheel-yank-list)'
 exe nmap '<m-p>          <plug>(wheel-yank-plain)'

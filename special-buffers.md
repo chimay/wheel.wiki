@@ -243,16 +243,19 @@ The default mappings launching navigation buffers are :
 - `<M-w>x`         : index of toruses > circles > locations
 - `<M-w><C-x>`     : index of toruses > circles
 - `<M-w><M-x>`     : index with folds (see below)
+- `<M-w>h`         : history index
 - `<M-w><M-b>`     : switch to buffer (opened file)
+- `<M-w><M-m>`     : most recently used files not found in wheel (mru)
+- `<M-w><M-l>`     : search files with `locate`
+- `<M-w><M-f>`     : search files with `find` in async mode
 - `<M-w>v`         : switch to visible buffer in tab & window (plain mode)
 - `<M-w><M-v>`     : switch to visible buffer in tab & window (tree fold mode)
 - `<M-w><M-s>`     : occur in current file
 - `<M-w><M-g>`     : grep in circle files
 - `<M-w><M-o>`     : outline headers in circle files
 - `<M-w><M-t>`     : tags
-- `<M-w><M-m>`     : most recently used files not found in wheel (mru)
-- `<M-w><M-l>`     : search files with `locate`
-- `<M-w><M-f>`     : search files with `find` in async mode
+- `<M-w>j`         : jumps list
+- `<M-w>c`         : changes list
 
 ## Menus
 
