@@ -47,9 +47,9 @@ higher this option, the more mappings available.
 
 E.g., if you set it to 2 :
 
-```vim
+~~~vim
 let g:wheel_config.prefix = 2
-```
+~~~
 
 mappings levels 0, 1 and 2 will be available.
 
@@ -60,9 +60,9 @@ looking for ideas of non-prefix mappings.
 
 Prefix for mappings of level 0, 1, 2 :
 
-```vim
+~~~vim
  let g:wheel_config.prefix = '<M-w>'
-```
+~~~
 
 It's `<M-w>` by default.
 
@@ -74,9 +74,9 @@ prefix.
 To display the list of available plug mappings, press `<M-w>:`,
 then answer :
 
-```vim
+~~~vim
 map <Plug>wheel-
-```
+~~~
 
 to the prompt. You can then browse the plug wheel maps in a special
 wheel buffer. It's only a command output collector though, you can't
@@ -84,9 +84,9 @@ launch any map from there.
 
 To see mapped keys, you can also use `<M-w>:`, and answer :
 
-```vim
+~~~vim
 map <M-w>
-```
+~~~
 
 to the prompt.
 
@@ -95,9 +95,9 @@ You can also find them in the file `autoload/wheel/centre.vim`, function
 
 Example of binding using a plug map :
 
-```vim
+~~~vim
 nmap <M-m> <Plug>(wheel-menu-main)
-```
+~~~
 
 # Mnemonic
 
@@ -357,6 +357,7 @@ Below is the default level 10. To customize it, first set your
 mapping level to less than 10, then copy and adapt the following lines :
 
 ~~~vim
+let nmap = 'nmap <silent>'
 " Menus
 exe nmap '<m-m>          <plug>(wheel-menu-main)'
 exe nmap '<m-=>          <plug>(wheel-menu-meta)'
@@ -440,8 +441,7 @@ For debug only.
 
 Some bindings that you may find useful :
 
-```vim
-let nmap = 'nmap <silent>'
+~~~vim
 " switch element, with completion
 nmap <cr> <plug>(wheel-switch-location)
 " or
@@ -466,4 +466,4 @@ nmap <silent> j :call wheel#mandala#wrap_down()<cr>
 nmap <silent> <c-l> :noh <cr> plug>(wheel-spiral-cursor)
 " same in insert mode
 imap <silent> <c-l> <esc> noh <cr> plug>(wheel-spiral-cursor)a
-```
+~~~
