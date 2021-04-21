@@ -2,6 +2,7 @@
 
 <!-- vim-markdown-toc GFM -->
 
++ [Auto group](#auto-group)
 + [Auto read](#auto-read)
 + [Auto write](#auto-write)
 + [After jump](#after-jump)
@@ -12,6 +13,20 @@
 + [Example](#example)
 
 <!-- vim-markdown-toc -->
+
+# Auto group
+
+The autogroup `wheel` is used for special buffers local autocommands. If you
+want to group all your wheel autocommands, you have to choose another name, or
+make some letter uppercase, e.g. :
+
+~~~vim
+augroup Wheel
+	autocmd ...
+	autocmd ...
+	...
+augroup END
+~~~
 
 # Auto read
 
