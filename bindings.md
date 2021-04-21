@@ -21,8 +21,8 @@
 	* [Search for files](#search-for-files)
 	* [Tabs & windows](#tabs--windows)
 	* [Search inside files](#search-inside-files)
-	* [Command output buffer](#command-output-buffer)
 	* [Yank wheel](#yank-wheel)
+	* [Command output buffer](#command-output-buffer)
 	* [Reorganizing buffer](#reorganizing-buffer)
 	* [Managing special buffers](#managing-special-buffers)
 	* [Layouts](#layouts)
@@ -221,19 +221,12 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 
 | Prefix + | With default prefix | Action                               |
 | -------- | ------------------- | ------------------------------------ |
-| `<M-s>`  | `<M-w><M-s>`        | Search lines in current file         |
-| `<M-g>`  | `<M-w><M-g>`        | Search in circle files with grep     |
+| `s`      | `<M-w>s`            | Search lines in current file         |
+| `g`      | `<M-w>g`            | Search in circle files with grep     |
 | `<M-o>`  | `<M-w><M-o>`        | Outline : folds, markdown, org mode  |
-| `<M-t>`  | `<M-w><M-t>`        | Tags                                 |
+| `t`      | `<M-w>t`            | Tags                                 |
 | `j`      | `<M-w>j`            | Jumps                                |
 | `c`      | `<M-w>c`            | Changes                              |
-
-## Command output buffer
-
-| Prefix + | With default prefix | Action                      |
-| -------- | ------------------- | ----------------------------|
-| `:`      | `<M-w>:`            | Display ex or !shell output |
-| `&`      | `<M-w>&`            | Async sheel command         |
 
 ## Yank wheel
 
@@ -242,12 +235,20 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | `y`      | `<M-w>y`            | Yank wheel in list mode   |
 | `p`      | `<M-w>p`            | Yank wheel in plain mode  |
 
+## Command output buffer
+
+| Prefix + | With default prefix | Action                      |
+| -------- | ------------------- | ----------------------------|
+| `:`      | `<M-w>:`            | Display ex or !shell output |
+| `&`      | `<M-w>&`            | Async sheel command         |
+
 ## Reorganizing buffer
 
 | Prefix + | With default prefix | Action                    |
 | -------- | ------------------- | ------------------------- |
 | `<M-r>`  | `<M-w><M-r>`        | Reorganize wheel elements |
 | `<C-r>`  | `<M-w><C-r>`        | Reorganize tabs & windows |
+| `<M-g>`  | `<M-w><M-g>`        | Grep edit mode            |
 
 ## Managing special buffers
 
@@ -403,6 +404,9 @@ exe nmap '<m-c>          <plug>(wheel-changes)'
 exe nmap '<m-u>          <plug>(wheel-mru)'
 exe nmap '<m-l>          <plug>(wheel-locate)'
 exe nmap '<m-f>          <plug>(wheel-find)'
+" Yank
+exe nmap '<m-y>          <plug>(wheel-yank-list)'
+exe nmap '<m-p>          <plug>(wheel-yank-plain)'
 " Command
 exe nmap '<m-!>          <plug>(wheel-command)'
 exe nmap '<m-&>          <plug>(wheel-async)'
@@ -411,9 +415,8 @@ exe nmap '<m-&>          <plug>(wheel-async)'
 exe nmap '<m-r>          <plug>(wheel-reorganize)'
 " tabs & windows : visible buffers in tree mode
 exe nmap '<m-c-r>        <plug>(wheel-reorg-tabwins)'
-" Yank
-exe nmap '<m-y>          <plug>(wheel-yank-list)'
-exe nmap '<m-p>          <plug>(wheel-yank-plain)'
+" grep edit
+exe nmap '<m-c-g>        <plug>(wheel-grep-edit)'
 " Layouts
 exe nmap '<m-z>          <plug>(wheel-zoom)'
 exe nmap '<m-pageup>     <plug>(wheel-rotate-counter-clockwise)'
