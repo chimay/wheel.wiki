@@ -103,7 +103,7 @@ Prefix for mappings of level 0, 1, 2 :
 let g:wheel_config.prefix = '<my-wonderful-prefix>'
 ~~~
 
-It's `<M-w>` by default.  See the [mapping prefix](bindings#prefiprefix
+It's `<M-w>` by default.  See the [mapping prefix](bindings#prefix)
 for more information.
 
 # Cd project
