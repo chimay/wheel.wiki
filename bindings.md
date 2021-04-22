@@ -389,6 +389,10 @@ exe nmap '<s-space>      <plug>(wheel-navigation-torus)'
 exe nmap '<m-x>          <plug>(wheel-tree)'
 exe nmap '<m-c-x>        <plug>(wheel-index-locations)'
 exe nmap '<m-h>          <plug>(wheel-history)'
+" Search for files
+exe nmap '<m-u>          <plug>(wheel-mru)'
+exe nmap '<m-l>          <plug>(wheel-locate)'
+exe nmap '<m-f>          <plug>(wheel-find)'
 " Buffers
 exe nmap '<m-b>          <plug>(wheel-opened-files)'
 " Tabs & windows : visible buffers in tree mode
@@ -400,10 +404,6 @@ exe nmap '<m-o>          <plug>(wheel-outline)'
 exe nmap '<m-t>          <plug>(wheel-tags)'
 exe nmap '<m-j>          <plug>(wheel-jumps)'
 exe nmap '<m-c>          <plug>(wheel-changes)'
-" Search for files
-exe nmap '<m-u>          <plug>(wheel-mru)'
-exe nmap '<m-l>          <plug>(wheel-locate)'
-exe nmap '<m-f>          <plug>(wheel-find)'
 " Yank
 exe nmap '<m-y>          <plug>(wheel-yank-list)'
 exe nmap '<m-p>          <plug>(wheel-yank-plain)'
