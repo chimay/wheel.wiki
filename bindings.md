@@ -205,7 +205,7 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 
 | Prefix + | With default prefix | Action                                           |
 | -------- | ------------------- | ------------------------------------------------ |
-| `<M-b>`  | `<M-w><M-b>`        | Opened files (buffers)                           |
+| `<M-b>`  | `<M-w><M-b>`        | Buffers (opened files)                           |
 | `<M-m>`  | `<M-w><M-m>`        | Most recently used files not found in wheel      |
 | `<M-l>`  | `<M-w><M-l>`        | Search files with locate                         |
 | `<M-f>`  | `<M-w><M-f>`        | Search files with find in async mode             |
@@ -389,7 +389,7 @@ exe nmap '<s-space>      <plug>(wheel-navigation-torus)'
 exe nmap '<m-x>          <plug>(wheel-tree)'
 exe nmap '<m-c-x>        <plug>(wheel-index-locations)'
 exe nmap '<m-h>          <plug>(wheel-history)'
-" Opened files
+" Buffers
 exe nmap '<m-b>          <plug>(wheel-opened-files)'
 " Tabs & windows : visible buffers in tree mode
 exe nmap '<m-v>          <plug>(wheel-tabwins-tree)'

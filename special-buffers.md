@@ -250,10 +250,10 @@ The default mappings launching navigation buffers are :
 - `<M-w><M-f>`     : search files with `find` in async mode
 - `<M-w>v`         : switch to visible buffer in tab & window (plain mode)
 - `<M-w><M-v>`     : switch to visible buffer in tab & window (tree fold mode)
-- `<M-w><M-s>`     : occur in current file
-- `<M-w><M-g>`     : grep in circle files
+- `<M-w>s`         : occur in current file
+- `<M-w>g`          : grep in circle files
 - `<M-w><M-o>`     : outline headers in circle files
-- `<M-w><M-t>`     : tags
+- `<M-w>t`         : tags
 - `<M-w>j`         : jumps list
 - `<M-w>c`         : changes list
 
