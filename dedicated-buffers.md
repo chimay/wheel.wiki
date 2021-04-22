@@ -22,27 +22,28 @@
 	* [Menus](#menus)
 	* [Folding](#folding)
 	* [Selection](#selection)
-+ [Reordering buffers](#reordering-buffers)
-	* [Mappings](#mappings-1)
-	* [Menus](#menus-1)
-	* [Pressed the wrong button ?](#pressed-the-wrong-button-)
-+ [Reorganizing buffers](#reorganizing-buffers)
-	* [Mappings](#mappings-2)
-	* [Menus](#menus-2)
-	* [Pressed the wrong button ?](#pressed-the-wrong-button--1)
-+ [Reorganize tabs and windows](#reorganize-tabs-and-windows)
-	* [Mappings](#mappings-3)
-	* [Menus](#menus-3)
-	* [From context menu](#from-context-menu)
++ [Find buffer](#find-buffer)
 + [Grep buffer](#grep-buffer)
 	* [Context menu](#context-menu)
 	* [Outline](#outline)
-+ [Find buffer](#find-buffer)
 + [Yank buffer](#yank-buffer)
 	* [List mode](#list-mode)
 	* [Plain mode](#plain-mode)
 	* [Visual mode](#visual-mode)
+	* [Menus](#menus-1)
++ [Reordering buffers](#reordering-buffers)
+	* [Mappings](#mappings-1)
+	* [Menus](#menus-2)
+	* [Pressed the wrong button ?](#pressed-the-wrong-button-)
++ [Reorganizing buffers](#reorganizing-buffers)
+	* [Mappings](#mappings-2)
+	* [Menus](#menus-3)
+	* [Pressed the wrong button ?](#pressed-the-wrong-button--1)
++ [Reorganize tabs and windows](#reorganize-tabs-and-windows)
+	* [Mappings](#mappings-3)
 	* [Menus](#menus-4)
+	* [From context menu](#from-context-menu)
++ [Grep edit mode](#grep-edit-mode)
 + [Batch buffer](#batch-buffer)
 + [Command output buffer](#command-output-buffer)
 	* [Async mode](#async-mode)
@@ -137,7 +138,7 @@ as a kind of dedicated buffer history. You can :
 
 - go back to the previous layer (and associated wheel function) by pressing `H`
 - go forward to the next layer by pressing `L`
-- switch to another layer with `<M-l>`
+- switch to another layer with `<M-l>`, completion is available
 - destroy current layer and go back to the previous one by pressing `<backspace>`
 
 The maximum size of the layer stack is determined by `g:wheel_config.maxim.layers`
@@ -147,7 +148,7 @@ The maximum size of the layer stack is determined by `g:wheel_config.maxim.layer
 Wheel manages a dedicated buffers stack. You can :
 
 - push a new dedicated buffer as default one with `<M-w><Tab>`
-- switch to another dedicated buffer with `<M-w><M-Space>`
+- switch to another dedicated buffer with `<M-w><M-Space>`, completion is available
 - cycle the dedicated buffers with `<M-w>@` (left) or `<M-w><M-@>` (right)
 - remove the current dedicated buffer with `<M-w><Backspace>`
   + it is removed from the stack and wiped from vim buffers
@@ -246,8 +247,9 @@ The default mappings launching navigation buffers are :
 - `<M-w>h`         : history index
 - `<M-w><M-b>`     : switch to buffer (opened file)
 - `<M-w><M-m>`     : most recently used files not found in wheel (mru)
-- `<M-w><M-l>`     : search files with `locate`
-- `<M-w><M-f>`     : search files with `find` in async mode
+- `<M-w>l`         : search files with `locate`
+- `<M-w><M-f>`     : find files in current directory using `**/*pattern*` glob
+- `<M-w><C-f>`     : search files with `find` in async mode
 - `<M-w>v`         : switch to visible buffer in tab & window (plain mode)
 - `<M-w><M-v>`     : switch to visible buffer in tab & window (tree fold mode)
 - `<M-w>s`         : occur in current file
@@ -274,6 +276,80 @@ empty folds will be removed.
 Pressing `<Space>` will toggle the selection of the current line. If a
 line is selected, it will begin with an asterisk. You can then open all
 selected files in tabs, splits or vertical splits.
+
+# Find buffer
+
+Search files with find.
+
+It runs in async mode. You can stop the process by using `<c-s>` in the
+dedicated buffer.
+
+# Grep buffer
+
+The default mapping is `<M-w>g`.
+
+The navigation mappings are the same as usual : activate a buffer line
+will open the right file at the right place.
+
+## Context menu
+
+The context menu contains :
+
+- the usual navigation functionalities
+- an edit mode, see the [grep edit mode](#grep-edit-mode)
+- a quickfix window opener
+
+## Outline
+
+The default mapping is `<M-w><M-o>`.
+
+An outline buffer is a grep buffer where all your headers are displayed. You
+can choose between the following header formats :
+
+- vim folds
+- markdown
+- org mode
+- vimwiki
+
+# Yank buffer
+
+As usual, you can filter the elements in insert mode.
+The available local maps are :
+
+ - `<enter>` : paste a yank after cursor
+ - `g<enter>` : paste a yank after cursor, leave yank wheel opened
+ - `p` : paste a yank after cursor, leave yank wheel opened
+ - `P` : paste a yank before cursor, leave yank wheel opened
+
+## List mode
+
+The yank wheel buffer in list mode is launched by `<M-w>y`.
+
+Each line of the dedicated buffer is one of your yanks, represented as a
+list, one element per line.
+
+## Plain mode
+
+The yank wheel buffer in plain mode is launched by `<M-w>p`.
+
+All your yanks are concatenated and displayed in the dedicated buffer.
+
+In normal mode, the paste is done linewise or characterwise, depending
+on the mapping used :
+
+ - `p` : paste a yank linewise after cursor, leave yank wheel opened
+ - `P` : paste a yank linewise before cursor, leave yank wheel opened
+ - `gp` : paste a yank characterwise after cursor, leave yank wheel opened
+ - `gP` : paste a yank characterwise before cursor, leave yank wheel opened
+
+## Visual mode
+
+You can also go to visual mode and paste your selection. The paste is
+done characterwise.
+
+## Menus
+
+The yank wheel buffers can also be launched from the main & meta menus.
 
 # Reordering buffers
 
@@ -358,7 +434,7 @@ To validate your change, simply |:write| the buffer.
 
 ## Mappings
 
-The default mapping is `<M-w>W`.
+The default mapping is `<M-w><C-r>`.
 
 ## Menus
 
@@ -369,20 +445,7 @@ This buffer can also be launched from the main & meta menus.
 This buffer can also be launched from the context menu of a tabs & windows
 navigation buffer.
 
-# Grep buffer
-
-The default mapping is `<M-w><M-g>`.
-
-The navigation mappings are the same as usual : activate a buffer line
-will open the right file at the right place.
-
-## Context menu
-
-The context menu contains :
-
-- the usual navigation functionalities
-- an edit mode
-- a quickfix window opener
+# Grep edit mode
 
 The edit mode will save your search and open a new buffer where you can
 edit the grep lines. If you write this buffer, the plugin will propagate
@@ -399,65 +462,6 @@ Note that :
 
 Anyway, it's always a good thing to do a backup of your files first,
 or even better, to work within a VCS repository, like git.
-
-## Outline
-
-The default mapping is `<M-w><M-o>`.
-
-An outline buffer is a grep buffer where all your headers are displayed. You
-can choose between the following header formats :
-
-- vim folds
-- markdown
-- org mode
-- vimwiki
-
-# Find buffer
-
-Search files with find.
-
-It runs in async mode. You can stop the process by using `<c-s>` in the
-dedicated buffer.
-
-# Yank buffer
-
-As usual, you can filter the elements in insert mode.
-The available local maps are :
-
- - `<enter>` : paste a yank after cursor
- - `g<enter>` : paste a yank after cursor, leave yank wheel opened
- - `p` : paste a yank after cursor, leave yank wheel opened
- - `P` : paste a yank before cursor, leave yank wheel opened
-
-## List mode
-
-The yank wheel buffer in list mode is launched by `<M-w>y`.
-
-Each line of the dedicated buffer is one of your yanks, represented as a
-list, one element per line.
-
-## Plain mode
-
-The yank wheel buffer in plain mode is launched by `<M-w>p`.
-
-All your yanks are concatenated and displayed in the dedicated buffer.
-
-In normal mode, the paste is done linewise or characterwise, depending
-on the mapping used :
-
- - `p` : paste a yank linewise after cursor, leave yank wheel opened
- - `P` : paste a yank linewise before cursor, leave yank wheel opened
- - `gp` : paste a yank characterwise after cursor, leave yank wheel opened
- - `gP` : paste a yank characterwise before cursor, leave yank wheel opened
-
-## Visual mode
-
-You can also go to visual mode and paste your selection. The paste is
-done characterwise.
-
-## Menus
-
-The yank wheel buffers can also be launched from the main & meta menus.
 
 # Batch buffer
 

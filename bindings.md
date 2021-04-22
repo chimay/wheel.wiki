@@ -205,10 +205,11 @@ the Wheel.
 
 | Prefix + | With default prefix | Action                                           |
 | -------- | ------------------- | ------------------------------------------------ |
-| `<M-b>`  | `<M-w><M-b>`        | Buffers (opened files)                           |
+| `l`      | `<M-w>l`            | Search files with locate                         |
+| `<M-f>`  | `<M-w><M-f>`        | Find files in current directory using glob       |
+| `<C-f>`  | `<M-w><C-f>`        | Search files with find in async mode             |
 | `<M-m>`  | `<M-w><M-m>`        | Most recently used files not found in wheel      |
-| `<M-l>`  | `<M-w><M-l>`        | Search files with locate                         |
-| `<M-f>`  | `<M-w><M-f>`        | Search files with find in async mode             |
+| `<M-b>`  | `<M-w><M-b>`        | Buffers (opened files)                           |
 
 ## Tabs & windows
 
