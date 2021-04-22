@@ -8,7 +8,7 @@
 + [Moving around](#moving-around)
 	* [Cycling](#cycling)
 	* [Switch using completion](#switch-using-completion)
-	* [Switch using a special buffer](#switch-using-a-special-buffer)
+	* [Switch using a dedicated buffer](#switch-using-a-dedicated-buffer)
 
 <!-- vim-markdown-toc -->
 
@@ -101,7 +101,7 @@ You can switch :
 - circle with completion with `<M-w><C-Enter>`
 - torus with completion with `<M-w><S-Enter>`
 
-## Switch using a special buffer
+## Switch using a dedicated buffer
 
 You can also switch location, circle or torus by chosing it in a wheel
 navigation buffer. See |wheel-special-buffers-navigation|.

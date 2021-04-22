@@ -51,7 +51,7 @@
 
 # Introduction
 
-Special buffers allow you to perform Wheel operations intuitively, using
+Dedicated buffers allow you to perform Wheel operations intuitively, using
 full power of your editor : search, yank, paste, completion, and so on.
 
 The available actions depend on the buffer type :
@@ -71,7 +71,7 @@ The available actions depend on the buffer type :
 
 ## Mandala
 
-A mandala is a synonym for a wheel special buffer.
+A mandala is a synonym for a wheel dedicated buffer.
 
 ## Wrapping up things
 
@@ -82,7 +82,7 @@ In normal mode, the keys `j`/`k` and `<up>`/`<down>` wrap the buffer :
 
 ## Filtering
 
-In most special buffers, the first line is left empty : it is used as
+In most dedicated buffers, the first line is left empty : it is used as
 an input line to filter the buffer. You can go to insert mode and filter
 the elements with each word you enter on the input (first) line. Typing
 `<space>`, `<esc>` or `<enter>` will update the candidates. Note that `<C-c>`
@@ -111,12 +111,12 @@ the cursor.
 
 The main keys are :
 
-- `<enter>` : trigger the default action, close the special buffer
-- `g<enter>` : trigger the default action, leave the special buffer opened
+- `<enter>` : trigger the default action, close the dedicated buffer
+- `g<enter>` : trigger the default action, leave the dedicated buffer opened
 
 ## Select entries
 
-Some special buffers will act on selected entries. You can hit :
+Some dedicated buffers will act on selected entries. You can hit :
 
 - `<space>` to toggle the selection of a line
 - `&` to invert the selection of all visible lines
@@ -125,40 +125,41 @@ Some special buffers will act on selected entries. You can hit :
 
 ## Reload
 
-Press `r` and the special buffer will reload its content.
+Press `r` and the dedicated buffer will reload its content.
 
-Available on most special buffers.
+Available on most dedicated buffers.
 
 # Layer stack
 
-Each time you launch a wheel function involving a special buffer, a new
+Each time you launch a wheel function involving a dedicated buffer, a new
 associated layer is added to a stack local to the buffer. You can see it
-as a kind of special buffer history. You can :
+as a kind of dedicated buffer history. You can :
 
 - go back to the previous layer (and associated wheel function) by pressing `H`
 - go forward to the next layer by pressing `L`
+- switch to another layer with `<M-l>`
 - destroy current layer and go back to the previous one by pressing `<backspace>`
 
 The maximum size of the layer stack is determined by `g:wheel_config.maxim.layers`
 
 # Buffers stack
 
-Wheel manages a special buffers stack. You can :
+Wheel manages a dedicated buffers stack. You can :
 
-- Save your current special buffer with `<M-w><Tab>`
-  + A new special buffer will be the default one for the wheel functions
-- Cycle the special buffers with `<M-w>@` (left) or `<M-w><M-@>` (right)
-- Remove the current special buffer with `<M-w><Backspace>`
-  + It is removed from the stack and wiped from vim buffers
+- push a new dedicated buffer as default one with `<M-w><Tab>`
+- switch to another dedicated buffer with `<M-w><M-Space>`
+- cycle the dedicated buffers with `<M-w>@` (left) or `<M-w><M-@>` (right)
+- remove the current dedicated buffer with `<M-w><Backspace>`
+  + it is removed from the stack and wiped from vim buffers
 
 So, there are two stack levels :
 
-- a layer stack in each special buffer
+- a layer stack in each dedicated buffer
 - a buffer stack
 
 # Menu buffers
 
-Each menu has its own dedicated special buffer. You can filter the menu
+Each menu has its own dedicated dedicated buffer. You can filter the menu
 lines by entering words in insert mode.
 
 ## Action
@@ -172,7 +173,7 @@ shortcut for `g<enter>` : launch action and leave the menu opened.
 
 The main menu is triggered with `<M-w>m` by default. From there, you
 can launch the action you want by pressing `<enter>` on its line. Same
-thing for `g<enter>`, but it will leave the special buffer opened.
+thing for `g<enter>`, but it will leave the dedicated buffer opened.
 
 The available actions are grouped by themes and folded. Just open a fold to
 access its content.
@@ -203,7 +204,7 @@ In these sub-menus, you can use the keys :
 
 # Context menus
 
-Some special buffers have context menu support. In that case, pressing
+Some dedicated buffers have context menu support. In that case, pressing
 `<tab>` will open a menu where you can choose the action you want to
 apply to the selected or cursor line(s).
 
@@ -417,7 +418,7 @@ can choose between the following header formats :
 Search files with find.
 
 It runs in async mode. You can stop the process by using `<c-s>` in the
-special buffer.
+dedicated buffer.
 
 # Yank buffer
 
@@ -433,14 +434,14 @@ The available local maps are :
 
 The yank wheel buffer in list mode is launched by `<M-w>y`.
 
-Each line of the special buffer is one of your yanks, represented as a
+Each line of the dedicated buffer is one of your yanks, represented as a
 list, one element per line.
 
 ## Plain mode
 
 The yank wheel buffer in plain mode is launched by `<M-w>p`.
 
-All your yanks are concatenated and displayed in the special buffer.
+All your yanks are concatenated and displayed in the dedicated buffer.
 
 In normal mode, the paste is done linewise or characterwise, depending
 on the mapping used :
@@ -466,7 +467,7 @@ See |wheel-batch-command|.
 # Command output buffer
 
 You can execute an ex or shell command and display the output in a wheel
-special buffer. Shell commands must be prefixed by a `!`.
+dedicated buffer. Shell commands must be prefixed by a `!`.
 
 Default mapping : `<M-w>:`
 
@@ -479,9 +480,9 @@ Examples :
 ## Async mode
 
 You can run a shell command in async mode and display the output in a
-special buffer.
+dedicated buffer.
 
 Default mapping : `<M-w>&`
 
-You can stop the process by using `<c-s>` in the special buffer.
+You can stop the process by using `<c-s>` in the dedicated buffer.
 

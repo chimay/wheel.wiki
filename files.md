@@ -23,30 +23,30 @@ of the modules within them.
 | complete.vim      | Completion functions                   |
 | crystal.vim       | Internal variables                     |
 | cuboctahedron.vim | Reshaping : reorder, reorganize        |
-| cylinder.vim      | Special buffers stack                  |
+| cylinder.vim      | Dedicated buffers stack                  |
 | disc.vim          | Read & Write wheel file                |
 | gear.vim          | Generic helpers                        |
 | helix.vim         | Indexes                                |
 | hub.vim           | Menus                                  |
-| kyusu.vim         | Line filters for special buffers       |
-| layer.vim         | Layers stack for special buffers       |
+| kyusu.vim         | Line filters for dedicated buffers       |
+| layer.vim         | Layers stack for dedicated buffers       |
 | line.vim          | Activate line                          |
-| mandala.vim       | Generic special buffers                |
+| mandala.vim       | Generic dedicated buffers                |
 | mosaic.vim        | Windows & tabs Layouts                 |
 | pendulum.vim      | History                                |
-| pencil.vim        | Selection in special buffers           |
-| perspective.vim   | Content generators for special buffers |
+| pencil.vim        | Selection in dedicated buffers           |
+| perspective.vim   | Content generators for dedicated buffers |
 | projection.vim    | Following opened files                 |
 | pyramid.vim       | Mix of tabs & splits layouts           |
 | referen.vim       | References to current elements         |
 | ripple.vim        | Async job for vim                      |
 | sailing.vim       | Navigation buffers                     |
 | scroll.vim        | Input history                          |
-| shape.vim         | Special buffers to reshape the wheel   |
+| shape.vim         | Dedicated buffers to reshape the wheel   |
 | spiral.vim        | Golden ratio                           |
 | status.vim        | Print wheel status                     |
 | symbol.vim        | Tags                                   |
-| tower.vim         | Menu layer in special buffers          |
+| tower.vim         | Menu layer in dedicated buffers          |
 | tree.vim          | Add, rename, delete elements           |
 | vector.vim        | Batch operations                       |
 | void.vim          | Initiaze & reset variables             |

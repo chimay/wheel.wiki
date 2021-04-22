@@ -26,7 +26,7 @@ augroup wheel
 augroup END
 ~~~
 
-Be aware that the autogroup `wheel-mandala` is used for special buffers
+Be aware that the autogroup `wheel-mandala` is used for dedicated buffers
 local autocommands, so you can't use this name.
 
 # Auto read

@@ -187,12 +187,12 @@ Maximum size of elements in the yank wheel :
 let g:wheel_config.maxim.yank_size = 3000
 ~~~
 
-# Max layers in special buffers
+# Max layers in dedicated buffers
 
-Maximum size of layer stack in special buffers :
+Maximum size of layer stack in dedicated buffers :
 
 ~~~vim
-let g:wheel_config.maxim.layers = 10
+let g:wheel_config.maxim.layers = 5
 ~~~
 
 # Max number of tabs

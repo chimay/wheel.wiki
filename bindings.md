@@ -12,7 +12,7 @@
 	* [Next / previous](#next--previous)
 	* [Read / Write file](#read--write-file)
 + [Level 1](#level-1)
-	* [Special buffers](#special-buffers)
+	* [Dedicated buffers](#dedicated-buffers)
 	* [Rename](#rename)
 	* [Delete](#delete)
 	* [Switch](#switch)
@@ -24,7 +24,7 @@
 	* [Yank wheel](#yank-wheel)
 	* [Command output buffer](#command-output-buffer)
 	* [Reorganizing buffer](#reorganizing-buffer)
-	* [Managing special buffers](#managing-special-buffers)
+	* [Managing dedicated buffers](#managing-dedicated-buffers)
 	* [Layouts](#layouts)
 + [Level 10](#level-10)
 + [Level 20](#level-20)
@@ -112,7 +112,7 @@ Most mappings respect the following convention :
 ## Menus
 
 The most important mapping is `<M-w>`m` : it launches a menu in a
-special buffer, and from there you can trigger all sort of actions on
+dedicated buffer, and from there you can trigger all sort of actions on
 the Wheel. See |wheel-special-buffers-menu| for more information.
 
 | Prefix + | With default prefix | Action                  |
@@ -150,7 +150,7 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | `w`      | `<M-w>w`            | Save wheel in file |
 
 # Level 1
-## Special buffers
+## Dedicated buffers
 
 | Prefix +    | With default prefix   | Action                                 |
 | ----------  | --------------------- | -------------------------------------- |
@@ -250,14 +250,14 @@ the Wheel. See |wheel-special-buffers-menu| for more information.
 | `<C-r>`  | `<M-w><C-r>`        | Reorganize tabs & windows |
 | `<M-g>`  | `<M-w><M-g>`        | Grep edit mode            |
 
-## Managing special buffers
+## Managing dedicated buffers
 
 | Prefix +      | With default prefix | Action                            |
 | --------      | ------------------- | --------------------------------- |
-| `<Tab>`       | `<M-w><Tab>`        | Save (push) special buffer        |
-| `<Backspace>` | `<M-w><Backspace>`  | Remove (pop) special buffer       |
-| `@`           | `<M-w>@`            | Cycle special buffers, rightward  |
-| `<M-@>`       | `<M-w><M-@>`        | Cycle special buffers, leftward   |
+| `<Tab>`       | `<M-w><Tab>`        | Save (push) dedicated buffer        |
+| `<Backspace>` | `<M-w><Backspace>`  | Remove (pop) dedicated buffer       |
+| `@`           | `<M-w>@`            | Cycle dedicated buffers, rightward  |
+| `<M-@>`       | `<M-w><M-@>`        | Cycle dedicated buffers, leftward   |
 
 ## Layouts
 
@@ -325,9 +325,9 @@ adapt them to your taste and add them to your init file.
 | `<M-PageDown>`   | Alternate in same circle                      |
 | `<M-Home>`       | Alternate in other torus                      |
 | `<M-End>`        | Alternate in other circle                     |
-| `<Space>`        | Choose location in special buffer             |
-| `<C-Space>`      | Choose circle in special buffer               |
-| `<S-Space>`      | Choose torus in special buffer                |
+| `<Space>`        | Choose location in dedicated buffer             |
+| `<C-Space>`      | Choose circle in dedicated buffer               |
+| `<S-Space>`      | Choose torus in dedicated buffer                |
 | `<M-x>`          | Choose element in wheel folding tree          |
 | `<M-C-x>`        | Index of toruses > circles > locations        |
 | `<M-h>`          | History index                                 |
@@ -343,7 +343,7 @@ adapt them to your taste and add them to your init file.
 | `<M-l>`          | Locate                                        |
 | `<M-f>`          | Find                                          |
 | `<M-!>`          | Buffer with output of ex or shell command     |
-| `<M-&>`          | Async shell command in special buffer         |
+| `<M-&>`          | Async shell command in dedicated buffer         |
 | `<M-r>`          | Reorganize wheel elements                     |
 | `<M-C-r>`        | Reorganize tabs and windows                   |
 | `<M-y>`          | Paste yank wheel element in list mode         |
@@ -353,9 +353,9 @@ adapt them to your taste and add them to your init file.
 | `<C-S-End>`      | One location per window, main left layout     |
 | `<C-S-PageUp>`   | Rotate windows counter-clockwise              |
 | `<C-S-PageDown>` | Rotate windows clockwise                      |
-| `<M-Tab>`        | Save (push) special buffer                    |
-| `<M-Backspace>`  | Remove (pop) special buffer                   |
-| `<M-Space>`      | Cycle special buffers, rightward              |
+| `<M-Tab>`        | Save (push) dedicated buffer                    |
+| `<M-Backspace>`  | Remove (pop) dedicated buffer                   |
+| `<M-Space>`      | Switch dedicated buffer                         |
 
 Below is the default level 10. To customize it, first set your
 mapping level to less than 10, then copy and adapt the following lines :
@@ -425,8 +425,8 @@ exe nmap '<m-pagedown>   <plug>(wheel-rotate-clockwise)'
 exe nmap '<m-Tab>        <plug>(wheel-mandala-push)'
 " Remove (pop) mandala buffer
 exe nmap '<m-Backspace>  <plug>(wheel-mandala-pop)'
-" Cycle mandala buffers
-exe nmap '<m-space>      <plug>(wheel-mandala-forward)'
+" Switch mandala buffers
+exe nmap '<m-space>      <plug>(wheel-mandala-switch)'
 ~~~
 
 # Level 20
@@ -463,8 +463,9 @@ nmap <d-x> <plug>(wheel-index-locations)
 " reorganize tabs & windows
 nmap <d-v> <plug>(wheel-reorg-tabwins)
 
-" cycle special buffers backward
-nmap <d-space> <plug>(wheel-mandala-backward)
+" cycle dedicated buffers
+nmap <d-space> <plug>(wheel-mandala-forward)
+nmap <d-s-space> <plug>(wheel-mandala-backward)
 
 " k on the beginning of a buffer -> end
 nmap <silent> k :call wheel#mandala#wrap_up()<cr>
