@@ -115,7 +115,7 @@ Most mappings respect the following convention :
 The most important mapping is `<M-w>`m` : it launches a menu
 in a dedicated buffer, and from there you can trigger all
 sort of actions on the Wheel. See the
-[dedicated buffers menus](dedicated-buffers#menus-buffers)
+[dedicated buffers menus](dedicated-buffers#menu-buffers)
 for more information.
 
 | Prefix + | With default prefix | Action                  |
