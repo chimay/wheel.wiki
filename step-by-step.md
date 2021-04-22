@@ -9,6 +9,7 @@
 	* [Cycling](#cycling)
 	* [Switch using completion](#switch-using-completion)
 	* [Switch using a dedicated buffer](#switch-using-a-dedicated-buffer)
++ [Square the circle](#square-the-circle)
 
 <!-- vim-markdown-toc -->
 
@@ -108,8 +109,7 @@ You can also switch location, circle or torus by chosing it in a wheel
 navigation buffer. See the
 [navigation buffers](dedicated-buffers#navigation-buffers).
 
-------------------------------------------------------------------------------
-SQUARE THE CIRCLE				*wheel-sbs-square-the-circle*
+# Square the circle
 
 Over time, the number of circles will grow. Completion is great,
 but if you just want to alternate the two last locations in history,
@@ -127,7 +127,8 @@ You can also use the meta or main menu.
 
 I strongly suggest you map a convenient key, like `<C-^>`, to
 `<plug>(wheel-alternate-anywhere)`, it’s one of the most often binding
-you will use. See |wheel-mappings-level-10| for more informations.
+you will use. See the [level 10 mappings](bindings#level-10) for more
+informations.
 
 A common case is to alternate two files in the same circle, and two
 circles in the same torus. So, you have the square :
