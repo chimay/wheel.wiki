@@ -93,7 +93,7 @@ Determine how many default mappings are available :
 let g:wheel_config.mappings = 10
 ~~~
 
-See |wheel-mappings-levels| for more information.
+See the [mapping levels](bindings#levels) for more information.
 
 # Prefix
 
@@ -103,8 +103,8 @@ Prefix for mappings of level 0, 1, 2 :
 let g:wheel_config.prefix = '<my-wonderful-prefix>'
 ~~~
 
-It's `<M-w>` by default.  See |wheel-mappings-prefix| for more
-information.
+It's `<M-w>` by default.  See the [mapping prefix](bindings#prefiprefix
+for more information.
 
 # Cd project
 

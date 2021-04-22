@@ -54,7 +54,8 @@ let g:wheel_config.prefix = 2
 mappings levels 0, 1 and 2 will be available.
 
 Level 1 or 2 is fine for most usages. Level 10 is interesting if you are
-looking for ideas of non-prefix mappings.
+looking for ideas of non-prefix mappings. See the [level 0](#level-0)
+and subsequent for more information.
 
 # Prefix
 
@@ -111,9 +112,11 @@ Most mappings respect the following convention :
 # Level 0
 ## Menus
 
-The most important mapping is `<M-w>`m` : it launches a menu in a
-dedicated buffer, and from there you can trigger all sort of actions on
-the Wheel.
+The most important mapping is `<M-w>`m` : it launches a menu
+in a dedicated buffer, and from there you can trigger all
+sort of actions on the Wheel. See the
+[dedicated buffers menus](dedicated-buffers#menus-buffers)
+for more information.
 
 | Prefix + | With default prefix | Action                  |
 | -------- | ------------------- | ----------------------- |

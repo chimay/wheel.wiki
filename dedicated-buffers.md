@@ -44,7 +44,6 @@
 	* [Menus](#menus-4)
 	* [From context menu](#from-context-menu)
 + [Grep edit mode](#grep-edit-mode)
-+ [Batch buffer](#batch-buffer)
 + [Command output buffer](#command-output-buffer)
 	* [Async mode](#async-mode)
 
@@ -233,6 +232,7 @@ Same keys as above, but leave the navigation buffer opened :
 - `gV` : same as `V`
 
 The navigation buffers also have context menus support.
+See the [context menus](#context-menus).
 
 ## Mappings
 
@@ -462,10 +462,6 @@ Note that :
 
 Anyway, it's always a good thing to do a backup of your files first,
 or even better, to work within a VCS repository, like git.
-
-# Batch buffer
-
-See |wheel-batch-command|.
 
 # Command output buffer
 
