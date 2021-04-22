@@ -6,7 +6,7 @@
 
 [[step-by-step]]
 
-[[special-buffers]]
+[[dedicated-buffers]]
 
 [[autocommands]]
 
