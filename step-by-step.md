@@ -32,6 +32,9 @@ or `q` to quit the menu.
 If you prefer the meta menu leading you to thematic sub-menus, you can
 launch it with `<M-w>=`.
 
+To learn more about menus, see the
+[dedicated buffers menus](dedicated-buffers#menu-buffers).
+
 # First circles
 
 Let’s say we have the files `Juice`, `Tea`, `Coffee` and we want to
