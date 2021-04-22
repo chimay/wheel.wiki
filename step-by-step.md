@@ -86,7 +86,7 @@ the `novels` folder.
 You can cycle the files of a circle with `<M-w><Left>` and
 `<M-w><Right>`. These are often used bindings, so I suggest you map them
 to more convenient keys, like `<C-PageUp>` and `<C-PageDown>`. See
-|wheel-mappings-level-10|.
+the [level 10 mappings](bindings#level-10).
 
 To cycle the circles, use `<M-w><C-Left>` and `<M-w><C-Right>`. You can
 also map them to more convenient keys, like `<C-Home>` and `<C-End>`.
