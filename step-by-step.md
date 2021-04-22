@@ -105,7 +105,8 @@ You can switch :
 ## Switch using a dedicated buffer
 
 You can also switch location, circle or torus by chosing it in a wheel
-navigation buffer.
+navigation buffer. See the
+[navigation buffers](dedicated-buffers#navigation-buffers).
 
 ------------------------------------------------------------------------------
 SQUARE THE CIRCLE				*wheel-sbs-square-the-circle*
