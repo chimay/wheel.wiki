@@ -232,7 +232,6 @@ Same keys as above, but leave the navigation buffer opened :
 - `gV` : same as `V`
 
 The navigation buffers also have context menus support.
-See |wheel-special-buffers-context|.
 
 ## Mappings
 

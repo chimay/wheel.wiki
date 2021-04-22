@@ -13,8 +13,8 @@ set bufhidden=hide
 If you don't want to activate these options, remember to write your
 files before using a wheel navigation tool.
 
-To spot the cursor line in other windows while browsing
-a |wheel-special-buffers|, you can either :
+To spot the cursor line in other windows while browsing a dedicated
+buffer, you can either :
 
 - activate the |'cursorline'| option
 - activate the |'number'| and |'relativenumber'| options,

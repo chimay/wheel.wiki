@@ -32,8 +32,6 @@ or `q` to quit the menu.
 If you prefer the meta menu leading you to thematic sub-menus, you can
 launch it with `<M-w>=`.
 
-To learn more about menus, see |wheel-special-buffers-menus|.
-
 # First circles
 
 Let’s say we have the files `Juice`, `Tea`, `Coffee` and we want to
@@ -104,7 +102,7 @@ You can switch :
 ## Switch using a dedicated buffer
 
 You can also switch location, circle or torus by chosing it in a wheel
-navigation buffer. See |wheel-special-buffers-navigation|.
+navigation buffer.
 
 ------------------------------------------------------------------------------
 SQUARE THE CIRCLE				*wheel-sbs-square-the-circle*
