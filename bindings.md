@@ -12,11 +12,11 @@
 	* [Next / previous](#next--previous)
 	* [Read / Write file](#read--write-file)
 + [Level 1](#level-1)
-	* [Dedicated buffers](#dedicated-buffers)
 	* [Rename](#rename)
 	* [Delete](#delete)
 	* [Switch](#switch)
 	* [History](#history)
+	* [Dedicated buffers](#dedicated-buffers)
 + [Level 2](#level-2)
 	* [Search for files](#search-for-files)
 	* [Tabs & windows](#tabs--windows)
@@ -160,21 +160,6 @@ for more information.
 | `w`      | `<M-w>w`            | Save wheel in file |
 
 # Level 1
-## Dedicated buffers
-
-| Prefix +    | With default prefix   | Action                                 |
-| ----------  | --------------------- | -------------------------------------- |
-| `<Space>`   | `<M-w><Space>`        | Go to location                         |
-| `<C-Space>` | `<M-w><C-Space>`      | Go to circle                           |
-| `<S-Space>` | `<M-w><S-Space>`      | Go to torus                            |
-| `x`         | `<M-w>x`              | Index of toruses > circles > locations |
-| `<C-x>`     | `<M-w><C-x>`          | Index of toruses > circles             |
-| `<M-x>`     | `<M-w><M-x>`          | Treeish index with folds               |
-| `h`         | `<M-w>h`              | History index                          |
-| `o`         | `<M-w>o`              | Reorder locations in current circle    |
-| `<C-o>`     | `<M-w><C-o>`          | Reorder circles in current torus       |
-| `O`         | `<M-w>O`              | Reorder toruses in wheel               |
-
 ## Rename
 
 | Prefix + | With default prefix | Action                  |
@@ -209,6 +194,21 @@ for more information.
 | `<C-^>`     | `<M-w><C-^>`        | Alternate anywhere                            |
 | `<M-^>`     | `<M-w><M-^>`        | Alternate in the same circle                  |
 | `<M-C-^>`   | `<M-w><M-C-^>`      | Alternate in another circle of the same torus |
+
+## Dedicated buffers
+
+| Prefix +    | With default prefix   | Action                                 |
+| ----------  | --------------------- | -------------------------------------- |
+| `<Space>`   | `<M-w><Space>`        | Go to location                         |
+| `<C-Space>` | `<M-w><C-Space>`      | Go to circle                           |
+| `<S-Space>` | `<M-w><S-Space>`      | Go to torus                            |
+| `x`         | `<M-w>x`              | Index of toruses > circles > locations |
+| `<C-x>`     | `<M-w><C-x>`          | Index of toruses > circles             |
+| `<M-x>`     | `<M-w><M-x>`          | Treeish index with folds               |
+| `h`         | `<M-w>h`              | History index                          |
+| `o`         | `<M-w>o`              | Reorder locations in current circle    |
+| `<C-o>`     | `<M-w><C-o>`          | Reorder circles in current torus       |
+| `O`         | `<M-w>O`              | Reorder toruses in wheel               |
 
 # Level 2
 ## Search for files
@@ -451,7 +451,6 @@ For debug only.
 | `Z`        | `<M-w>`Z            | Reset wheel variables to empty wheel |
 
 # Exhaustive list
-
 ## File
 
 You can find all default plugs and maps in the file
