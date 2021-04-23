@@ -1,5 +1,39 @@
 <!-- vim: set filetype=markdown: -->
 
+
+# Table of contents
+
+<!-- vim-markdown-toc GFM -->
+
++ [Vim options](#vim-options)
++ [Dictionary](#dictionary)
++ [File](#file)
++ [Autoread](#autoread)
++ [Autowrite](#autowrite)
++ [Backups](#backups)
++ [Mappings](#mappings)
++ [Prefix](#prefix)
++ [Cd project](#cd-project)
++ [Project markers](#project-markers)
++ [Locate database](#locate-database)
++ [Grep ex command](#grep-ex-command)
++ [Max number of elements in history](#max-number-of-elements-in-history)
++ [Max number of elements in input history](#max-number-of-elements-in-input-history)
++ [Max number of elements in mru](#max-number-of-elements-in-mru)
++ [Max number of elements in yank wheel](#max-number-of-elements-in-yank-wheel)
++ [Max size of a yank in yank wheel](#max-size-of-a-yank-in-yank-wheel)
++ [Max layers in dedicated buffers](#max-layers-in-dedicated-buffers)
++ [Max number of tabs](#max-number-of-tabs)
++ [Max number or horizontal splits](#max-number-or-horizontal-splits)
++ [Max number or vertical splits](#max-number-or-vertical-splits)
++ [Tabline](#tabline)
+	* [Text](#text)
+	* [Gui tabs of gvim](#gui-tabs-of-gvim)
+	* [Gui tabs of nvim-qt](#gui-tabs-of-nvim-qt)
++ [Example](#example)
+
+<!-- vim-markdown-toc -->
+
 # Vim options
 
 To facilitate the navigation between buffers, the following vim options

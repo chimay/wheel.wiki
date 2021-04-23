@@ -1,5 +1,8 @@
 <!-- vim: set filetype=markdown: -->
 
+
+# Table of contents
+
 <!-- vim-markdown-toc GFM -->
 
 + [Auto group](#auto-group)
