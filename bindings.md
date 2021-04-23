@@ -28,7 +28,6 @@
 	* [Layouts](#layouts)
 + [Level 10](#level-10)
 + [Level 20](#level-20)
-+ [Other ideas](#other-ideas)
 + [Exhaustive list](#exhaustive-list)
 	* [File](#file)
 	* [Mapped keys](#mapped-keys)
@@ -36,6 +35,7 @@
 		- [Dedicated buffers](#dedicated-buffers-1)
 		- [Layouts](#layouts-1)
 		- [Miscellaneous](#miscellaneous)
++ [Other ideas](#other-ideas)
 
 <!-- vim-markdown-toc -->
 
@@ -450,47 +450,6 @@ For debug only.
 | ---------| ------------------- | ------------------------------------ |
 | `Z`        | `<M-w>`Z            | Reset wheel variables to empty wheel |
 
-# Other ideas
-
-Some bindings that you may find useful :
-
-~~~vim
-" switch element, with completion
-nmap <m-cr> <plug>(wheel-switch-location)
-" or
-nmap g<cr> <plug>(wheel-switch-location)
-" don't do this, you'd lose <cr> in q: window
-nmap <cr> <plug>(wheel-switch-location)
-
-" same, with circles
-nmap <c-cr> <plug>(wheel-switch-circle)
-" same, with toruses
-nmap <s-cr> <plug>(wheel-switch-torus)
-
-" alternate
-nmap <silent> <d-^>       <plug>(wheel-alternate-other-torus)
-
-" index of locations in torus > circle > location format
-nmap <d-x> <plug>(wheel-index-locations)
-
-" reorganize tabs & windows
-nmap <d-v> <plug>(wheel-reorg-tabwins)
-
-" cycle dedicated buffers
-nmap <d-space> <plug>(wheel-mandala-forward)
-nmap <d-s-space> <plug>(wheel-mandala-backward)
-
-" k on the beginning of a buffer -> end
-nmap <silent> k :call wheel#mandala#wrap_up()<cr>
-" j on the end of a buffer -> beginning
-nmap <silent> j :call wheel#mandala#wrap_down()<cr>
-
-" clear search highlight and center the cursor with Fibonacci ratio
-nmap <silent> <c-l> :noh <cr> plug>(wheel-spiral-cursor)
-" same in insert mode
-imap <silent> <c-l> <esc> noh <cr> plug>(wheel-spiral-cursor)a
-~~~
-
 # Exhaustive list
 
 ## File
@@ -638,3 +597,44 @@ All of these plugs are listed below.
 | ----------------------------------------------- | ----------------------------------------- |
 | `<plug>(wheel-spiral-cursor)`                   | put the cursor in a golden ratio position |
 | `<plug>(wheel-debug-fresh-wheel)`               | empty the wheel for debugging purpose     |
+# Other ideas
+
+Some bindings that you may find useful :
+
+~~~vim
+" switch element, with completion
+nmap <silent> <m-cr> <plug>(wheel-switch-location)
+" or
+nmap <silent> g<cr> <plug>(wheel-switch-location)
+" don't do this, you'd lose <cr> in q: window
+nmap <silent> <cr> <plug>(wheel-switch-location)
+
+" same, with circles
+nmap <silent> <c-cr> <plug>(wheel-switch-circle)
+" same, with toruses
+nmap <silent> <s-cr> <plug>(wheel-switch-torus)
+
+" alternate
+nmap <silent> <d-^> <plug>(wheel-alternate-other-torus)
+
+" index of locations in torus > circle > location format
+nmap <silent> <d-x> <plug>(wheel-index-locations)
+
+" reorganize tabs & windows
+nmap <silent> <d-v> <plug>(wheel-reorg-tabwins)
+
+" cycle dedicated buffers
+nmap <silent> <d-space> <plug>(wheel-mandala-forward)
+nmap <silent> <d-s-space> <plug>(wheel-mandala-backward)
+
+" k on the beginning of the buffer -> end
+nmap <silent> k :call wheel#mandala#wrap_up()<cr>
+" j on the end of the buffer -> beginning
+nmap <silent> j :call wheel#mandala#wrap_down()<cr>
+
+" clear search highlight and center the cursor with Fibonacci ratio
+nmap <silent> <c-l> :nohl<cr><plug>(wheel-spiral-cursor)
+" same in insert mode
+imap <silent> <c-l> <esc>:nohl<cr><plug>(wheel-spiral-cursor)a
+~~~
+
