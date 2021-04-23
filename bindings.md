@@ -34,7 +34,7 @@
 	* [Mapped keys](#mapped-keys)
 	* [Plugs](#plugs)
 		- [Dedicated buffers](#dedicated-buffers-1)
-		- [Layout](#layout)
+		- [Layouts](#layouts-1)
 		- [Miscellaneous](#miscellaneous)
 
 <!-- vim-markdown-toc -->
@@ -601,7 +601,7 @@ All of these plugs are listed below.
 | `<plug>(wheel-mandala-backward)`                | go to previous dedicated buffer        |
 | `<plug>(wheel-mandala-switch)`                  | switch to another dedicated buffer     |
 
-### Layout
+### Layouts
 
 | Plug maps                                       | Description                            |
 | ----------------------------------------------- | -------------------------------------- |
