@@ -446,9 +446,9 @@ exe nmap '<m-space>      <plug>(wheel-mandala-switch)'
 
 For debug only.
 
-| Prefix + | With default prefix | Action                               |
-| ---------| ------------------- | ------------------------------------ |
-| `Z`        | `<M-w>`Z            | Reset wheel variables to empty wheel |
+| Prefix +  | With default prefix | Action                               |
+| --------- | ------------------- | ------------------------------------ |
+| `Z`       | `<M-w>Z`            | Reset wheel variables to empty wheel |
 
 # Exhaustive list
 ## File
