@@ -49,7 +49,7 @@ buffer, you can either :
 
 - activate the `'cursorline'` option
 - activate the `'number'` and `'relativenumber'` options,
-  and set |hl-CursorLineNr| to a different color than `hl-LineNr`
+  and set `hl-CursorLineNr` to a different color than `hl-LineNr`
 
 # Dictionary
 
