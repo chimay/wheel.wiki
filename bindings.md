@@ -4,7 +4,6 @@
 
 + [Levels](#levels)
 + [Prefix](#prefix)
-+ [List of available mappings](#list-of-available-mappings)
 + [Mnemonic](#mnemonic)
 + [Level 0](#level-0)
 	* [Menus](#menus)
@@ -76,36 +75,6 @@ It's `<M-w>` by default.
 
 In the following discussion, I assume that you have kept the default
 prefix.
-
-# List of available mappings
-
-To display the list of available plug mappings, press `<M-w>:`,
-then answer :
-
-~~~vim
-map <Plug>wheel-
-~~~
-
-to the prompt. You can then browse the plug wheel maps in a dedicated
-wheel buffer. It's only a command output collector though, you can't
-launch any map from there.
-
-To see mapped keys, you can also use `<M-w>:`, and answer :
-
-~~~vim
-map <M-w>
-~~~
-
-to the prompt.
-
-You can also find them in the file `autoload/wheel/centre.vim`, function
-`wheel#centre#plugs`. Their names are self explanatory.
-
-Example of binding using a plug map :
-
-~~~vim
-nmap <M-m> <Plug>(wheel-menu-main)
-~~~
 
 # Mnemonic
 
