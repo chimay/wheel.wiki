@@ -47,8 +47,8 @@ files before using a wheel navigation tool.
 To spot the cursor line in other windows while browsing a dedicated
 buffer, you can either :
 
-- activate the |'cursorline'| option
-- activate the |'number'| and |'relativenumber'| options,
+- activate the `'cursorline'` option
+- activate the `'number'` and |'relativenumber'| options,
   and set |hl-CursorLineNr| to a different color than |hl-LineNr|
 
 # Dictionary
