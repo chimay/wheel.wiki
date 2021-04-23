@@ -522,6 +522,8 @@ Example of key binding using a plug map :
 nmap <M-m> <Plug>(wheel-menu-main)
 ~~~
 
+Do not use `:nnoremap`, it would not work.
+
 All of these plugs are listed below.
 
 | Plug maps                                         | Description                               |
