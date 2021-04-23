@@ -501,10 +501,11 @@ You can find all default plugs and maps in the file
 
 ## Mapped keys
 
-To display the list of mapped keys, press `<M-w>:`, then answer : >
+To display the list of mapped keys, press `<M-w>:`, then answer :
 
-    map <M-w>
-<
+~~~vim
+map <M-w>
+~~~
 
 to the prompt. You can then browse the plugs in a dedicated wheel
 buffer. It's only a command output collector though, you can't
@@ -514,10 +515,11 @@ You will see that all keys are linked to `<plug>` maps.
 
 ## Plugs
 
-Example of key binding using a plug map : >
+Example of key binding using a plug map :
 
-    nmap <M-m> <Plug>(wheel-menu-main)
-<
+~~~vim
+nmap <M-m> <Plug>(wheel-menu-main)
+~~~
 
 | Plug maps                                         | Description                               |
 | -----------------------------------------------   | ----------------------------------------- |
