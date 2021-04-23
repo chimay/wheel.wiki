@@ -30,6 +30,12 @@
 + [Level 20](#level-20)
 + [Other ideas](#other-ideas)
 + [Exhaustive list](#exhaustive-list)
+	* [File](#file)
+	* [Mapped keys](#mapped-keys)
+	* [Plugs](#plugs)
+		- [Dedicated buffers](#dedicated-buffers-1)
+		- [Layout](#layout)
+		- [Miscellaneous](#miscellaneous)
 
 <!-- vim-markdown-toc -->
 
@@ -487,6 +493,27 @@ imap <silent> <c-l> <esc> noh <cr> plug>(wheel-spiral-cursor)a
 
 # Exhaustive list
 
+## File
+
+You can find all default plugs and maps in the file
+`autoload/wheel/centre.vim`.
+
+
+## Mapped keys
+
+To display the list of mapped keys, press `<M-w>:`, then answer : >
+
+    map <M-w>
+<
+
+to the prompt. You can then browse the plugs in a dedicated wheel
+buffer. It's only a command output collector though, you can't
+launch any map from there.
+
+You will see that all keys are linked to `<plug>` maps.
+
+## Plugs
+
 Example of key binding using a plug map : >
 
     nmap <M-m> <Plug>(wheel-menu-main)
@@ -530,7 +557,7 @@ Example of key binding using a plug map : >
 | `<plug>(wheel-alternate-same-torus-other-circle)` | alternate in same torus, but other circle |
 | `<plug>(wheel-alternate-menu)`                    | menu to alternate                         |
 
-Dedicated buffers~
+### Dedicated buffers
 
 | Plug maps                                       | Description                            |
 | ----------------------------------------------- | -------------------------------------- |
@@ -570,7 +597,7 @@ Dedicated buffers~
 | `<plug>(wheel-mandala-backward)`                | go to previous dedicated buffer        |
 | `<plug>(wheel-mandala-switch)`                  | switch to another dedicated buffer     |
 
-Layout~
+### Layout
 
 | Plug maps                                       | Description                            |
 | ----------------------------------------------- | -------------------------------------- |
@@ -598,7 +625,7 @@ Layout~
 | `<plug>(wheel-rotate-counter-clockwise)`        | rotate windows counter clockwise       |
 | `<plug>(wheel-rotate-clockwise)`                | rotate windows clockwise               |
 
-Miscellaneous~
+### Miscellaneous
 
 | Plug maps                                       | Description                               |
 | ----------------------------------------------- | ----------------------------------------- |
