@@ -130,8 +130,8 @@ for more information.
 | `a`        | `<M-w>a`              | Add location to the current circle |
 | `<C-a>`    | `<M-w><C-a>`          | Add circle to the current torus    |
 | `A`        | `<M-w>A`              | Add torus to the wheel             |
-| `f`        | `<M-w>f`              | Add file                           |
-| `b`        | `<M-w>b`              | Add buffer                         |
+| `f`        | `<M-w>+f`             | Add file                           |
+| `b`        | `<M-w>+b`             | Add buffer                         |
 | `*`        | `<M-w>*`              | Add files matching glob            |
 
 ## Next / previous
@@ -209,10 +209,10 @@ for more information.
 | Prefix + | With default prefix | Action                                           |
 | -------- | ------------------- | ------------------------------------------------ |
 | `l`      | `<M-w>l`            | Search files with locate                         |
-| `<M-f>`  | `<M-w><M-f>`        | Find files in current directory using glob       |
-| `<C-f>`  | `<M-w><C-f>`        | Search files with find in async mode             |
-| `<M-m>`  | `<M-w><M-m>`        | Most recently used files not found in wheel      |
-| `<M-b>`  | `<M-w><M-b>`        | Buffers (opened files)                           |
+| `f`      | `<M-w>f`            | Find files in current directory using glob       |
+| `<M-f>`  | `<M-w><M-f>`        | Search files with find in async mode             |
+| `u`      | `<M-w>u`            | Most recently used files not found in wheel      |
+| `b`      | `<M-w>b`            | Buffers (opened files)                           |
 
 ## Tabs & windows
 
@@ -330,9 +330,9 @@ adapt them to your taste and add them to your init file.
 | `<M-PageDown>`   | Alternate in same circle                      |
 | `<M-Home>`       | Alternate in other torus                      |
 | `<M-End>`        | Alternate in other circle                     |
-| `<Space>`        | Choose location in dedicated buffer             |
-| `<C-Space>`      | Choose circle in dedicated buffer               |
-| `<S-Space>`      | Choose torus in dedicated buffer                |
+| `<Space>`        | Choose location in dedicated buffer           |
+| `<C-Space>`      | Choose circle in dedicated buffer             |
+| `<S-Space>`      | Choose torus in dedicated buffer              |
 | `<M-x>`          | Choose element in wheel folding tree          |
 | `<M-C-x>`        | Index of toruses > circles > locations        |
 | `<M-h>`          | History index                                 |
@@ -348,7 +348,7 @@ adapt them to your taste and add them to your init file.
 | `<M-l>`          | Locate                                        |
 | `<M-f>`          | Find                                          |
 | `<M-!>`          | Buffer with output of ex or shell command     |
-| `<M-&>`          | Async shell command in dedicated buffer         |
+| `<M-&>`          | Async shell command in dedicated buffer       |
 | `<M-r>`          | Reorganize wheel elements                     |
 | `<M-C-r>`        | Reorganize tabs and windows                   |
 | `<M-y>`          | Paste yank wheel element in list mode         |
@@ -358,9 +358,9 @@ adapt them to your taste and add them to your init file.
 | `<C-S-End>`      | One location per window, main left layout     |
 | `<C-S-PageUp>`   | Rotate windows counter-clockwise              |
 | `<C-S-PageDown>` | Rotate windows clockwise                      |
-| `<M-Tab>`        | Save (push) dedicated buffer                    |
-| `<M-Backspace>`  | Remove (pop) dedicated buffer                   |
-| `<M-Space>`      | Switch dedicated buffer                         |
+| `<M-Tab>`        | Save (push) dedicated buffer                  |
+| `<M-Backspace>`  | Remove (pop) dedicated buffer                 |
+| `<M-Space>`      | Switch dedicated buffer                       |
 
 Below is the default level 10. To customize it, first set your
 mapping level to less than 10, then copy and adapt the following lines :
@@ -395,12 +395,13 @@ exe nmap '<m-x>          <plug>(wheel-tree)'
 exe nmap '<m-c-x>        <plug>(wheel-index-locations)'
 exe nmap '<m-h>          <plug>(wheel-history)'
 " Search for files
-exe nmap '<m-u>          <plug>(wheel-mru)'
 exe nmap '<m-l>          <plug>(wheel-locate)'
 exe nmap '<m-f>          <plug>(wheel-find)'
+exe nmap '<m-c-f>        <plug>(wheel-async-find)'
+exe nmap '<m-u>          <plug>(wheel-mru)'
 " Buffers
-exe nmap '<m-b>          <plug>(wheel-opened-files)'
-" Tabs & windows : visible buffers in tree mode
+exe nmap '<m-b>          <plug>(wheel-buffers)'
+" Tabs & windows : visible buffers
 exe nmap '<m-v>          <plug>(wheel-tabwins-tree)'
 " Search inside files
 exe nmap '<m-s>          <plug>(wheel-occur)'
@@ -418,7 +419,7 @@ exe nmap '<m-&>          <plug>(wheel-async)'
 " Reshaping buffers
 " wheel
 exe nmap '<m-r>          <plug>(wheel-reorganize)'
-" tabs & windows : visible buffers in tree mode
+" tabs & windows : visible buffers
 exe nmap '<m-c-r>        <plug>(wheel-reorg-tabwins)'
 " grep edit
 exe nmap '<m-c-g>        <plug>(wheel-grep-edit)'
