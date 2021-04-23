@@ -1,8 +1,5 @@
 <!-- vim: set filetype=markdown: -->
 
-
-# Table of contents
-
 <!-- vim-markdown-toc GFM -->
 
 + [Layer stack](#layer-stack)

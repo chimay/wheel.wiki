@@ -1,8 +1,5 @@
 <!-- vim: set filetype=markdown: -->
 
-
-# Table of contents
-
 <!-- vim-markdown-toc GFM -->
 
 + [Display some locations in tabs](#display-some-locations-in-tabs)
