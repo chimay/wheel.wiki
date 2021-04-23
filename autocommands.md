@@ -79,10 +79,10 @@ buffer, which makes sense.
 Also note that if the file you edit is not in the wheel, the follow
 routine will do nothing.  If you want to edit a file and add it to the
 current group (circle), you can use `<plug>(wheel-add-file)`. It is
-bound to `<M-w>f` by default.
+bound to `<M-w>+f` by default.
 
 To edit and add a buffer, you can use `<plug>(wheel-add-buffer)`, bound to
-`<M-w>b` by default.
+`<M-w>+b` by default.
 
 # Auto update
 
