@@ -471,9 +471,9 @@ just hit `<enter>` on an undo line.
 
 Default mapping : `<M-w>U`
 
-With `D`, you can visualize a diff split between the past and present
-state of your file. You can even make some modifications in this file with
-`do` and `dp` (or `:diffget` and `:diffput`).
+With `D`, you can visualize a diff split between the last and the chosen
+undo state of your file. You can even make some modifications in this
+file with |do| and |dp| (or |:diffget| and |:diffput|).
 
 With `u`, you can close the diff split.
 
