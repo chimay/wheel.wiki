@@ -235,7 +235,7 @@ for more information.
 
 | Prefix + | With default prefix | Action     |
 | -------- | ------------------- | ---------- |
-| U        | <M-w>U              | Undo list  |
+| `U`      | `<M-w>U`            | Undo list  |
 
 ## Managing dedicated buffers
 
