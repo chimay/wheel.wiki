@@ -44,6 +44,8 @@
 	* [Menus](#menus-4)
 	* [From context menu](#from-context-menu)
 + [Grep edit mode](#grep-edit-mode)
++ [Undo list buffer](#undo-list-buffer)
+	* [Still experimental](#still-experimental)
 + [Command output buffer](#command-output-buffer)
 	* [Async mode](#async-mode)
 
@@ -462,6 +464,17 @@ Note that :
 
 Anyway, it's always a good thing to do a backup of your files first,
 or even better, to work within a VCS repository, like git.
+
+# Undo list buffer
+
+In this buffer, you can reset the buffer to a previous undo position,
+just hit `<enter>` on an undo line.
+
+## Still experimental
+
+With `d`, you can visualize a diff split with the original buffer.
+
+With `u`, you can close the diff split.
 
 # Command output buffer
 
