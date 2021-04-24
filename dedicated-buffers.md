@@ -470,6 +470,8 @@ or even better, to work within a VCS repository, like git.
 In this buffer, you can reset the buffer to a previous undo position,
 just hit `<enter>` on an undo line.
 
+Default mapping : `<M-w>U`
+
 ## Still experimental
 
 With `d`, you can visualize a diff split with the original buffer.

@@ -23,6 +23,7 @@
 	* [Yank wheel](#yank-wheel)
 	* [Command output buffer](#command-output-buffer)
 	* [Reorganizing buffer](#reorganizing-buffer)
+	* [Miscellaneous](#miscellaneous)
 	* [Managing dedicated buffers](#managing-dedicated-buffers)
 	* [Layouts](#layouts)
 + [Level 10](#level-10)
@@ -33,7 +34,7 @@
 	* [Plugs](#plugs)
 		- [Dedicated buffers](#dedicated-buffers-1)
 		- [Layouts](#layouts-1)
-		- [Miscellaneous](#miscellaneous)
+		- [Miscellaneous](#miscellaneous-1)
 + [Other ideas](#other-ideas)
 
 <!-- vim-markdown-toc -->
@@ -229,6 +230,12 @@ for more information.
 | `<M-r>`  | `<M-w><M-r>`        | Reorganize wheel elements |
 | `<C-r>`  | `<M-w><C-r>`        | Reorganize tabs & windows |
 | `<M-g>`  | `<M-w><M-g>`        | Grep edit mode            |
+
+## Miscellaneous
+
+| Prefix + | With default prefix | Action     |
+| -------- | ------------------- | ---------- |
+| U        | <M-w>U              | Undo list  |
 
 ## Managing dedicated buffers
 
