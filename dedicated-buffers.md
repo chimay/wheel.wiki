@@ -469,13 +469,15 @@ or even better, to work within a VCS repository, like git.
 In this buffer, you can reset the buffer to a previous undo position,
 just hit `<enter>` on an undo line.
 
-Default mapping : `<M-w>U`
+Default mapping : `<M-w><M-u>`
 
 With `D`, you can visualize a diff split between the last and the chosen
 undo state of your file. You can even make some modifications in this
 file with |do| and |dp| (or |:diffget| and |:diffput|).
 
-With `u`, you can close the diff split.
+With `x`, you can close the diff split.
+
+With `u`, you can go back to the last undo state.
 
 # Command output buffer
 
