@@ -614,6 +614,9 @@ nmap <silent> <d-x> <plug>(wheel-index-locations)
 " reorganize tabs & windows
 nmap <silent> <d-v> <plug>(wheel-reorg-tabwins)
 
+" undo list
+nmap <silent> <d-u> <plug>(wheel-undo-list)
+
 " cycle dedicated buffers
 nmap <silent> <d-space> <plug>(wheel-mandala-forward)
 nmap <silent> <d-s-space> <plug>(wheel-mandala-backward)
