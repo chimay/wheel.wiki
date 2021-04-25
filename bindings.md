@@ -297,62 +297,48 @@ adapt them to your taste and add them to your init file.
 | --------------  | --------------------------------------------- |
 | `<M-=>`         | Meta menu                                     |
 | `<M-m>`         | Main menu                                     |
-| --------------  | --------------------------------------------- |
 | `<M-Insert>`    | Add location to the current circle            |
 | `<M-Del>`       | Delete current location                       |
-| --------------  | --------------------------------------------- |
 | `<C-PageUp>`    | Go to previous location                       |
 | `<C-PageDown>`  | Go to next location                           |
 | `<C-Home>`      | Go to previous circle                         |
 | `<C-End>`       | Go to next circle                             |
 | `<S-Home>`      | Go to previous torus                          |
 | `<S-End>`       | Go to next torus                              |
-| --------------  | --------------------------------------------- |
 | `<S-PageUp>`    | Go to newer location in history               |
 | `<S-PageDown>`  | Go to older location in history               |
-| --------------  | --------------------------------------------- |
 | `<C-^>`         | Alternate last two locations                  |
 | `<M-^>`         | Alternate in the same circle                  |
 | `<M-C-^>`       | Alternate in another circle of the same torus |
-| --------------  | --------------------------------------------- |
 | `<Space>`       | Choose location in dedicated buffer           |
 | `<C-Space>`     | Choose circle in dedicated buffer             |
 | `<S-Space>`     | Choose torus in dedicated buffer              |
 | `<M-x>`         | Choose element in wheel folding tree          |
 | `<M-C-x>`       | Index of toruses > circles > locations        |
 | `<M-h>`         | History index                                 |
-| --------------  | --------------------------------------------- |
 | `<M-l>`         | Locate                                        |
 | `<M-f>`         | Find                                          |
 | `<M-C-f>`       | Async find                                    |
 | `<M-u>`         | Most Recently Used files not found in wheel   |
-| --------------  | --------------------------------------------- |
 | `<M-b>`         | Buffers (opened files)                        |
 | `<M-v>`         | Tabs & windows in tree mode : visible buffers |
-| --------------  | --------------------------------------------- |
 | `<M-s>`         | Occur in current file                         |
 | `<M-g>`         | Grep in current circle files                  |
 | `<M-o>`         | Outline in current circle files               |
 | `<M-t>`         | Tags                                          |
 | `<M-j>`         | Jumps                                         |
 | `<M-c>`         | Changes                                       |
-| --------------  | --------------------------------------------- |
 | `<M-y>`         | Paste yank wheel element in list mode         |
 | `<M-p>`         | Paste yank wheel element in plain mode        |
-| --------------  | --------------------------------------------- |
 | `<M-r>`         | Reorganize wheel elements                     |
 | `<M-C-r>`       | Reorganize tabs and windows                   |
 | `<M-C-g>`       | Grep in edit mode                             |
-| --------------  | --------------------------------------------- |
 | `<M-C-u>`       | Undo list                                     |
-| --------------  | --------------------------------------------- |
 | `<M-!>`         | Buffer with output of ex or shell command     |
 | `<M-&>`         | Async shell command in dedicated buffer       |
-| --------------  | --------------------------------------------- |
 | `<M-Tab>`       | Save (push) dedicated buffer                  |
 | `<M-Backspace>` | Remove (pop) dedicated buffer                 |
 | `<M-Space>`     | Switch dedicated buffer                       |
-| --------------  | --------------------------------------------- |
 | `<M-z>`         | Zoom : one tab, one window                    |
 | `<M-PageUp>`    | Rotate windows counter clockwise              |
 | `<M-PageDown>`  | Rotate windows clockwise                      |
