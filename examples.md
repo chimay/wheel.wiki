@@ -53,7 +53,7 @@ Now that you have your group ready, you can start the search with
 `<M-w><M-g>`. It will open the grep dedicated buffer in edit mode. You
 are now in a buffer where you can edit and propagate your changes. So,
 we use the classic `:%s/old_var_name/new_var_name/g` to replace all the
-occurences of the old var name. Then, just *:write* the buffer to apply
+occurences of the old var name. Then, just `:write` the buffer to apply
 these changes to all your shell scripts.
 
 Want to go back to previous state ? You can undo your substitution in
