@@ -62,7 +62,7 @@ The completion is the same as for adding a circle or a location.
 
 See [layer stack](dedicated-buffers#layer-stack).
 
-You can complete by dedicated buffer types, wich will lead you to
+You can complete by layer types, wich will lead you to
 the layer you want.
 
 # Switch dedicated buffer
