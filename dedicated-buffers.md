@@ -11,7 +11,7 @@
 	* [Select entries](#select-entries)
 	* [Reload](#reload)
 + [Layer stack](#layer-stack)
-+ [Buffers stack](#buffers-stack)
++ [Buffer stack](#buffer-stack)
 + [Menu buffers](#menu-buffers)
 	* [Action](#action-1)
 	* [Main menu](#main-menu)
@@ -144,7 +144,7 @@ as a kind of dedicated buffer history. You can :
 
 The maximum size of the layer stack is determined by `g:wheel_config.maxim.layers`
 
-# Buffers stack
+# Buffer stack
 
 Wheel manages a dedicated buffers stack. You can :
 

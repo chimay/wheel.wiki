@@ -60,14 +60,14 @@ The completion is the same as for adding a circle or a location.
 
 # Switch layer stack
 
-See |wheel-dedicated-buffers-layers|.
+See [layer stack](dedicated-buffers#layer-stack).
 
 You can complete by dedicated buffer types, wich will lead you to
 the layer you want.
 
 # Switch dedicated buffer
 
-See |wheel-dedicated-buffers-stack|.
+See [buffer stack](dedicated-buffers#buffer-stack).
 
 You can complete by dedicated buffer pseudo-filename, wich will lead
 you to the buffer you want.
