@@ -45,6 +45,7 @@
 	* [From context menu](#from-context-menu)
 + [Grep edit mode](#grep-edit-mode)
 + [Undo list](#undo-list)
+	* [Diff mode](#diff-mode)
 + [Command output buffer](#command-output-buffer)
 	* [Async mode](#async-mode)
 
@@ -477,6 +478,8 @@ or so).
 Default mapping : `<M-w><M-u>`
 
 With `u`, you can go back to the last undo state.
+
+## Diff mode
 
 With `D`, you can visualize a diff split between :
 

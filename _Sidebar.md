@@ -6,6 +6,8 @@
 
 [[step-by-step]]
 
+[[completion]]
+
 [[dedicated-buffers]]
 
 [[autocommands]]

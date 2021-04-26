@@ -32,6 +32,8 @@
 	* [File](#file)
 	* [Mapped keys](#mapped-keys)
 	* [Plugs](#plugs)
+		- [Straightforward](#straightforward)
+		- [Prompt](#prompt)
 		- [Dedicated buffers](#dedicated-buffers-1)
 		- [Layouts](#layouts-1)
 		- [Miscellaneous](#miscellaneous-1)
@@ -460,10 +462,33 @@ Do not use `:nnoremap`, it would not work.
 
 All of these plugs are listed below.
 
+### Straightforward
+
 | Plug maps                                         | Description                               |
 | -----------------------------------------------   | ----------------------------------------- |
 | `<plug>(wheel-menu-main)`                         | main menu                                 |
 | `<plug>(wheel-menu-meta)`                         | meta menu                                 |
+| `<plug>(wheel-read-all)`                          | read wheel from file                      |
+| `<plug>(wheel-write-all)`                         | save wheel to file                        |
+| `<plug>(wheel-previous-location)`                 | go to previous location                   |
+| `<plug>(wheel-next-location)`                     | go to next location                       |
+| `<plug>(wheel-previous-circle)`                   | go to previous circle                     |
+| `<plug>(wheel-next-circle)`                       | go to next circle                         |
+| `<plug>(wheel-previous-torus)`                    | go to previous torus                      |
+| `<plug>(wheel-next-torus)`                        | go to next torus                          |
+| `<plug>(wheel-history-newer)`                     | go to previous location in history        |
+| `<plug>(wheel-history-older)`                     | go to next location in history            |
+| `<plug>(wheel-alternate-anywhere)`                | alternate with last location              |
+| `<plug>(wheel-alternate-same-circle)`             | alternate locations in same circle        |
+| `<plug>(wheel-alternate-same-torus)`              | alternate locations in same torus         |
+| `<plug>(wheel-alternate-other-circle)`            | alternate locations in other circle       |
+| `<plug>(wheel-alternate-other-torus)`             | alternate locations in other torus        |
+| `<plug>(wheel-alternate-same-torus-other-circle)` | alternate in same torus, but other circle |
+
+### Prompt
+
+| Plug maps                                         | Description                               |
+| -----------------------------------------------   | ----------------------------------------- |
 | `<plug>(wheel-add-here)`                          | add current file in the current circle    |
 | `<plug>(wheel-add-circle)`                        | add a new circle                          |
 | `<plug>(wheel-add-torus)`                         | add a new torus                           |
@@ -477,25 +502,9 @@ All of these plugs are listed below.
 | `<plug>(wheel-delete-location)`                   | delete current location                   |
 | `<plug>(wheel-delete-circle)`                     | delete current circle                     |
 | `<plug>(wheel-delete-torus)`                      | delete current torus                      |
-| `<plug>(wheel-read-all)`                          | read wheel from file                      |
-| `<plug>(wheel-write-all)`                         | save wheel to file                        |
-| `<plug>(wheel-previous-location)`                 | go to previous location                   |
-| `<plug>(wheel-next-location)`                     | go to next location                       |
-| `<plug>(wheel-previous-circle)`                   | go to previous circle                     |
-| `<plug>(wheel-next-circle)`                       | go to next circle                         |
-| `<plug>(wheel-previous-torus)`                    | go to previous torus                      |
-| `<plug>(wheel-next-torus)`                        | go to next torus                          |
 | `<plug>(wheel-switch-location)`                   | switch location (completion available)    |
 | `<plug>(wheel-switch-circle)`                     | switch circle (completion available)      |
 | `<plug>(wheel-switch-torus)`                      | switch torus (completion available)       |
-| `<plug>(wheel-history-newer)`                     | go to previous location in history        |
-| `<plug>(wheel-history-older)`                     | go to next location in history            |
-| `<plug>(wheel-alternate-anywhere)`                | alternate with last location              |
-| `<plug>(wheel-alternate-same-circle)`             | alternate locations in same circle        |
-| `<plug>(wheel-alternate-same-torus)`              | alternate locations in same torus         |
-| `<plug>(wheel-alternate-other-circle)`            | alternate locations in other circle       |
-| `<plug>(wheel-alternate-other-torus)`             | alternate locations in other torus        |
-| `<plug>(wheel-alternate-same-torus-other-circle)` | alternate in same torus, but other circle |
 | `<plug>(wheel-alternate-menu)`                    | menu to alternate                         |
 
 ### Dedicated buffers
