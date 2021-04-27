@@ -245,9 +245,9 @@ for more information.
 | --------      | ------------------- | ---------------------------------- |
 | `<Tab>`       | `<M-w><Tab>`        | Save (push) dedicated buffer       |
 | `<Backspace>` | `<M-w><Backspace>`  | Remove (pop) dedicated buffer      |
+| `<M-Home>`    | `<M-w><M-Home>`     | Cycle dedicated buffers, leftward  |
+| `<End>`       | `<M-w><End>`        | Cycle dedicated buffers, rightward |
 | `<M-Space>`   | `<M-w><M-Space>`    | Switch to another dedicated buffer |
-| `@`           | `<M-w>@`            | Cycle dedicated buffers, rightward |
-| `<M-@>`       | `<M-w><M-@>`        | Cycle dedicated buffers, leftward  |
 
 ## Layouts
 
@@ -340,6 +340,8 @@ adapt them to your taste and add them to your init file.
 | `<M-&>`         | Async shell command in dedicated buffer       |
 | `<M-Tab>`       | Save (push) dedicated buffer                  |
 | `<M-Backspace>` | Remove (pop) dedicated buffer                 |
+| `<M-Home>`      | Cycle dedicated buffers, leftward             |
+| `<M-End>`       | Cycle dedicated buffers, rightward            |
 | `<M-Space>`     | Switch dedicated buffer                       |
 | `<M-z>`         | Zoom : one tab, one window                    |
 | `<M-PageUp>`    | Rotate windows counter clockwise              |
@@ -412,6 +414,8 @@ exe nmap '<m-&>          <plug>(wheel-async)'
 exe nmap '<m-Tab>        <plug>(wheel-mandala-push)'
 " Remove (pop) mandala buffer
 exe nmap '<m-Backspace>  <plug>(wheel-mandala-pop)'
+" Cycle mandala buffers
+exe nmap '<m-@>          <plug>(wheel-mandala-forward)'
 " Switch mandala buffers
 exe nmap '<m-space>      <plug>(wheel-mandala-switch)'
 " Layouts
@@ -611,10 +615,6 @@ nmap <silent> <d-v> <plug>(wheel-reorg-tabwins)
 
 " undo list
 nmap <silent> <d-u> <plug>(wheel-undo-list)
-
-" cycle dedicated buffers
-nmap <silent> <d-space> <plug>(wheel-mandala-forward)
-nmap <silent> <d-s-space> <plug>(wheel-mandala-backward)
 
 " k on the beginning of the buffer -> end
 nmap <silent> k :call wheel#mandala#wrap_up()<cr>

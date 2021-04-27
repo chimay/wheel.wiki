@@ -44,6 +44,15 @@ set bufhidden=hide
 If you don't want to activate these options, remember to write your
 files before using a wheel navigation tool.
 
+To enable nice completion in prompting wheel functions :
+
+~~~vim
+set wildchar=<TAB>
+set wildmode=longest,full
+~~~
+
+See vim help on `'wildmode'` to adapt it to your taste.
+
 To spot the cursor line in other windows while browsing a dedicated
 buffer, you can either :
 
