@@ -312,6 +312,9 @@ adapt them to your taste and add them to your init file.
 | `<C-^>`         | Alternate last two locations                  |
 | `<M-^>`         | Alternate in the same circle                  |
 | `<M-C-^>`       | Alternate in another circle of the same torus |
+| `<M-Enter>`     | Prompt for a location to switch to            |
+| `<C-Enter>`     | Prompt for a circle to switch to              |
+| `<S-Enter>`     | Prompt for a torus to switch to               |
 | `<Space>`       | Choose location in dedicated buffer           |
 | `<C-Space>`     | Choose circle in dedicated buffer             |
 | `<S-Space>`     | Choose torus in dedicated buffer              |
@@ -372,6 +375,10 @@ exe nmap '<s-pagedown>   <plug>(wheel-history-older)'
 exe nmap '<c-^>          <plug>(wheel-alternate-anywhere)'
 exe nmap '<m-^>          <plug>(wheel-alternate-same-circle)'
 exe nmap '<m-c-^>        <plug>(wheel-alternate-same-torus-other-circle)'
+" Switch prompt
+exe nmap '<m-cr>        <plug>(wheel-switch-location)'
+exe nmap '<c-cr>        <plug>(wheel-switch-circle)'
+exe nmap '<s-cr>        <plug>(wheel-switch-torus)'
 " Navigation buffers
 exe nmap '<space>        <plug>(wheel-navigation-location)'
 exe nmap '<c-space>      <plug>(wheel-navigation-circle)'
@@ -592,18 +599,6 @@ All of these plugs are listed below.
 Some bindings that you may find useful :
 
 ~~~vim
-" switch element, with completion
-nmap <silent> <m-cr> <plug>(wheel-switch-location)
-" or
-nmap <silent> g<cr> <plug>(wheel-switch-location)
-" don't do this, you'd lose <cr> in q: window
-nmap <silent> <cr> <plug>(wheel-switch-location)
-
-" same, with circles
-nmap <silent> <c-cr> <plug>(wheel-switch-circle)
-" same, with toruses
-nmap <silent> <s-cr> <plug>(wheel-switch-torus)
-
 " alternate
 nmap <silent> <d-^> <plug>(wheel-alternate-other-torus)
 
