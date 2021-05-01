@@ -45,10 +45,10 @@
 
 The mappings are organized in levels :
 
-- Level 0  : basic
-- Level 1  : common
-- Level 2  : advanced
-- Level 10 : non-prefix mappings
+- level 0  : basic
+- level 1  : common
+- level 2  : advanced
+- level 10 : non-prefix mappings
 
 If you set the option `g:wheel_config.mappings` to an integer `N`, all
 mappings of level less or equal to `N` will be bound to keys. So, the

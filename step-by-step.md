@@ -116,12 +116,12 @@ but if you just want to alternate the two last locations in history,
 you’ll probably prefer `<M-w>^`. A  menu will appear and offer you
 these alternate variants :
 
-- Alternate anywhere
-- Alternate in the same circle
-- Alternate in the same torus
-- Alternate in another circle
-- Alternate in another torus
-- Alternate in same torus but another circle
+- alternate anywhere
+- alternate in the same circle
+- alternate in the same torus
+- alternate in another circle
+- alternate in another torus
+- alternate in same torus but another circle
 
 You can also use the meta or main menu.
 

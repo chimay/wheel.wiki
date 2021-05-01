@@ -79,8 +79,8 @@ A mandala is a synonym for a wheel dedicated buffer.
 
 In normal mode, the keys `j`/`k` and `<up>`/`<down>` wrap the buffer :
 
-- If on the first line, `k` or `<up>` will go to the last line
-- If on the last line, `j` or `<down>` will go to the first line
+- if on the first line, `k` or `<up>` will go to the last line
+- if on the last line, `j` or `<down>` will go to the first line
 
 ## Filtering
 
@@ -185,18 +185,18 @@ access its content.
 Press `<M-w>=` to open the meta menu : each line in this buffer will
 launch a sub-menu. Each sub-menu holds the actions of the same category :
 
-- Add a new element to the wheel
-- Rename an element
-- Delete an element
-- Alternate last two elements
-- Display elements in tabs
-- Display elements in windows
-- Display elements in tabs & windows
-- Reorganize elements
-- Navigation
-- Search in files
-- Run a command and collect its output
-- Paste from yank wheel
+- add a new element to the wheel
+- rename an element
+- delete an element
+- alternate last two elements
+- display elements in tabs
+- display elements in windows
+- display elements in tabs & windows
+- reorganize elements
+- navigation
+- search in files
+- run a command and collect its output
+- paste from yank wheel
 
 In these sub-menus, you can use the keys :
 
