@@ -7,6 +7,9 @@
 + [File](#file)
 + [Autoread](#autoread)
 + [Autowrite](#autowrite)
++ [Session file](#session-file)
++ [Autoread session](#autoread-session)
++ [Autowrite session](#autowrite-session)
 + [Backups](#backups)
 + [Mappings](#mappings)
 + [Prefix](#prefix)
@@ -109,6 +112,49 @@ To enable it, you need to add an autocommand on vim leave :
 
 ~~~vim
 autocmd VimLeave * call wheel#void#exit()
+~~~
+
+# Session file
+
+Wheel can save your tabs & windows layout in a session file.
+
+File to save or load the session :
+
+~~~vim
+let g:wheel_config.session_file = '~/.local/share/wheel/session.vim'
+~~~
+
+Note that the directory `~/.local/share/wheel` must exist.
+
+You can define this file and regularly save it, either manually or
+automatically, using the autowrite_session config.
+
+# Autoread session
+
+Auto read session file on startup if non null :
+
+~~~vim
+let g:wheel_config.autoread_session = 1
+~~~
+
+To enable it, you need to add an autocommand on vim enter :
+
+~~~vim
+autocmd VimEnter * call wheel#void#init()
+~~~
+
+# Autowrite session
+
+Auto write session file on exit if non null :
+
+~~~vim
+let g:wheel_config.autowrite_session = 1
+~~~
+
+To enable it, you need to add an autocommand on vim leave :
+
+~~~vim
+    autocmd VimLeave * call wheel#void#exit()
 ~~~
 
 # Backups
