@@ -698,6 +698,7 @@ All of these plugs are listed below.
 | `<plug>(wheel-switch-in-index)`     | switch location in index                  |
 | `<plug>(wheel-switch-tabwins)`      | visible buffers in tabs & windows         |
 | `<plug>(wheel-alternate-menu)`      | menu to alternate                         |
+| `<plug>(wheel-switch-tags)`         | switch to tag                             |
 
 ### Dedicated buffers
 
