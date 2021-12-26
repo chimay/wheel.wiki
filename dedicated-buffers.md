@@ -257,7 +257,7 @@ The default mappings launching navigation buffers are :
 - `<M-w>s`         : occur in current file
 - `<M-w>g`         : grep in circle files
 - `<M-w><M-o>`     : outline headers in circle files
-- `<M-w>t`         : tags
+- `<M-w><M-t>`     : tags
 - `<M-w>j`         : jumps list
 - `<M-w>c`         : changes list
 

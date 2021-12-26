@@ -56,7 +56,6 @@
 + [Other ideas](#other-ideas)
 
 <!-- vim-markdown-toc -->
-
 # Levels
 
 The mappings are organized in levels :
@@ -223,7 +222,7 @@ for more information.
 | `s`      | `<M-w>s`            | Search lines in current file         |
 | `g`      | `<M-w>g`            | Search in circle files with grep     |
 | `<M-o>`  | `<M-w><M-o>`        | Outline : folds, markdown, org mode  |
-| `t`      | `<M-w>t`            | Tags                                 |
+| `t`      | `<M-w><M-t>`        | Tags                                 |
 | `j`      | `<M-w>j`            | Jumps                                |
 | `c`      | `<M-w>c`            | Changes                              |
 
@@ -494,6 +493,7 @@ adapt them to your taste and add them to your init file.
 | `<M-Enter>`     | Prompt for a location to switch to            |
 | `<C-Enter>`     | Prompt for a circle to switch to              |
 | `<S-Enter>`     | Prompt for a torus to switch to               |
+| `<M-C-Enter>`   | Prompt for an index entry to switch to        |
 | `<Space>`       | Choose location in dedicated buffer           |
 | `<C-Space>`     | Choose circle in dedicated buffer             |
 | `<S-Space>`     | Choose torus in dedicated buffer              |
@@ -505,7 +505,8 @@ adapt them to your taste and add them to your init file.
 | `<M-C-f>`       | Async find                                    |
 | `<M-u>`         | Most Recently Used files not found in wheel   |
 | `<M-b>`         | Buffers (opened files)                        |
-| `<M-v>`         | Tabs & windows in tree mode : visible buffers |
+| `<M-v>`         | Go to tabs & windows, prompt mode             |
+| `<M-C-v>`       | Tabs & windows in tree mode : visible buffers |
 | `<M-s>`         | Occur in current file                         |
 | `<M-g>`         | Grep in current circle files                  |
 | `<M-o>`         | Outline in current circle files               |
@@ -696,9 +697,9 @@ All of these plugs are listed below.
 | `<plug>(wheel-switch-torus)`        | switch torus (completion available)       |
 | `<plug>(wheel-multi-switch)`        | switch torus, circle & location           |
 | `<plug>(wheel-switch-in-index)`     | switch location in index                  |
-| `<plug>(wheel-switch-tabwins)`      | visible buffers in tabs & windows         |
+| `<plug>(wheel-switch-tabwin)`       | visible buffers in tabs & windows         |
 | `<plug>(wheel-alternate-menu)`      | menu to alternate                         |
-| `<plug>(wheel-switch-tags)`         | switch to tag                             |
+| `<plug>(wheel-switch-tag)`          | switch to tag                             |
 
 ### Dedicated buffers
 
