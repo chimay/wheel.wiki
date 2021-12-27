@@ -17,9 +17,9 @@
 When a wheel function needs to prompt the user for input, it offers completion
 wherever possible, depending on the nature of the asked entry.
 
-Hitting *'wildchar'* (most likely `<tab>`), will trigger the completion.
+Hitting `'wildchar'` (most likely `<tab>`), will trigger the completion.
 
-You can enter one or more words before hitting |'wildchar'| to narrow
+You can enter one or more words before hitting `'wildchar'` to narrow
 the completion list :
 
 - a space between two words is a logical and. So, `one two` will
