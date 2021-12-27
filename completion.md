@@ -35,7 +35,7 @@ When you add a circle, you are prompted for a name. The completion is
 based on the current file directory. Different flavours are available :
 
 - simple : just the directory of the current file
-- relative path
+- path relative to the current local directory
 - absolute path
 
 You can of course adapt the completed name before confirming with
