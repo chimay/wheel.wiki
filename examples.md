@@ -56,6 +56,9 @@ we use the classic `:%s/old_var_name/new_var_name/g` to replace all the
 occurences of the old var name. Then, just `:write` the buffer to apply
 these changes to all your shell scripts.
 
+Satisfied with the changes ? Just save all your modified buffers with
+`:wa`.
+
 Want to go back to previous state ? You can undo your substitution in
 the dedicated buffer, and write again.
 
