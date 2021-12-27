@@ -467,6 +467,8 @@ your changes to the grepped file(s). There are some limitations, however :
 Note that :
 
 - the plugin will not write the grepped files for you.
+  + if you are satisfied with the changes, just save all your modified
+    buffers as usual with `:wa`.
 - you can of course undo the changes you made if you are not happy with it
 
 Default mapping : `<M-w><M-g>`
