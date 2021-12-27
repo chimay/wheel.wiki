@@ -10,6 +10,7 @@
 	* [Action](#action)
 	* [Select entries](#select-entries)
 	* [Reload](#reload)
+	* [Quit](#quit)
 + [Layer stack](#layer-stack)
 + [Buffer stack](#buffer-stack)
 + [Menu buffers](#menu-buffers)
@@ -131,6 +132,10 @@ Press `r` and the dedicated buffer will reload its content.
 
 Available on most dedicated buffers.
 
+## Quit
+
+Press `q` to quit the dedicated buffer.
+
 # Layer stack
 
 Each time you launch a wheel function involving a dedicated buffer, a new
@@ -243,7 +248,7 @@ The default mappings launching navigation buffers are :
 - `<M-w><Space>`   : switch to location
 - `<M-w><C-space>` : switch to current location of the chosen circle
 - `<M-w><S-space>` : switch to current location of the chosen torus
-- `<M-w>x`         : index of toruses > circles > locations
+- `<M-w>X`         : index of toruses > circles > locations
 - `<M-w><C-x>`     : index of toruses > circles
 - `<M-w><M-x>`     : index with folds (see below)
 - `<M-w>h`         : history index
@@ -252,7 +257,7 @@ The default mappings launching navigation buffers are :
 - `<M-w><M-f>`     : search files with `find` in async mode
 - `<M-w>u`         : most recently used files not found in wheel (mru)
 - `<M-w>b`         : switch to buffer (opened file)
-- `<M-w>v`         : switch to visible buffer in tab & window (plain mode)
+- `<M-w>V`         : switch to visible buffer in tab & window (plain mode)
 - `<M-w><M-v>`     : switch to visible buffer in tab & window (tree fold mode)
 - `<M-w>s`         : occur in current file
 - `<M-w>g`         : grep in circle files
