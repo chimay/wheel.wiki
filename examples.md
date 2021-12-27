@@ -27,7 +27,7 @@ locations you want and press `t`
 
 # Add a tab with a similar file
 
-- press `<M-w>W` to launch the tabs & windows organizer
+- press `<M-w><C-r>` to launch the tabs & windows organizer
 - copy the line with the tab you want to duplicate
   + with closed fold, to take the files in it
 - paste it where you want
