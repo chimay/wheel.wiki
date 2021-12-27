@@ -150,7 +150,7 @@ Wheel manages a dedicated buffers stack. You can :
 
 - push a new dedicated buffer as default one with `<M-w><Tab>`
 - switch to another dedicated buffer with `<M-w><M-Space>`, completion is available
-- cycle the dedicated buffers with `<M-w>@` (left) or `<M-w><M-@>` (right)
+- cycle the dedicated buffers with `<M-w><home>` (left) or `<M-w><end>` (right)
 - remove the current dedicated buffer with `<M-w><Backspace>`
   + it is removed from the stack and wiped from vim buffers
 
