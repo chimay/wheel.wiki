@@ -559,6 +559,7 @@ exe nmap '<m-c-^>        <plug>(wheel-alternate-same-torus-other-circle)'
 exe nmap '<m-cr>        <plug>(wheel-switch-location)'
 exe nmap '<c-cr>        <plug>(wheel-switch-circle)'
 exe nmap '<s-cr>        <plug>(wheel-switch-torus)'
+exe nmap '<m-c-cr>      <plug>(wheel-switch-in-index)'
 " Navigation buffers
 exe nmap '<space>        <plug>(wheel-navigation-location)'
 exe nmap '<c-space>      <plug>(wheel-navigation-circle)'
