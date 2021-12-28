@@ -574,7 +574,8 @@ exe nmap '<m-u>          <plug>(wheel-mru)'
 " Buffers
 exe nmap '<m-b>          <plug>(wheel-buffers)'
 " Tabs & windows : visible buffers
-exe nmap '<m-v>          <plug>(wheel-tabwins-tree)'
+exe nmap '<m-v>          <plug>(wheel-switch-tabwin)'
+exe nmap '<m-c-v>        <plug>(wheel-tabwins-tree)'
 " Search inside files
 exe nmap '<m-s>          <plug>(wheel-occur)'
 exe nmap '<m-g>          <plug>(wheel-grep)'
