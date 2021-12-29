@@ -26,22 +26,6 @@
 	* [Miscellaneous](#miscellaneous)
 	* [Managing dedicated buffers](#managing-dedicated-buffers)
 	* [Layouts](#layouts)
-+ [Level 1](#level-1-1)
-	* [Rename](#rename-1)
-	* [Delete](#delete-1)
-	* [Switch](#switch-1)
-	* [History](#history-1)
-	* [Dedicated buffers](#dedicated-buffers-1)
-+ [Level 2](#level-2-1)
-	* [Search for files](#search-for-files-1)
-	* [Tabs & windows](#tabs--windows-1)
-	* [Search inside files](#search-inside-files-1)
-	* [Yank wheel](#yank-wheel-1)
-	* [Command output buffer](#command-output-buffer-1)
-	* [Reorganizing buffers](#reorganizing-buffers)
-	* [Miscellaneous](#miscellaneous-1)
-	* [Managing dedicated buffers](#managing-dedicated-buffers-1)
-	* [Layouts](#layouts-1)
 + [Level 10](#level-10)
 + [Level 20](#level-20)
 + [Exhaustive list](#exhaustive-list)
@@ -50,9 +34,9 @@
 	* [Plugs](#plugs)
 		- [Straightforward](#straightforward)
 		- [Prompt](#prompt)
-		- [Dedicated buffers](#dedicated-buffers-2)
-		- [Layouts](#layouts-2)
-		- [Miscellaneous](#miscellaneous-2)
+		- [Dedicated buffers](#dedicated-buffers-1)
+		- [Layouts](#layouts-1)
+		- [Miscellaneous](#miscellaneous-1)
 + [Other ideas](#other-ideas)
 
 <!-- vim-markdown-toc -->
@@ -222,7 +206,8 @@ for more information.
 | `s`      | `<M-w>s`            | Search lines in current file         |
 | `g`      | `<M-w>g`            | Search in circle files with grep     |
 | `<M-o>`  | `<M-w><M-o>`        | Outline : folds, markdown, org mode  |
-| `t`      | `<M-w><M-t>`        | Tags                                 |
+| `<M-t>`  | `<M-w><M-t>`        | Tags                                 |
+| `<M-m>`  | `<M-w><M-m>`        | Markers                              |
 | `j`      | `<M-w>j`            | Jumps                                |
 | `c`      | `<M-w>c`            | Changes                              |
 
@@ -303,169 +288,6 @@ with `<M-w>z`.
 | `z<M-&>`  | `<M-w>z<M-&>`       | Toruses in tabs, circles in windows   |
 | `z<up>`   | `<M-w>z<up>`        | Rotate windows counter-clockwise      |
 | `z<down>` | `<M-w>z<down>`      | Rotate windows clockwise              |
-
-# Level 1
-## Rename
-
-| Prefix + | With default prefix | Action                  |
-| -------- | ------------------- | ----------------------- |
-| n        | <M-w>n              | Rename current location |
-| <C-n>    | <M-w><C-n>          | Rename current circle   |
-| N        | <M-w>N              | Rename current torus    |
-
-## Delete
-
-| Prefix + | With default prefix | Action                  |
-| -------- | ------------------- | ----------------------- |
-| d        | <M-w>d              | Delete current location |
-| <C-d>    | <M-w><C-d>          | Delete current circle   |
-| D        | <M-w>D              | Delete current torus    |
-
-## Switch
-
-| Prefix +  | With default prefix | Action                                   |
-| --------- | ------------------- | ---------------------------------------- |
-| <Enter>   | <M-w><Enter>        | Switch to location with completion       |
-| <C-CR>    | <M-w><C-Enter>      | Switch to circle with completion         |
-| <S-CR>    | <M-w><S-Enter>      | Switch to torus with completion          |
-| <M-CR>    | <M-w><M-Enter>      | Switch to torus, circle & location       |
-| x         | <M-w>x              | Switch location in index with completion |
-
-## History
-
-| Prefix +    | With default prefix | Action                                        |
-| ----------- | ------------------- | --------------------------------------------- |
-| <Up>        | <M-w><PageUp>       | Go to newer location in history               |
-| <Down>      | <M-w><PageDown>     | Go to older location in history               |
-| ^           | <M-w>^              | Alternate menu                                |
-| <C-^>       | <M-w><C-^>          | Alternate anywhere                            |
-| <M-^>       | <M-w><M-^>          | Alternate in the same circle                  |
-| <M-C-^>     | <M-w><M-C-^>        | Alternate in another circle of the same torus |
-
-## Dedicated buffers
-
-| Prefix +   | With default prefix   | Action                                 |
-| ---------- | --------------------- | -------------------------------------- |
-| <Space>    | <M-w><Space>          | Go to location                         |
-| <C-Space>  | <M-w><C-Space>        | Go to circle                           |
-| <S-Space>  | <M-w><S-Space>        | Go to torus                            |
-| X          | <M-w>X                | Index of toruses > circles > locations |
-| <C-x>      | <M-w><C-x>            | Index of toruses > circles             |
-| <M-x>      | <M-w><M-x>            | Treeish index with folds               |
-| h          | <M-w>h                | History index                          |
-| o          | <M-w>o                | Reorder locations in current circle    |
-| <C-o>      | <M-w><C-o>            | Reorder circles in current torus       |
-| O          | <M-w>O                | Reorder toruses in wheel               |
-
-# Level 2
-## Search for files
-
-| Prefix + | With default prefix | Action                                      |
-| -------- | ------------------- | ------------------------------------------- |
-| l        | <M-w>l              | Search files with locate                    |
-| f        | <M-w>f              | Find files in current directory using glob  |
-| <M-f>    | <M-w><M-f>          | Search files with find in async mode        |
-| u        | <M-w>u              | Most recently used files not found in wheel |
-| b        | <M-w>b              | Buffers (opened files)                      |
-
-## Tabs & windows
-
-Visible buffers displayed in tabs & windows.
-
-| Prefix + | With default prefix | Action                                            |
-| -------- | ------------------- | ------------------------------------------------  |
-| v        | <M-w>v              | Switch to visible buffer with completion          |
-| V        | <M-w>V              | Visible buffers in a dedicated buffer             |
-| <M-v>    | <M-w><M-v>          | Tree view of tabs & windows in a dedicated buffer |
-
-## Search inside files
-
-| Prefix + | With default prefix | Action                               |
-| -------- | ------------------- | ------------------------------------ |
-| s        | <M-w>s              | Search lines in current file         |
-| g        | <M-w>g              | Search in circle files with grep     |
-| <M-o>    | <M-w><M-o>          | Outline : folds, markdown, org mode  |
-| t        | <M-w>t              | Tags                                 |
-| j        | <M-w>j              | Jumps                                |
-| c        | <M-w>c              | Changes                              |
-
-## Yank wheel
-
-| Prefix + | With default prefix | Action                    |
-| -------- | ------------------- | ------------------------- |
-| y        | <M-w>y              | Yank wheel in list mode   |
-| p        | <M-w>p              | Yank wheel in plain mode  |
-
-## Command output buffer
-
-| Prefix + | With default prefix | Action                      |
-| -------- | ------------------- | ----------------------------|
-| :        | <M-w>:              | Display ex or !shell output |
-| &        | <M-w>&              | Async sheel command         |
-
-## Reorganizing buffers
-
-| Prefix + | With default prefix | Action                    |
-| -------- | ------------------- | ------------------------- |
-| <M-r>    | <M-w><M-r>          | Reorganize wheel elements |
-| <C-r>    | <M-w><C-r>          | Reorganize tabs & windows |
-| <M-g>    | <M-w><M-g>          | Grep edit mode            |
-
-## Miscellaneous
-
-| Prefix + | With default prefix | Action     |
-| -------- | ------------------- | ---------- |
-| <M-u>    | <M-w><M-u>          | Undo list  |
-
-## Managing dedicated buffers
-
-| Prefix +    | With default prefix | Action                             |
-| --------    | ------------------- | ---------------------------------  |
-| <Tab>       | <M-w><Tab>          | Save (push) dedicated buffer       |
-| <Backspace> | <M-w><Backspace>    | Remove (pop) dedicated buffer      |
-| <M-Space>   | <M-w><M-Space>      | Switch to another dedicated buffer |
-| <M-Home>    | <M-w><M-Home>       | Cycle dedicated buffers, leftward  |
-| <End>       | <M-w><End>          | Cycle dedicated buffers, rightward |
-
-## Layouts
-
-You can display all locations of the current circle, one location per
-tab or window. Same idea with circles and toruses.
-
-Available layouts are : horizontal or vertical split, main top, main
-left, grid.
-
-You can also display one circle per tab, and one location per window, or
-one torus per tab and one circle per window.
-
-Note that all layout mappings use the subprefix `z`, so all layout maps begin
-with `<M-w>z`.
-
-| Prefix +   | With default prefix   | Action                                |
-| --------   | -------------------   | --------------------                  |
-| zz         | <M-w>zz               | Zoom : one tab, one window            |
-| zt         | <M-w>zt               | One location per tab                  |
-| z<C-t>     | <M-w>z<C-t>           | One circle per tab                    |
-| zT         | <M-w>zT               | One torus per tab                     |
-| zs         | <M-w>zs               | Locations in horizontal splits        |
-| z<C-s>     | <M-w>z<C-s>           | Circles in horizontal splits          |
-| zS         | <M-w>zS               | Toruses in horizontal splits          |
-| zv         | <M-w>zv               | Location in vertical splits           |
-| z<C-v>     | <M-w>z<C-v>           | Circles in vertical splits            |
-| zV         | <M-w>zV               | Toruses in vertical splits            |
-| zm         | <M-w>zm               | Locations in main top layout          |
-| z<C-m>     | <M-w>z<C-m>           | Circles in main top layout            |
-| zM         | <M-w>zM               | Toruses in main top layout            |
-| zl         | <M-w>zl               | Locations in main left layout         |
-| z<C-l>     | <M-w>z<C-l>           | Circles in main left layout           |
-| zL         | <M-w>zL               | Toruses in main left layout           |
-| zg         | <M-w>zg               | Locations in grid layout              |
-| z<C-g>     | <M-w>z<C-g>           | Circles in grid layout                |
-| zG         | <M-w>zG               | Toruses in grid layout                |
-| z&         | <M-w>z&               | Circles in tabs, locations in windows |
-| z<M-&>     | <M-w>z<M-&>           | Toruses in tabs, circles in windows   |
-| z<up>      | <M-w>z<up>            | Rotate windows counter-clockwise      |
-| z<down>    | <M-w>z<down>          | Rotate windows clockwise              |
 
 # Level 10
 

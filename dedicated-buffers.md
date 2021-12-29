@@ -385,8 +385,6 @@ Go to selected marker.
 
 The default mapping is `<M-w><M-m>`.
 
-TODO
-
 # Tags
 
 Go to selected tag.
