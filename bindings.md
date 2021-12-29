@@ -173,7 +173,7 @@ for more information.
 | `<Space>`   | `<M-w><Space>`        | Go to location                         |
 | `<C-Space>` | `<M-w><C-Space>`      | Go to circle                           |
 | `<S-Space>` | `<M-w><S-Space>`      | Go to torus                            |
-| `x`         | `<M-w>x`              | Index of toruses > circles > locations |
+| `X`         | `<M-w>X`              | Index of toruses > circles > locations |
 | `<C-x>`     | `<M-w><C-x>`          | Index of toruses > circles             |
 | `<M-x>`     | `<M-w><M-x>`          | Treeish index with folds               |
 | `h`         | `<M-w>h`              | History index                          |
@@ -194,10 +194,11 @@ for more information.
 
 ## Tabs & windows
 
-| Prefix + | With default prefix | Action                                           |
-| -------- | ------------------- | ------------------------------------------------ |
-| `v`      | `<M-w>v`            | Visible buffers displayed in tabs & windows      |
-| `<M-v>`  | `<M-w><M-v>`        | Tree view of buffers displayed in tabs & windows |
+| Prefix + | With default prefix | Action                                            |
+| -------- | ------------------- | ------------------------------------------------  |
+| `v`      | `<M-w>v`            | Switch to visible buffer with completion          |
+| `V`      | `<M-w>V`            | Visible buffers in a dedicated buffer             |
+| `<M-v>`  | `<M-w><M-v>`        | Tree view of tabs & windows in a dedicated buffer |
 
 ## Search inside files
 
