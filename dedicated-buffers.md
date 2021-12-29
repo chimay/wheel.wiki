@@ -33,8 +33,8 @@
 + [Grep buffer](#grep-buffer)
 	* [Context menu](#context-menu)
 + [Outline](#outline)
-+ [Markers](#markers)
 + [Tags](#tags)
++ [Markers](#markers)
 + [Jumps](#jumps)
 + [Changes](#changes)
 + [Yank buffer](#yank-buffer)
@@ -379,17 +379,17 @@ can choose between the following header formats :
 - org mode
 - vimwiki
 
-# Markers
-
-Go to selected marker.
-
-The default mapping is `<M-w><M-m>`.
-
 # Tags
 
 Go to selected tag.
 
 The default mapping is `<M-w><M-t>`.
+
+# Markers
+
+Go to selected marker.
+
+The default mapping is `<M-w><M-m>`.
 
 # Jumps
 

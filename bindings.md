@@ -210,9 +210,9 @@ for more information.
 | `s`      | `<M-w>s`            | Search lines in current file         |
 | `g`      | `<M-w>g`            | Search in circle files with grep     |
 | `<M-o>`  | `<M-w><M-o>`        | Outline : folds, markdown, org mode  |
-| `<M-m>`  | `<M-w><M-m>`        | Markers                              |
 | `t`      | `<M-w>t`            | Tags, prompting function             |
 | `<M-t>`  | `<M-w><M-t>`        | Tags in dedicated buffer             |
+| `<M-m>`  | `<M-w><M-m>`        | Markers                              |
 | `j`      | `<M-w>j`            | Jumps                                |
 | `c`      | `<M-w>c`            | Changes                              |
 
