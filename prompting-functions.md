@@ -1,0 +1,122 @@
+`<!-- vim: set filetype=markdown: -->`
+
+<!-- vim-markdown-toc GFM -->
+
++ [Add](#add)
+	* [Add a new torus](#add-a-new-torus)
+	* [Add a circle to the current torus](#add-a-circle-to-the-current-torus)
+	* [Add a location to the current circle](#add-a-location-to-the-current-circle)
++ [Rename](#rename)
+	* [Rename the current torus](#rename-the-current-torus)
+	* [Rename the current circle](#rename-the-current-circle)
+	* [Rename the current location](#rename-the-current-location)
++ [Switch](#switch)
+	* [Switch element in the wheel](#switch-element-in-the-wheel)
+	* [Switch visible buffer](#switch-visible-buffer)
+	* [Switch layer stack](#switch-layer-stack)
+	* [Switch dedicated buffer](#switch-dedicated-buffer)
+
+<!-- vim-markdown-toc -->
+
+# Add
+
+## Add a new torus
+
+The default mapping is `<M-w><S-a>`.
+
+## Add a circle to the current torus
+
+The default mapping is `<M-w><C-a>`.
+
+When you add a circle, you are prompted for a name. The completion is
+based on the current file directory. Different flavours are available :
+
+- simple : just the directory of the current file
+- path relative to the current local directory
+- absolute path
+
+You can of course adapt the completed name before confirming with
+`<enter>`. In fact, the name you choose can be anything you want, as
+long as it is not already in the current torus.
+
+## Add a location to the current circle
+
+The default mapping is `<M-w>a`.
+
+When you add a location, you are prompted for a name. The completion is
+based on the current file name. Different flavours are available :
+
+- file name without extension
+- file name with extension
+- file name with relative path
+- file name with absolute path
+
+You can of course adapt the completed name before confirming with
+`<enter>`. In fact, the name you choose can be anything you want, as
+long as it is not already in the current circle.
+
+# Rename
+
+## Rename the current torus
+
+The default mapping is `<M-w><S-n>`.
+
+## Rename the current circle
+
+The default mapping is `<M-w><C-n>`.
+
+The completion is the same as for adding a circle.
+
+## Rename the current location
+
+The default mapping is `<M-w>n`.
+
+The completion is the same as for adding a location.
+
+# Switch
+## Switch element in the wheel
+
+| Function        | Completion list              | Default binding  |
+| --------------- | ---------------------------- | ---------------- |
+| switch location | locations of current circle  | `<M-w><Enter>`   |
+| switch circle   | circles of the current torus | `<M-w><C-Enter>` |
+| switch torus    | toruses in the wheel         | `<M-w><S-Enter>` |
+| switch in index | index entries                | `<M-w>x`         |
+
+## Switch visible buffer
+
+| Function         | Completion list                   | Default binding |
+| ---------------- | --------------------------------- | --------------- |
+| switch tabwins   | visible buffers in tabs & windows | `<M-w>v`        |
+
+## Switch layer stack
+
+You must be in a dedicated buffer to launch it. The local mapping is `<M-l>`.
+
+See also [layer stack](dedicated-buffers#layer-stack).
+
+You can complete by layer types, wich will lead you to
+the layer you want.
+
+Example of layer type :
+
+- history
+- tree
+- buffers
+- yank/plain
+- ...
+
+## Switch dedicated buffer
+
+The default mapping is `<M-w><M-space>`.
+
+See [buffer stack](dedicated-buffers#buffer-stack).
+
+You can complete by dedicated buffer pseudo-filename, wich will lead
+you to the buffer you want.
+
+Example of pseudo-filenames :
+
+- /wheel/0/tree
+- /wheel/1/history
+- ...

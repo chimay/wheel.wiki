@@ -8,6 +8,8 @@
 
 [[completion]]
 
+[[prompting-functions]]
+
 [[dedicated-buffers]]
 
 [[autocommands]]

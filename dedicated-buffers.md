@@ -206,15 +206,15 @@ launch a sub-menu. Each sub-menu holds the actions of the same category :
 - add a new element to the wheel
 - rename an element
 - delete an element
-- alternate last two elements
-- display elements in tabs
-- display elements in windows
-- display elements in tabs & windows
-- reorganize elements
 - navigation
-- search in files
+- alternate last two elements
+- reorganize elements
 - run a command and collect its output
 - paste from yank wheel
+- layouts
+  + in tabs
+  + in windows
+  + in tabs & windows
 
 In these sub-menus, you can use the keys :
 
