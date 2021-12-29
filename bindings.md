@@ -13,7 +13,7 @@
 + [Level 1](#level-1)
 	* [Rename](#rename)
 	* [Delete](#delete)
-	* [Switch](#switch)
+	* [Switch, prompting functions with completion](#switch-prompting-functions-with-completion)
 	* [History](#history)
 	* [Dedicated buffers](#dedicated-buffers)
 + [Level 2](#level-2)
@@ -125,10 +125,12 @@ for more information.
 
 ## Read / Write file
 
-| Prefix + | With default prefix | Action             |
-| -------- | ------------------- | -------------------|
-| `r`      | `<M-w>r`            | Load wheel file    |
-| `w`      | `<M-w>w`            | Save wheel in file |
+| Prefix + | With default prefix | Action                 |
+| -------- | ------------------- | -------------------    |
+| `r`      | `<M-w>r`            | Load wheel file        |
+| `w`      | `<M-w>w`            | Save wheel in file     |
+| `R`      | `<M-w>R`            | Load session from file |
+| `W`      | `<M-w>W`            | Save session to file   |
 
 # Level 1
 ## Rename
@@ -147,13 +149,14 @@ for more information.
 | `<C-d>`  | `<M-w><C-d>`        | Delete current circle   |
 | `D`      | `<M-w>D`            | Delete current torus    |
 
-## Switch
+## Switch, prompting functions with completion
 
-| Prefix +  | With default prefix | Action                             |
-| --------- | ------------------- | ---------------------------------- |
-| `<Enter>` | `<M-w><Enter>`      | Switch to location with completion |
-| `<C-CR>`  | `<M-w><C-Enter>`    | Switch to circle with completion   |
-| `<S-CR>`  | `<M-w><S-Enter>`    | Switch to torus with completion    |
+| Prefix +  | With default prefix | Action                      |
+| --------- | ------------------- | --------------------------- |
+| `<Enter>` | `<M-w><Enter>`      | Switch to location          |
+| `<C-CR>`  | `<M-w><C-Enter>`    | Switch to circle            |
+| `<S-CR>`  | `<M-w><S-Enter>`    | Switch to torus             |
+| `x`       | `<M-w>x`            | Switch location in index    |
 
 ## History
 
@@ -196,7 +199,7 @@ for more information.
 
 | Prefix + | With default prefix | Action                                            |
 | -------- | ------------------- | ------------------------------------------------  |
-| `v`      | `<M-w>v`            | Switch to visible buffer with completion          |
+| `v`      | `<M-w>v`            | Switch to visible buffer, prompting function      |
 | `V`      | `<M-w>V`            | Visible buffers in a dedicated buffer             |
 | `<M-v>`  | `<M-w><M-v>`        | Tree view of tabs & windows in a dedicated buffer |
 
@@ -207,7 +210,8 @@ for more information.
 | `s`      | `<M-w>s`            | Search lines in current file         |
 | `g`      | `<M-w>g`            | Search in circle files with grep     |
 | `<M-o>`  | `<M-w><M-o>`        | Outline : folds, markdown, org mode  |
-| `<M-t>`  | `<M-w><M-t>`        | Tags                                 |
+| `t`      | `<M-w>t`            | Tags, prompting function             |
+| `<M-t>`  | `<M-w><M-t>`        | Tags in dedicated buffer             |
 | `<M-m>`  | `<M-w><M-m>`        | Markers                              |
 | `j`      | `<M-w>j`            | Jumps                                |
 | `c`      | `<M-w>c`            | Changes                              |
