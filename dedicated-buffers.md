@@ -87,19 +87,30 @@ In normal mode, the keys `j`/`k` and `<up>`/`<down>` wrap the buffer :
 
 In most dedicated buffers, the first line is left empty : it is used as
 an input line to filter the buffer. You can go to insert mode and filter
-the elements with each word you enter on the input (first) line. Typing
+the elements with each pattern you enter on the input (first) line. Typing
 `<space>`, `<esc>` or `<enter>` will update the candidates. Note that `<C-c>`
 is not mapped, in case you need to go to normal mode without triggering
 the filter function.
 
-A space between two words is a logical and. So, `one two` will
+A space between two patterns is a logical and. So, `one two` will
 display lines containing both `one` and `two`.
 
-A pipe `|` in the middle of a word is a logical or. So, `one|two` will
+A pipe `|` in the middle of a pattern is a logical or. So, `one|two` will
 display lines containing `one` or `two`.
 
-A bang `!` beginning a filtering word is a logical not : all lines matching
-this word will be removed from the buffer.
+A bang `!` beginning a filtering pattern is a logical not : all lines matching
+this pattern will be removed from the buffer.
+
+Here, `one` and `two` can be any vim regex. Most of the time, they are
+simply part of the result you want.
+
+For example, if you have the completion list `small flower`, `big flower`,
+`small fruit` and `big fruit` :
+
+- the pattern `sm` will narrow down to `small flower`, `small fruit`
+- the patterns `sm fl` will narrow down to `small flower`
+- the patterns `all !ower` will narrow down to `small fruit`
+- the patterns `al|owe` will narrow down to `small flower`, `small fruit`, `big flower`
 
 ## Input history
 
@@ -169,7 +180,7 @@ So, there are two stack levels :
 # Menu buffers
 
 Each menu has its own dedicated dedicated buffer. You can filter the menu
-lines by entering words in insert mode.
+lines by entering patterns in insert mode.
 
 ## Action
 

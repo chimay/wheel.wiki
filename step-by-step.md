@@ -102,16 +102,17 @@ You can switch :
 - location with completion with `<M-w><Enter>`
 - circle with completion with `<M-w><C-Enter>`
 - torus with completion with `<M-w><S-Enter>`
+- to any wheel index entry with `<M-w>x`
 
-You can enter one or more words before triggering the completion to
+You can enter one or more patterns before triggering the completion to
 narrow down list :
 
-- a space between two words is a logical and. So, `one two` will
+- a space between two patterns is a logical and. So, `one two` will
   display candidates containing both `one` and `two`
-- a pipe `|` in the middle of a word is a logical or. So, `one|two` will
+- a pipe `|` in the middle of a pattern is a logical or. So, `one|two` will
   display candidates containing `one` or `two`
-- a bang `!` beginning a filtering word is a logical not : all candidates
-  matching this word will be removed from the list
+- a bang `!` beginning a filtering pattern is a logical not : all candidates
+  matching this pattern will be removed from the list
 
 ## Switch using a dedicated buffer
 
