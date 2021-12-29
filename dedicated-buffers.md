@@ -23,10 +23,20 @@
 	* [Menus](#menus)
 	* [Folding](#folding)
 	* [Selection](#selection)
-+ [Find buffer](#find-buffer)
++ [Locate](#locate)
++ [Find](#find)
++ [Async find](#async-find)
++ [MRU](#mru)
++ [Tabs & windows](#tabs--windows)
++ [Tabs and windows in tree mode](#tabs-and-windows-in-tree-mode)
++ [Occur](#occur)
 + [Grep buffer](#grep-buffer)
 	* [Context menu](#context-menu)
-	* [Outline](#outline)
++ [Outline](#outline)
++ [Markers](#markers)
++ [Tags](#tags)
++ [Jumps](#jumps)
++ [Changes](#changes)
 + [Yank buffer](#yank-buffer)
 	* [List mode](#list-mode)
 	* [Plain mode](#plain-mode)
@@ -297,12 +307,50 @@ Pressing `<Space>` will toggle the selection of the current line. If a
 line is selected, it will begin with an asterisk. You can then open all
 selected files in tabs, splits or vertical splits.
 
-# Find buffer
+# Locate
+
+Search files with locate.
+
+The default mapping is `<M-w>l`.
+
+# Find
 
 Search files with find.
 
-It runs in async mode. You can stop the process by using `<c-s>` in the
-dedicated buffer.
+The default mapping is `<M-w>f`.
+
+# Async find
+
+Search files with find in async mode.
+
+The default mapping is `<M-w><M-f>`.
+
+You can stop the process by using `<c-s>` in the dedicated buffer.
+
+# MRU
+
+Open file in Most Recently Used file list.
+
+The default mapping is `<M-w>u`.
+
+# Tabs & windows
+
+Switch to visible buffer, displayed in a tab or window.
+
+The default mapping is `<M-w>V`.
+
+# Tabs and windows in tree mode
+
+Switch to visible buffer, displayed in a tab or window. Folding mode
+matching the tree of tabs and windows.
+
+The default mapping is `<M-w><M-v>`.
+
+# Occur
+
+List of lines matching a pattern.
+
+The default mapping is `<M-w>s`.
 
 # Grep buffer
 
@@ -319,7 +367,7 @@ The context menu contains :
 - an edit mode, see the [grep edit mode](#grep-edit-mode)
 - a quickfix window opener
 
-## Outline
+# Outline
 
 The default mapping is `<M-w><M-o>`.
 
@@ -330,6 +378,32 @@ can choose between the following header formats :
 - markdown
 - org mode
 - vimwiki
+
+# Markers
+
+Go to selected marker.
+
+The default mapping is `<M-w><M-m>`.
+
+TODO
+
+# Tags
+
+Go to selected tag.
+
+The default mapping is `<M-w><M-t>`.
+
+# Jumps
+
+Go to element in jump list.
+
+The default mapping is `<M-w>j`.
+
+# Changes
+
+Go to element in changes list.
+
+The default mapping is `<M-w>c`.
 
 # Yank buffer
 
