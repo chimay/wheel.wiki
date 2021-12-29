@@ -338,7 +338,7 @@ adapt them to your taste and add them to your init file.
 | `<M-g>`         | Grep in current circle files                  |
 | `<M-o>`         | Outline in current circle files               |
 | `<M-t>`         | Tags                                          |
-| `<M-M>`         | Markers                                       |
+| `<M-k>`         | Markers                                       |
 | `<M-j>`         | Jumps                                         |
 | `<M-c>`         | Changes                                       |
 | `<M-y>`         | Paste yank wheel element in list mode         |
@@ -410,7 +410,7 @@ exe nmap '<m-s>          <plug>(wheel-occur)'
 exe nmap '<m-g>          <plug>(wheel-grep)'
 exe nmap '<m-o>          <plug>(wheel-outline)'
 exe nmap '<m-t>          <plug>(wheel-tags)'
-exe nmap '<m-M>          <plug>(wheel-markers)'
+exe nmap '<m-k>          <plug>(wheel-markers)'
 exe nmap '<m-j>          <plug>(wheel-jumps)'
 exe nmap '<m-c>          <plug>(wheel-changes)'
 " Yank
