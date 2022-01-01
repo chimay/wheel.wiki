@@ -9,10 +9,21 @@
 + [Normal mode](#normal-mode)
 + [Expression content](#expression-content)
 + [Pointer : variable name](#pointer--variable-name)
-+ [Function name](#function-name)
-+ [Function arguments](#function-arguments)
-+ [Function references](#function-references)
-+ [Closure](#closure)
++ [Functions](#functions)
+	* [Function name](#function-name)
+	* [Function arguments](#function-arguments)
+	* [Function references](#function-references)
+	* [Lambda](#lambda)
+	* [Method](#method)
+	* [Closure](#closure)
+	* [Dict functions](#dict-functions)
++ [Buffers](#buffers)
++ [Tabs & windows](#tabs--windows)
+	* [Introduction](#introduction)
+	* [Tab number](#tab-number)
+	* [Local window number](#local-window-number)
+	* [Global id](#global-id)
+	* [Find a window](#find-a-window)
 
 <!-- vim-markdown-toc -->
 
@@ -127,7 +138,8 @@ let ptr = 'var'
 echo {ptr}
 ```
 
-# Function name
+# Functions
+## Function name
 
 Variable containing a function name :
 
@@ -136,7 +148,7 @@ let fun = 'strftime'
 echo {fun}('%H:%M')
 ```
 
-# Function arguments
+## Function arguments
 
 Function `call(function, argument-list)` :
 
@@ -148,7 +160,7 @@ echo call('add', [list, element])
 echo list
 ```
 
-# Function references
+## Function references
 
 
 ```
@@ -169,7 +181,25 @@ echo Fun(5)
 echo list
 ```
 
-# Closure
+## Lambda
+
+```
+let list = [2, 3, 5, 4, 1]
+echo filter(list, {index, value -> value >= 4})
+let list = [2, 3, 5, 1, -1]
+echo map(list, {index, value -> index + value})
+```
+
+## Method
+
+```
+let number = -3.14
+echo number->abs()
+echo number->abs()->cos()
+echo number->abs()->cos()->acos()
+```
+
+## Closure
 
 TODO : test
 
@@ -186,4 +216,119 @@ let list = range(10)
 echo Fonctional(function('add'), 3)(list)
 let F = Fonctional(function('add'), 5)
 echo F(list)
+```
+
+## Dict functions
+
+Generic dict function :
+
+```
+fun! Fundict (arg) dict
+	echo self.name a:arg
+endfun
+" associate it with a dict
+let dict = {'name' : 'John'}
+let dict.fn = function('Fundict')
+" call it
+call dict.fn('Doe')
+" function ref
+let F = function('Fundict', dict)
+call F('Smith')
+" with empty arg
+let G = function('Fundict', [], dict)
+call G('Foo')
+" with predefined arg
+let H = function('Fundict', ['Bar'], dict)
+call H()
+```
+
+Dict with a function :
+
+```
+let dict = {'name' : 'John'}
+fun! dict.iam (arg) dict
+	echo self.name a:arg
+endfun
+call dict.iam('Will')
+```
+
+# Buffers
+
+Name from number :
+
+```
+echo bufname(1)
+```
+
+Number from name :
+
+```
+let name = bufname(1)
+echo bufnr(name)
+```
+
+# Tabs & windows
+## Introduction
+
+Each window has a :
+
+- local tab number
+- global unique ID (until you restart vim, of course)
+
+## Tab number
+
+```
+let current_tab = tabpagenr()
+let last_tab = tabpagenr('$')
+```
+
+## Local window number
+
+Get id :
+
+```
+let win_nr = winnr()
+echo win_nr
+```
+
+Current local number in a given tab :
+
+```
+let tab_nr = 2
+let win_nr = tabpagewinnr(tab_nr)
+let last_win_nr = tabpagewinnr(tab_nr, '$')
+let num_win_on_tab = last_win_nr
+```
+
+Go to it :
+
+```
+let win_nr = 2
+execute win_nr 'wincmd w'
+```
+
+## Global id
+
+Get id :
+
+```
+let win_local_nr = 2
+let tab_nr = 3
+let win_id = win_getid(win_local_nr, tab_nr)
+echo win_id
+let current_win_id = win_getid()
+echo current_win_id
+```
+
+Go to id :
+
+```
+let win_id = 1012
+call win_gotoid(win_id)
+```
+
+## Find a window
+
+```
+let win_list = win_findbuf(buf_nr)
 ```
