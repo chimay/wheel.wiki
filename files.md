@@ -29,6 +29,7 @@ of the modules within them.
 | disc.vim          | Read & Write wheel file                  |
 | gear.vim          | Generic helpers                          |
 | group.vim         | Auto grouping                            |
+| guru.vim          | Help                                     |
 | helix.vim         | Indexes                                  |
 | hub.vim           | Menus                                    |
 | kyusu.vim         | Line filters for dedicated buffers       |

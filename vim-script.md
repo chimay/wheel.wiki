@@ -6,6 +6,7 @@
 + [Shell command output into a variable](#shell-command-output-into-a-variable)
 + [List content into a file](#list-content-into-a-file)
 + [Code content](#code-content)
++ [Normal mode](#normal-mode)
 + [Expression content](#expression-content)
 + [Pointer : variable name](#pointer--variable-name)
 + [Function name](#function-name)
@@ -17,6 +18,8 @@
 
 # Ex command output into a variable
 
+With `execute()` :
+
 ```
 let var = execute('tabs')
 echo var
@@ -24,7 +27,20 @@ let list = split(var, "\n")
 echo list
 ```
 
+With `:redir` :
+
+```
+redir => var
+tabs
+redir END
+let list = split(var, "\n")
+echo list
+```
+
 # Shell command output into a variable
+
+
+With `system*()` :
 
 ```
 let var = system('ls -l')
@@ -35,6 +51,8 @@ echo list
 
 # List content into a file
 
+With `writefile()` :
+
 ```
 let list = ['first line', 'second line', 'third line']
 let file = expand('~/Documents/list-file')
@@ -44,12 +62,41 @@ call writefile(list, file)
 call writefile(list, file, 'a')
 ```
 
+With `:redir` :
+
+```
+let list = ['first line', 'second line', 'third line']
+let content = join(list, "\n")
+let file = expand('~/Documents/content-file')
+execute 'redir! >' file
+silent! echo content
+redir END
+execute 'redir! >>' file
+silent! echo content
+redir END
+```
+
+Note the distinction between the function `execute()`
+and the command `:execute`
+
 # Code content
+
+With `:execute` :
 
 ```
 let code = 'let var = range(5)'
 execute code
 echo var
+```
+
+# Normal mode
+
+With `:normal` :
+
+```
+let delta = 2
+execute 'normal! ' . delta . "\<c-o>"
+
 ```
 
 # Expression content
