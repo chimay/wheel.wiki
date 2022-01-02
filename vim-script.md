@@ -2,12 +2,15 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Ex command output into a variable](#ex-command-output-into-a-variable)
-+ [Shell command output into a variable](#shell-command-output-into-a-variable)
-+ [List content into a file](#list-content-into-a-file)
-+ [Code content](#code-content)
++ [Numbers](#numbers)
++ [Output](#output)
+	* [Ex command output into a variable](#ex-command-output-into-a-variable)
+	* [Shell command output into a variable](#shell-command-output-into-a-variable)
+	* [List content into a file](#list-content-into-a-file)
++ [Variable containing code](#variable-containing-code)
+	* [Ex command](#ex-command)
+	* [Expression](#expression)
 + [Normal mode](#normal-mode)
-+ [Expression content](#expression-content)
 + [Pointer : variable name](#pointer--variable-name)
 + [Functions](#functions)
 	* [Function name](#function-name)
@@ -27,7 +30,24 @@
 
 <!-- vim-markdown-toc -->
 
-# Ex command output into a variable
+# Numbers
+
+Float to integer with `float2nr()` :
+
+```
+let float = 2.01
+echo float2nr(float)
+```
+
+Integer to float with `round()` :
+
+```
+let int = 2
+echo round(int)
+```
+
+# Output
+## Ex command output into a variable
 
 With `execute()` :
 
@@ -48,7 +68,7 @@ let list = split(var, "\n")
 echo list
 ```
 
-# Shell command output into a variable
+## Shell command output into a variable
 
 
 With `system*()` :
@@ -60,7 +80,7 @@ let list = systemlist('ls -l')
 echo list
 ```
 
-# List content into a file
+## List content into a file
 
 With `writefile()` :
 
@@ -90,7 +110,8 @@ redir END
 Note the distinction between the function `execute()`
 and the command `:execute`
 
-# Code content
+# Variable containing code
+## Ex command
 
 With `:execute` :
 
@@ -100,24 +121,16 @@ execute code
 echo var
 ```
 
-# Normal mode
+## Expression
 
-With `:normal` :
-
-```
-let delta = 2
-execute 'normal! ' . delta . "\<c-o>"
-
-```
-
-# Expression content
+With `eval()` :
 
 ```
 let expression = "strftime('%H:%M')"
 echo eval(expression)
 ```
 
-Revert `string()` :
+Can be used to revert `string()` :
 
 ```
 let list = range(10)
@@ -128,6 +141,16 @@ let new_list = eval(str)
 " returns 3 = list
 echo type(new_list)
 ```
+# Normal mode
+
+With `:normal` :
+
+```
+let delta = 2
+execute 'normal! ' . delta . "\<c-o>"
+
+```
+
 # Pointer : variable name
 
 Variable containing the name of another variable :
