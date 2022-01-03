@@ -250,7 +250,7 @@ echo F(list)
 
 ## Dict functions
 
-Generic dict function :
+Dict function :
 
 ```
 fun! Fundict (arg) dict
