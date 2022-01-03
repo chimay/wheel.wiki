@@ -13,9 +13,9 @@
 + [Normal mode](#normal-mode)
 + [Pointer : variable name](#pointer--variable-name)
 + [Functions](#functions)
-	* [Function name](#function-name)
-	* [Function arguments](#function-arguments)
-	* [Function references](#function-references)
+	* [Name](#name)
+	* [Arguments](#arguments)
+	* [References](#references)
 	* [Lambda](#lambda)
 	* [Method](#method)
 	* [Closure](#closure)
@@ -162,7 +162,7 @@ echo {ptr}
 ```
 
 # Functions
-## Function name
+## Name
 
 Variable containing a function name :
 
@@ -171,7 +171,7 @@ let fun = 'strftime'
 echo {fun}('%H:%M')
 ```
 
-## Function arguments
+## Arguments
 
 Function `call(function, argument-list)` :
 
@@ -183,7 +183,7 @@ echo call('add', [list, element])
 echo list
 ```
 
-## Function references
+## References
 
 
 ```
