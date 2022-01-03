@@ -233,8 +233,6 @@ echo number->{ x, y -> x + y }(4)
 
 ## Closure
 
-TODO : test
-
 ```
 fun! Fonctional(fn, value)
 	fun! Function(arg) closure
