@@ -15,3 +15,5 @@
 [[examples]]
 
 [[files]]
+
+[[vim-script]]
