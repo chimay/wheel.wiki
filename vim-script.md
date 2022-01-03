@@ -222,6 +222,15 @@ echo number->abs()->cos()
 echo number->abs()->cos()->acos()
 ```
 
+Lambda method :
+
+```
+let number = 3
+echo number->{ x -> 2 * x }()
+echo number->{ x, y -> x + y }(4)
+```
+
+
 ## Closure
 
 TODO : test

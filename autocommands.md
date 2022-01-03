@@ -98,7 +98,7 @@ If you want to record a list of the files you edited without adding them
 to the wheel :
 
 ```vim
-autocmd BufEnter * call wheel#attic#record()
+autocmd BufRead * call wheel#attic#record()
 ```
 
 # Yank wheel
@@ -126,7 +126,7 @@ autocmd BufEnter * call wheel#projection#follow()
 " Update location line & col before leaving a window
 autocmd BufLeave * call wheel#vortex#update()
 " Add current file to MRU files
-autocmd BufEnter * call wheel#attic#record()
+autocmd BufRead * call wheel#attic#record()
 " To record your yanks in the yank wheel
 autocmd TextYankPost * call wheel#codex#add()
 ```
