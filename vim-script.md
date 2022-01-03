@@ -272,7 +272,7 @@ let H = function('Fundict', ['Bar'], dict)
 call H()
 ```
 
-Dict with a function :
+Anonymous function :
 
 ```
 let dict = {'name' : 'John'}
