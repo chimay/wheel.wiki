@@ -458,9 +458,6 @@ For debugging only.
 # Exhaustive list
 ## File
 
-You can find all default plugs and maps in the file
-`autoload/wheel/centre.vim`.
-
 In the help submenu of the main or meta menu, you have access to :
 
 - the list of current wheel mappings
