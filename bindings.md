@@ -40,6 +40,7 @@
 + [Other ideas](#other-ideas)
 
 <!-- vim-markdown-toc -->
+
 # Levels
 
 The mappings are organized in levels :
@@ -64,6 +65,7 @@ mappings levels 0, 1 and 2 will be available.
 Level 1 or 2 is fine for most usages. Level 10 is interesting if you are
 looking for ideas of non-prefix mappings. See the [level 0](#level-0)
 and subsequent for more information.
+
 
 # Prefix
 
@@ -90,11 +92,10 @@ Most mappings respect the following convention :
 # Level 0
 ## Menus
 
-The most important mapping is `<M-w>m` : it launches a menu
-in a dedicated buffer, and from there you can trigger all
-sort of actions on the Wheel. See the
-[dedicated buffers menus](dedicated-buffers#menu-buffers)
-for more information.
+The most useful mapping to discover wheel functions is `<M-w>m`
+: it launches a menu in a dedicated buffer, and from there you can
+trigger all sort of actions on the Wheel. See the
+[dedicated buffers menus](dedicated-buffers#menu-buffers) for more information.
 
 | Prefix + | With default prefix | Action                  |
 | -------- | ------------------- | ----------------------- |
@@ -179,7 +180,7 @@ for more information.
 | `X`         | `<M-w>X`              | Index of toruses > circles > locations |
 | `<C-x>`     | `<M-w><C-x>`          | Index of toruses > circles             |
 | `<M-x>`     | `<M-w><M-x>`          | Treeish index with folds               |
-| `h`         | `<M-w>h`              | History index                          |
+| `h`         | `<M-w>h`              | History                                |
 | `o`         | `<M-w>o`              | Reorder locations in current circle    |
 | `<C-o>`     | `<M-w><C-o>`          | Reorder circles in current torus       |
 | `O`         | `<M-w>O`              | Reorder toruses in wheel               |
@@ -210,11 +211,11 @@ for more information.
 | `s`      | `<M-w>s`            | Search lines in current file         |
 | `g`      | `<M-w>g`            | Search in circle files with grep     |
 | `<M-o>`  | `<M-w><M-o>`        | Outline : folds, markdown, org mode  |
-| `t`      | `<M-w>t`            | Tags, prompting function             |
-| `<M-t>`  | `<M-w><M-t>`        | Tags in dedicated buffer             |
 | `<M-m>`  | `<M-w><M-m>`        | Markers                              |
 | `j`      | `<M-w>j`            | Jumps                                |
 | `c`      | `<M-w>c`            | Changes                              |
+| `t`      | `<M-w>t`            | Tags, prompting function             |
+| `<M-t>`  | `<M-w><M-t>`        | Tags in dedicated buffer             |
 
 ## Yank wheel
 
