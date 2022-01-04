@@ -453,8 +453,7 @@ fun! Add2yankring ()
 endfun
 ```
 
-With this autocommand, your function will be triggered each time you
-yank/copy/cut text :
+With this autocommand, your function will be triggered at each yank :
 
 ```
 autocmd TextYankPost * call Add2yankring()
