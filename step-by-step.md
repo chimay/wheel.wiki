@@ -8,8 +8,8 @@
 	* [Adding quicker](#adding-quicker)
 + [Moving around](#moving-around)
 	* [Cycling](#cycling)
-	* [Switch](#switch)
-	* [Switch using a dedicated buffer](#switch-using-a-dedicated-buffer)
+	* [Switching](#switching)
+	* [Switching using a dedicated buffer](#switching-using-a-dedicated-buffer)
 + [Square the circle](#square-the-circle)
 
 <!-- vim-markdown-toc -->
@@ -104,7 +104,7 @@ also map them to more convenient keys, like `<C-Home>` and `<C-End>`.
 To cycle the toruses, use `<M-w><S-Left>` and `<M-w><S-Right>` or
 map them to `<S-Home>` and `<S-End>`.
 
-## Switch
+## Switching
 
 You can switch :
 
@@ -140,7 +140,7 @@ the plugin will only give you "config > edit > neovim".
 
 As usual, hit enter to validate you choice.
 
-## Switch using a dedicated buffer
+## Switching using a dedicated buffer
 
 You can also switch location, circle or torus by chosing it in a wheel
 navigation buffer. See the
