@@ -409,7 +409,6 @@ You can trigger a custom event, somewhere in your plugin :
 
 ```
 doautocmd User MyPluginEvent
-
 ```
 
 and let the user add whatever command he wants to it :
