@@ -14,6 +14,7 @@
 + [Normal mode](#normal-mode)
 + [Pointer : variable name](#pointer--variable-name)
 + [Functions](#functions)
+	* [Local variables](#local-variables)
 	* [Name](#name)
 	* [Arguments](#arguments)
 	* [References](#references)
@@ -21,7 +22,6 @@
 	* [Method](#method)
 	* [Closure](#closure)
 	* [Dict functions](#dict-functions)
-	* [Local variables](#local-variables)
 + [Buffers](#buffers)
 + [Tabs & windows](#tabs--windows)
 	* [Introduction](#introduction)
@@ -186,6 +186,40 @@ echo {ptr}
 ```
 
 # Functions
+## Local variables
+
+Most of the time, variables used inside a function are local, even
+without the `l:` prefix :
+
+```
+let var = 1
+let box = 2
+fun! Locals ()
+	let var = 3
+	let l:box = 4
+	echo 'var from inside : ' var
+	echo 'l:box from inside : ' l:box
+	echo 'box from inside : ' box
+endfun
+call Locals ()
+echo 'var : ' var
+echo 'box : ' box
+```
+
+The `l:` can sometimes be useful however, for instance to avoid
+confusion with a (neo)vim `v:` variable, like `v:count`.
+
+Its almost for readability, for the editor seem to see the difference :
+
+```
+fun! VimVars ()
+	let l:count = 3
+	echo 'l:count : ' l:count
+	echo 'count : ' count
+	echo 'v:count : ' v:count
+endfun
+```
+
 ## Name
 
 Variable containing a function name :
@@ -304,40 +338,6 @@ fun! dict.iam (arg) dict
 	echo self.name a:arg
 endfun
 call dict.iam('Will')
-```
-
-## Local variables
-
-Most of the time, variables used inside a function are local, even
-without the `l:` prefix :
-
-```
-let var = 1
-let box = 2
-fun! Locals ()
-	let var = 3
-	let l:box = 4
-	echo 'var from inside : ' var
-	echo 'l:box from inside : ' l:box
-	echo 'box from inside : ' box
-endfun
-call Locals ()
-echo 'var : ' var
-echo 'box : ' box
-```
-
-The `l:` can sometimes be useful however, for instance to avoid
-confusion with a (neo)vim `v:` variable, like `v:count`.
-
-Its almost for readability, for the editor seem to see the difference :
-
-```
-fun! VimVars ()
-	let l:count = 3
-	echo 'l:count : ' l:count
-	echo 'count : ' count
-	echo 'v:count : ' v:count
-endfun
 ```
 
 # Buffers
