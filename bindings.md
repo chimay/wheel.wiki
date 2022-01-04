@@ -90,7 +90,7 @@ Most mappings respect the following convention :
 # Level 0
 ## Menus
 
-The most important mapping is `<M-w>`m` : it launches a menu
+The most important mapping is `<M-w>m` : it launches a menu
 in a dedicated buffer, and from there you can trigger all
 sort of actions on the Wheel. See the
 [dedicated buffers menus](dedicated-buffers#menu-buffers)
