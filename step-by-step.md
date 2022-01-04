@@ -11,6 +11,7 @@
 	* [Switching](#switching)
 	* [Switching using a dedicated buffer](#switching-using-a-dedicated-buffer)
 	* [Alternate : square the circle](#alternate--square-the-circle)
++ [Searching](#searching)
 
 <!-- vim-markdown-toc -->
 
@@ -180,3 +181,7 @@ Circle Drinks | Juice           | Tea
 Circle Fruits | Apple           | Pear
 
 at your fingertips.
+
+# Searching
+
+...

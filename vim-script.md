@@ -3,6 +3,7 @@
 <!-- vim-markdown-toc GFM -->
 
 + [Numbers](#numbers)
++ [File system](#file-system)
 + [Output](#output)
 	* [Ex command output into a variable](#ex-command-output-into-a-variable)
 	* [Shell command output into a variable](#shell-command-output-into-a-variable)
@@ -49,6 +50,24 @@ Integer to float with `round()` :
 ```
 let int = 2
 echo round(int)
+```
+
+# File system
+
+Test for a regular file :
+
+```
+if filereadable(my_file)
+	call do_something (my_file)
+endif
+```
+
+Test for a directory :
+
+```
+if isdirectory(my_dir)
+	call do_something (my_dir)
+endif
 ```
 
 # Output
