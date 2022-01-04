@@ -4,8 +4,8 @@
 
 + [Display some locations in tabs](#display-some-locations-in-tabs)
 + [Display matching files in splits](#display-matching-files-in-splits)
-+ [Add a tab with a similar file](#add-a-tab-with-a-similar-file)
 + [Search and replace](#search-and-replace)
++ [Add a tab with a similar file](#add-a-tab-with-a-similar-file)
 + [List all tags of a kind](#list-all-tags-of-a-kind)
 
 <!-- vim-markdown-toc -->
@@ -24,17 +24,6 @@ locations you want and press `t`
 - `<enter>` to validate the pattern
 - `*` to select all the visible (filtered) locations
 - `v` to open all selected locations in vertical splits
-
-# Add a tab with a similar file
-
-- press `<M-w><C-r>` to launch the tabs & windows organizer
-- copy the line with the tab you want to duplicate
-  + with closed fold, to take the files in it
-- paste it where you want
-- open the fold of the new tab
-- modify the filename in it to match the file you want to edit
-  + you can even use `<C-x><C-f>` to use vim file completion
-- apply your changes with `:write`
 
 # Search and replace
 
@@ -63,6 +52,17 @@ Want to go back to previous state ? You can undo your substitution in
 the dedicated buffer, and write again.
 
 You can of course reuse the `shell` group for later refactoring.
+
+# Add a tab with a similar file
+
+- press `<M-w><C-r>` to launch the tabs & windows organizer
+- copy the line with the tab you want to duplicate
+  + with closed fold, to take the files in it
+- paste it where you want
+- open the fold of the new tab
+- modify the filename in it to match the file you want to edit
+  + you can even use `<C-x><C-f>` to use vim file completion
+- apply your changes with `:write`
 
 # List all tags of a kind
 
