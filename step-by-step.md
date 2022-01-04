@@ -10,8 +10,8 @@
 	* [Cycling](#cycling)
 	* [Switching](#switching)
 	* [Switching using a dedicated buffer](#switching-using-a-dedicated-buffer)
-	* [Alternate : square the circle](#alternate--square-the-circle)
-+ [Searching](#searching)
++ [Alternate : square the circle](#alternate--square-the-circle)
++ [Tags](#tags)
 
 <!-- vim-markdown-toc -->
 
@@ -145,10 +145,11 @@ As usual, hit enter to validate you choice.
 ## Switching using a dedicated buffer
 
 You can also switch location, circle or torus by chosing it in a wheel
-navigation buffer. See the
+navigation buffer. In this buffer, filtering is available, on top of all
+your favorite (neo)vim commands. See the
 [navigation buffers](dedicated-buffers#navigation-buffers).
 
-## Alternate : square the circle
+# Alternate : square the circle
 
 Over time, the number of circles will grow. Completion is great, but if
 you just want to alternate the last two locations in history, you’ll
@@ -182,6 +183,12 @@ Circle Fruits | Apple           | Pear
 
 at your fingertips.
 
-# Searching
+# Tags
 
-...
+If you use a tags file, you can jump to any tag with `<M-w>t`.
+Completion is available at the prompt.
+
+For instance, `pro fol<tab>` gives me the function
+`wheel#projection#follow` straight away. Warp speed, Scotty.
+
+You can also search for a tag in a dedicated buffer with `<M-w><M-t>`.
