@@ -30,7 +30,6 @@
 + [Level 20](#level-20)
 + [Exhaustive list](#exhaustive-list)
 	* [In the menus](#in-the-menus)
-	* [Mapped keys](#mapped-keys)
 	* [Plugs](#plugs)
 		- [Straightforward](#straightforward)
 		- [Prompt](#prompt)
@@ -463,24 +462,14 @@ In the help submenu of the main or meta menu, you have access to :
 - the list of current wheel mappings
 - the list of available mappings
 
-## Mapped keys
-
-To display the list of mapped keys, press `<M-w>:` (prefix, then colon),
-and answer :
-
-~~~vim
-map <M-w>
-~~~
-
-to the prompt. You can then browse the plugs in a dedicated wheel
-buffer. It's only a command output collector though, you can't
-launch any map from there.
-
-You will see that all keys are linked to `<plug>` maps.
+You can then browse the maps and plugs in a dedicated wheel buffer. It
+is only a command output collector though, you can't launch any map
+from there.
 
 ## Plugs
 
-Example of key binding using a plug map :
+Plug maps are middle men between wheel autoload functions and user
+mappings. Example of key binding using a plug map :
 
 ~~~vim
 nmap <M-m> <Plug>(wheel-menu-main)
