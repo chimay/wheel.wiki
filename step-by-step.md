@@ -5,9 +5,10 @@
 + [Prefix](#prefix)
 + [One map to ring them all](#one-map-to-ring-them-all)
 + [First circles](#first-circles)
+	* [Adding quicker](#adding-quicker)
 + [Moving around](#moving-around)
 	* [Cycling](#cycling)
-	* [Switch using completion](#switch-using-completion)
+	* [Switch](#switch)
 	* [Switch using a dedicated buffer](#switch-using-a-dedicated-buffer)
 + [Square the circle](#square-the-circle)
 
@@ -69,6 +70,14 @@ add `Juice`: a file can be added to more than one circle.
 If you want to create another category (torus), let’s say `Books`,
 simply launch `<M-w><S-a>`, and answer `Books` to the prompt.
 
+## Adding quicker
+
+If you want to edit a file and add it at the same time, you can use
+`<M-w>+f` ; a file completion is available at the prompt.
+
+If you want to add a buffer, you can use `<M-w>+b` ; a buffer completion
+is available.
+
 What happens if you have a lot of files ? Let's say the `novels`
 folder, located in the current directory, contains dozen of novels
 in plain text format. You can add all of them at once with the
@@ -95,16 +104,41 @@ also map them to more convenient keys, like `<C-Home>` and `<C-End>`.
 To cycle the toruses, use `<M-w><S-Left>` and `<M-w><S-Right>` or
 map them to `<S-Home>` and `<S-End>`.
 
-## Switch using completion
+## Switch
 
 You can switch :
 
-- location with completion with `<M-w><Enter>`
-- circle with completion with `<M-w><C-Enter>`
-- torus with completion with `<M-w><S-Enter>`
+- location with `<M-w><Enter>`
+- circle with `<M-w><C-Enter>`
+- torus with `<M-w><S-Enter>`
 - to any location in the wheel index with `<M-w>x`
 
-A completion is available, see [completion](completion)
+A completion is available, see [completion](completion).
+
+Let's say you have these entries in the wheel :
+
+| torus  | circle  | location    |
+|--------|---------|-------------|
+| config | browser | w3m         |
+| config | browser | elinks      |
+| config | browser | qutebrowser |
+| config | edit    | vim         |
+| config | edit    | neovim      |
+| config | edit    | emacs       |
+| script | shell   | autostart   |
+| script | shell   | autostop    |
+
+If you launch the "switch in index" action with `<M-w>x`, and pre-fill
+the prompt with "ed vi" before hitting `<tab>`, the plugin will give
+you this completion candidates :
+
+- config > edit > vim
+- config > edit > neovim
+
+If you pre-fill the prompt with "ed vi neo" before hitting `<tab>`,
+the plugin will only give you "config > edit > neovim".
+
+As usual, hit enter to validate you choice.
 
 ## Switch using a dedicated buffer
 

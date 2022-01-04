@@ -10,8 +10,9 @@
 
 # Introduction
 
-When a wheel function needs to prompt the user for input, it offers completion
-wherever possible, depending on the nature of the asked entry.
+When a wheel function needs to prompt the user for input, it offers
+completion wherever possible. The completion type depends of course on
+the nature of the asked entry.
 
 Hitting `'wildchar'` (most likely `<tab>`), will trigger the completion.
 
@@ -39,4 +40,3 @@ For example, if you have the completion list `small flower`, `big flower`,
 - the patterns `sm fl` will narrow down to `small flower`
 - the patterns `all !ower` will narrow down to `small fruit`
 - the patterns `al|owe` will narrow down to `small flower`, `small fruit`, `big flower`
-
