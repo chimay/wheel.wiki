@@ -449,7 +449,7 @@ exe nmap '<m-pagedown>   <plug>(wheel-rotate-clockwise)'
 
 # Level 20
 
-For debug only.
+For debugging only.
 
 | Prefix +  | With default prefix | Action                               |
 | --------- | ------------------- | ------------------------------------ |
@@ -460,6 +460,11 @@ For debug only.
 
 You can find all default plugs and maps in the file
 `autoload/wheel/centre.vim`.
+
+In the help submenu of the main or meta menu, you have access to :
+
+- the list of current wheel mappings
+- the list of available mappings
 
 ## Mapped keys
 
