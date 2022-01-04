@@ -104,7 +104,7 @@ You can switch :
 - torus with completion with `<M-w><S-Enter>`
 - to any location in the wheel index with `<M-w>x`
 
-A completion is available, see [[completion]]
+A completion is available, see [completion](completion)
 
 ## Switch using a dedicated buffer
 
