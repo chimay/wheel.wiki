@@ -29,7 +29,7 @@
 + [Level 10](#level-10)
 + [Level 20](#level-20)
 + [Exhaustive list](#exhaustive-list)
-	* [File](#file)
+	* [In the menus](#in-the-menus)
 	* [Mapped keys](#mapped-keys)
 	* [Plugs](#plugs)
 		- [Straightforward](#straightforward)
@@ -456,7 +456,7 @@ For debugging only.
 | `Z`       | `<M-w>Z`            | Reset wheel variables to empty wheel |
 
 # Exhaustive list
-## File
+## In the menus
 
 In the help submenu of the main or meta menu, you have access to :
 
