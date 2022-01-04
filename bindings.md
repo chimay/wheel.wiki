@@ -409,10 +409,13 @@ exe nmap '<m-c-v>        <plug>(wheel-tabwins-tree)'
 exe nmap '<m-s>          <plug>(wheel-occur)'
 exe nmap '<m-g>          <plug>(wheel-grep)'
 exe nmap '<m-o>          <plug>(wheel-outline)'
-exe nmap '<m-t>          <plug>(wheel-tags)'
+" (neo)vim points
 exe nmap '<m-k>          <plug>(wheel-markers)'
 exe nmap '<m-j>          <plug>(wheel-jumps)'
 exe nmap '<m-c>          <plug>(wheel-changes)'
+" tags, labels
+exe nmap '<m-t>          <plug>(wheel-switch-tag)'
+exe nmap '<m-l>          <plug>(wheel-tags)'
 " Yank
 exe nmap '<m-y>          <plug>(wheel-yank-list)'
 exe nmap '<m-p>          <plug>(wheel-yank-plain)'
@@ -429,11 +432,12 @@ exe nmap '<m-c-u>        <plug>(wheel-undo-list)'
 exe nmap '<m-!>          <plug>(wheel-command)'
 exe nmap '<m-&>          <plug>(wheel-async)'
 " Save (push) mandala buffer
-exe nmap '<m-Tab>        <plug>(wheel-mandala-push)'
+exe nmap '<m-tab>        <plug>(wheel-mandala-push)'
 " Remove (pop) mandala buffer
-exe nmap '<m-Backspace>  <plug>(wheel-mandala-pop)'
+exe nmap '<m-backspace>  <plug>(wheel-mandala-pop)'
 " Cycle mandala buffers
-exe nmap '<m-@>          <plug>(wheel-mandala-forward)'
+exe nmap '<m-home>        <plug>(wheel-mandala-backward)'
+exe nmap '<m-end>       <plug>(wheel-mandala-forward)'
 " Switch mandala buffers
 exe nmap '<m-space>      <plug>(wheel-mandala-switch)'
 " Layouts
