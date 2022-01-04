@@ -20,6 +20,7 @@
 	* [Method](#method)
 	* [Closure](#closure)
 	* [Dict functions](#dict-functions)
+	* [Local variables](#local-variables)
 + [Buffers](#buffers)
 + [Tabs & windows](#tabs--windows)
 	* [Introduction](#introduction)
@@ -27,6 +28,10 @@
 	* [Local window number](#local-window-number)
 	* [Global id](#global-id)
 	* [Find a window](#find-a-window)
++ [Autocommands](#autocommands)
+	* [Custom](#custom)
+	* [Control execution](#control-execution)
+	* [Yank ring](#yank-ring)
 
 <!-- vim-markdown-toc -->
 
@@ -282,6 +287,40 @@ endfun
 call dict.iam('Will')
 ```
 
+## Local variables
+
+Most of the time, variables used inside a function are local, even
+without the `l:` prefix :
+
+```
+let var = 1
+let box = 2
+fun! Locals ()
+	let var = 3
+	let l:box = 4
+	echo 'var from inside : ' var
+	echo 'l:box from inside : ' l:box
+	echo 'box from inside : ' box
+endfun
+call Locals ()
+echo 'var : ' var
+echo 'box : ' box
+```
+
+The `l:` can sometimes be useful however, for instance to avoid
+confusion with a (neo)vim `v:` variable, like `v:count`.
+
+Its almost for readability, for the editor seem to see the difference :
+
+```
+fun! VimVars ()
+	let l:count = 3
+	echo 'l:count : ' l:count
+	echo 'count : ' count
+	echo 'v:count : ' v:count
+endfun
+```
+
 # Buffers
 
 Name from number :
@@ -361,4 +400,62 @@ call win_gotoid(win_id)
 
 ```
 let win_list = win_findbuf(buf_nr)
+```
+
+# Autocommands
+## Custom
+
+You can trigger a custom event, somewhere in your plugin :
+
+```
+doautocmd User MyPluginEvent
+
+```
+
+and let the user add whatever command he wants to it :
+
+```
+autocmd User MyPluginEvent echo 'hello there !'
+```
+
+## Control execution
+
+To avoid auto-execution, use `noautocmd`.
+
+This one change window without triggering autocommand :
+
+```
+noautocmd call win_gotoid(window_id)
+```
+
+If needed, you can trigger them later by using `doautocmd` :
+
+```
+doautocmd WinEnter
+doautocmd BufEnter
+	...
+```
+
+## Yank ring
+
+First define a global var to hold the ring :
+
+```
+let g:yankring = []
+```
+
+then define a function to add yanks :
+
+```
+fun! Add2yankring ()
+	let content = getreg('"')
+	call insert(yanks, content)
+endfun
+```
+
+With this autocommand, your function will be triggered each time you
+yank/copy/cut text :
+
+```
+autocmd TextYankPost * call Add2yankring()
 ```
