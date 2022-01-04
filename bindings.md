@@ -609,13 +609,23 @@ All of these plugs are listed below.
 Some bindings that you may find useful :
 
 ~~~vim
-" alternate
-nmap <silent> <d-^> <plug>(wheel-alternate-other-torus)
+" switch to location in wheel index
+nmap <silent> <d-cr> <plug>(wheel-switch-in-index)
 
 " index of locations in torus > circle > location format
 nmap <silent> <d-x> <plug>(wheel-index-locations)
 
-" reorganize tabs & windows
+" switch to tab or window
+nmap <silent> <d-b> <plug>(wheel-switch-tabwin)
+
+" alternate
+nmap <silent> <d-^> <plug>(wheel-alternate-other-torus)
+
+" next/previous dedicated buffer
+nmap <silent> <d-space>   <plug>(wheel-mandala-forward)
+nmap <silent> <d-s-space> <plug>(wheel-mandala-backward)
+
+" reorganize tabs & windows (visible buffers)
 nmap <silent> <d-v> <plug>(wheel-reorg-tabwins)
 
 " undo list
