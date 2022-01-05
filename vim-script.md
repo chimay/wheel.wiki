@@ -36,6 +36,7 @@
 + [Autocommands](#autocommands)
 	* [Custom](#custom)
 	* [Control execution](#control-execution)
+	* [No ordinary write](#no-ordinary-write)
 	* [Yank ring](#yank-ring)
 
 <!-- vim-markdown-toc -->
@@ -498,6 +499,22 @@ doautocmd WinEnter
 doautocmd BufEnter
 	...
 ```
+
+## No ordinary write
+
+Some buffers are special, and not related to a file, like the quickfix
+window. In that case, writing it does not mean a simple copy to the file
+system, but can involve a completely distinct operation. The
+`BufWriteCmd` event is there to modify the meaning of the `:w` command.
+These autocommands are often buffer local. Example :
+
+```
+autocmd BufWriteCmd <buffer> call FancyStuff ()
+```
+
+Writing the buffer where this autocommand is defined will call
+`FancyStuff()` instead of saving to disc.
+
 
 ## Yank ring
 
