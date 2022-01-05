@@ -17,8 +17,10 @@
 	* [Expression](#expression)
 + [Normal mode](#normal-mode)
 + [Pointer : variable name](#pointer--variable-name)
-+ [Functions](#functions)
++ [Variables](#variables)
 	* [Local variables](#local-variables)
++ [Constants](#constants)
++ [Functions](#functions)
 	* [Name](#name)
 	* [Arguments](#arguments)
 	* [References](#references)
@@ -231,7 +233,7 @@ let ptr = 'var'
 echo {ptr}
 ```
 
-# Functions
+# Variables
 ## Local variables
 
 Most of the time, variables used inside a function are local, even
@@ -266,6 +268,24 @@ fun! VimVars ()
 endfun
 ```
 
+# Constants
+
+```vim
+let box = 3
+echo box
+" box -> constant
+lockvar box
+" throws error E741
+let box = 4
+echo box
+" box -> variable
+unlockvar box
+" ok
+let box = 5
+echo box
+```
+
+# Functions
 ## Name
 
 Variable containing a function name :

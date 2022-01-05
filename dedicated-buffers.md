@@ -501,10 +501,10 @@ this one, it’s not heavily tested yet.
 
 The default mappings launching renaming buffers are :
 
-- `<M-w>!n`     : rename locations
-- `<M-w>!<C-n>` : rename circles
-- `<M-w>!N`     : rename toruses
-- `<M-w>!<M-n>` : rename locations & files
+- `<M-w>@n`     : rename locations
+- `<M-w>@<C-n>` : rename circles
+- `<M-w>@N`     : rename toruses
+- `<M-w>@<M-n>` : rename locations & files
 
 ## Menus
 

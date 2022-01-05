@@ -183,9 +183,9 @@ trigger all sort of actions on the Wheel. See the
 | `o`         | `<M-w>o`              | Reorder locations in current circle    |
 | `<C-o>`     | `<M-w><C-o>`          | Reorder circles in current torus       |
 | `O`         | `<M-w>O`              | Reorder toruses in wheel               |
-| `!n`        | `<M-w>!n`             | Rename locations in current circle     |
-| `!<C-n>`    | `<M-w>!<C-n>`         | Rename circles in current torus        |
-| `!N`        | `<M-w>!N`             | Rename toruses in wheel                |
+| `@n`        | `<M-w>@n`             | Rename locations in current circle     |
+| `@<C-n>`    | `<M-w>@<C-n>`         | Rename circles in current torus        |
+| `@N`        | `<M-w>@N`             | Rename toruses in wheel                |
 
 # Level 2
 ## Search for files
