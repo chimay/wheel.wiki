@@ -15,6 +15,7 @@
 	* [Switch, prompting functions with completion](#switch-prompting-functions-with-completion)
 	* [Rename](#rename)
 	* [Delete](#delete)
+	* [Move](#move)
 	* [Dedicated buffers](#dedicated-buffers)
 + [Level 2](#level-2)
 	* [Search for files](#search-for-files)
@@ -91,14 +92,14 @@ Most mappings respect the following convention :
 # Level 0
 ## Menus
 
-The most useful mapping to discover wheel functions is `<M-w>m`
+The most useful mapping to discover wheel functions is `<M-w><M-m>`
 : it launches a menu in a dedicated buffer, and from there you can
 trigger all sort of actions on the Wheel. See the
 [dedicated buffers menus](dedicated-buffers#menu-buffers) for more information.
 
 | Prefix + | With default prefix | Action                  |
 | -------- | ------------------- | ----------------------- |
-| `m`      | `<M-w>m`            | Main menu               |
+| `m`      | `<M-w><M-m>`        | Main menu               |
 | `=`      | `<M-w>=`            | Meta menu               |
 
 ## Add
@@ -168,6 +169,13 @@ trigger all sort of actions on the Wheel. See the
 | `d`      | `<M-w>d`            | Delete current location |
 | `<C-d>`  | `<M-w><C-d>`        | Delete current circle   |
 | `D`      | `<M-w>D`            | Delete current torus    |
+
+## Move
+
+| Prefix + | With default prefix | Action                  |
+| -------- | ------------------- | ----------------------- |
+| `m`      | `<M-w>m`            | Move current location   |
+| `M`      | `<M-w>M`            | Move current circle     |
 
 ## Dedicated buffers
 
@@ -522,6 +530,8 @@ All of these plugs are listed below.
 | `<plug>(wheel-delete-location)`     | delete current location                   |
 | `<plug>(wheel-delete-circle)`       | delete current circle                     |
 | `<plug>(wheel-delete-torus)`        | delete current torus                      |
+| `<plug>(wheel-move-location)`       | move current location                     |
+| `<plug>(wheel-move-circle)`         | move current circle                       |
 | `<plug>(wheel-switch-location)`     | switch location (completion available)    |
 | `<plug>(wheel-switch-circle)`       | switch circle (completion available)      |
 | `<plug>(wheel-switch-torus)`        | switch torus (completion available)       |

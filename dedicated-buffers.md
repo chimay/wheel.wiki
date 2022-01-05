@@ -205,7 +205,7 @@ shortcut for `g<enter>` : launch action and leave the menu opened.
 
 ## Main menu
 
-The main menu is triggered with `<M-w>m` by default. From there, you
+The main menu is triggered with `<M-w><M-m>` by default. From there, you
 can launch the action you want by pressing `<enter>` on its line. Same
 thing for `g<enter>`, but it will leave the dedicated buffer opened.
 
@@ -272,9 +272,9 @@ See the [context menus](#context-menus).
 
 The default mappings launching navigation buffers are :
 
-- `<M-w><Space>`   : switch to location
-- `<M-w><C-space>` : switch to current location of the chosen circle
-- `<M-w><S-space>` : switch to current location of the chosen torus
+- `<M-w><Space>`   : go to location
+- `<M-w><C-space>` : go to current location of the chosen circle
+- `<M-w><S-space>` : go to current location of the chosen torus
 - `<M-w>X`         : index of toruses > circles > locations
 - `<M-w><C-x>`     : index of toruses > circles
 - `<M-w><M-x>`     : index with folds (see below)
@@ -289,6 +289,7 @@ The default mappings launching navigation buffers are :
 - `<M-w>s`         : occur in current file
 - `<M-w>g`         : grep in circle files
 - `<M-w><M-o>`     : outline headers in circle files
+- `<M-w>'`         : markers
 - `<M-w><M-t>`     : tags
 - `<M-w>j`         : jumps list
 - `<M-w>c`         : changes list
@@ -393,7 +394,7 @@ The default mapping is `<M-w><M-t>`.
 
 Go to selected marker.
 
-The default mapping is `<M-w><M-m>`.
+The default mapping is `<M-w>'`.
 
 # Jumps
 
