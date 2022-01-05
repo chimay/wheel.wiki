@@ -50,11 +50,10 @@
 	* [Rename locations & files](#rename-locations--files)
 	* [Mappings](#mappings-2)
 	* [Menus](#menus-3)
-	* [Pressed the wrong button ?](#pressed-the-wrong-button--1)
 + [Reorganizing](#reorganizing)
 	* [Mappings](#mappings-3)
 	* [Menus](#menus-4)
-	* [Pressed the wrong button ?](#pressed-the-wrong-button--2)
+	* [Pressed the wrong button ?](#pressed-the-wrong-button--1)
 + [Reorganize tabs and windows](#reorganize-tabs-and-windows)
 	* [Mappings](#mappings-4)
 	* [Menus](#menus-5)
@@ -500,7 +499,7 @@ this one, it’s not heavily tested yet.
 
 ## Mappings
 
-The default mappings launching reordering buffers are :
+The default mappings launching renaming buffers are :
 
 - `<M-w>!n`     : rename locations
 - `<M-w>!<C-n>` : rename circles
@@ -510,11 +509,6 @@ The default mappings launching reordering buffers are :
 ## Menus
 
 The renaming buffers can also be launched from the main & meta menus.
-
-## Pressed the wrong button ?
-
-If something goes wrong, you can quit the buffer and re-read the wheel
-variables with `<M-w>r`.
 
 # Reorganizing
 
