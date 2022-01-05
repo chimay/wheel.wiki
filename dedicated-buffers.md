@@ -18,7 +18,7 @@
 	* [Main menu](#main-menu)
 	* [Meta menu](#meta-menu)
 + [Context menus](#context-menus)
-+ [Navigation buffers](#navigation-buffers)
++ [Navigation](#navigation)
 	* [Mappings](#mappings)
 	* [Menus](#menus)
 	* [Folding](#folding)
@@ -37,20 +37,21 @@
 + [Markers](#markers)
 + [Jumps](#jumps)
 + [Changes](#changes)
-+ [Yank buffer](#yank-buffer)
++ [Yank](#yank)
 	* [List mode](#list-mode)
 	* [Plain mode](#plain-mode)
 	* [Visual mode](#visual-mode)
 	* [Menus](#menus-1)
-+ [Reordering buffers](#reordering-buffers)
++ [Reordering](#reordering)
 	* [Mappings](#mappings-1)
 	* [Menus](#menus-2)
 	* [Pressed the wrong button ?](#pressed-the-wrong-button-)
-+ [Renaming buffers](#renaming-buffers)
++ [Renaming](#renaming)
+	* [Rename locations & files](#rename-locations--files)
 	* [Mappings](#mappings-2)
 	* [Menus](#menus-3)
 	* [Pressed the wrong button ?](#pressed-the-wrong-button--1)
-+ [Reorganizing buffers](#reorganizing-buffers)
++ [Reorganizing](#reorganizing)
 	* [Mappings](#mappings-3)
 	* [Menus](#menus-4)
 	* [Pressed the wrong button ?](#pressed-the-wrong-button--2)
@@ -61,7 +62,7 @@
 + [Grep edit mode](#grep-edit-mode)
 + [Undo list](#undo-list)
 	* [Diff mode](#diff-mode)
-+ [Command output buffer](#command-output-buffer)
++ [Command output](#command-output)
 	* [Async mode](#async-mode)
 
 <!-- vim-markdown-toc -->
@@ -244,7 +245,7 @@ apply to the selected or cursor line(s).
 
 If you change your mind and wish to come back, just press `<backspace>`.
 
-# Navigation buffers
+# Navigation
 
 The navigation buffers allow you to quickly switch to a Wheel location
 by pressing `<enter>` on the matching line. The buffer will be opened
@@ -407,7 +408,7 @@ Go to element in changes list.
 
 The default mapping is `<M-w>c`.
 
-# Yank buffer
+# Yank
 
 As usual, you can filter the elements in insert mode.
 The available local maps are :
@@ -447,7 +448,7 @@ done characterwise.
 
 The yank wheel buffers can also be launched from the main & meta menus.
 
-# Reordering buffers
+# Reordering
 
 The reordering buffers allow you to quickly reorder Wheel elements by
 reordering the buffer lines. You can use yank/delete/paste operations to
@@ -477,7 +478,7 @@ The reordering buffers can also be launched from the main & meta menus.
 If something goes wrong, you can quit the buffer and re-read the wheel
 variables with `<M-w>r`.
 
-# Renaming buffers
+# Renaming
 
 The renaming buffers allow you to batch rename Wheel elements by editing
 the buffer lines. You can use powerful native tools, like visual block or
@@ -488,6 +489,15 @@ To validate your change, simply `:write` the buffer.
 The number of lines will be checked and, if there is missing or excedent
 lines, Wheel will refuse to apply your change.
 
+When dealing with locations, only the location names will be modified :
+the file names on the file system remain unchanged.
+
+## Rename locations & files
+
+This function display two columns : the first one is for the locations, and the
+second one for the filenames. Please be cautious and make backup before trying
+this one, it’s not heavily tested yet.
+
 ## Mappings
 
 The default mappings launching reordering buffers are :
@@ -495,6 +505,7 @@ The default mappings launching reordering buffers are :
 - `<M-w>!n`     : rename locations
 - `<M-w>!<C-n>` : rename circles
 - `<M-w>!N`     : rename toruses
+- `<M-w>!<M-n>` : rename locations & files
 
 ## Menus
 
@@ -505,7 +516,7 @@ The renaming buffers can also be launched from the main & meta menus.
 If something goes wrong, you can quit the buffer and re-read the wheel
 variables with `<M-w>r`.
 
-# Reorganizing buffers
+# Reorganizing
 
 The reorganizing buffer allows you to quickly reorganize the Wheel
 elements. All elements of the wheel are represented, and folds are used
@@ -615,7 +626,7 @@ You can even make some modifications in this file with `do` and `dp`
 
 With `x`, you can close the diff split.
 
-# Command output buffer
+# Command output
 
 You can execute an ex or shell command and display the output in a wheel
 dedicated buffer. Shell commands must be prefixed by a `!`.
