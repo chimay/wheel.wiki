@@ -46,13 +46,17 @@
 	* [Mappings](#mappings-1)
 	* [Menus](#menus-2)
 	* [Pressed the wrong button ?](#pressed-the-wrong-button-)
-+ [Reorganizing buffers](#reorganizing-buffers)
++ [Renaming buffers](#renaming-buffers)
 	* [Mappings](#mappings-2)
 	* [Menus](#menus-3)
 	* [Pressed the wrong button ?](#pressed-the-wrong-button--1)
-+ [Reorganize tabs and windows](#reorganize-tabs-and-windows)
++ [Reorganizing buffers](#reorganizing-buffers)
 	* [Mappings](#mappings-3)
 	* [Menus](#menus-4)
+	* [Pressed the wrong button ?](#pressed-the-wrong-button--2)
++ [Reorganize tabs and windows](#reorganize-tabs-and-windows)
+	* [Mappings](#mappings-4)
+	* [Menus](#menus-5)
 	* [From context menu](#from-context-menu)
 + [Grep edit mode](#grep-edit-mode)
 + [Undo list](#undo-list)
@@ -467,6 +471,34 @@ The default mappings launching reordering buffers are :
 ## Menus
 
 The reordering buffers can also be launched from the main & meta menus.
+
+## Pressed the wrong button ?
+
+If something goes wrong, you can quit the buffer and re-read the wheel
+variables with `<M-w>r`.
+
+# Renaming buffers
+
+The renaming buffers allow you to batch rename Wheel elements by editing
+the buffer lines. You can use powerful native tools, like visual block or
+`:substitute` operations to perform the renaming.
+
+To validate your change, simply `:write` the buffer.
+
+The number of lines will be checked and, if there is missing or excedent
+lines, Wheel will refuse to apply your change.
+
+## Mappings
+
+The default mappings launching reordering buffers are :
+
+- `<M-w>!n`     : rename locations
+- `<M-w>!<C-n>` : rename circles
+- `<M-w>!N`     : rename toruses
+
+## Menus
+
+The renaming buffers can also be launched from the main & meta menus.
 
 ## Pressed the wrong button ?
 

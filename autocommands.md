@@ -7,6 +7,9 @@
 + [Auto write](#auto-write)
 + [After jump](#after-jump)
 + [Auto follow](#auto-follow)
+	* [Launch it manually](#launch-it-manually)
+	* [Edit & add](#edit--add)
+	* [Other events](#other-events)
 + [Auto update](#auto-update)
 + [MRU files](#mru-files)
 + [Yank wheel](#yank-wheel)
@@ -77,23 +80,32 @@ window, which makes sense.
 Also note that if the file is not in the wheel, the auto-follow routine
 will do nothing.
 
+## Launch it manually
+
+You can launch the follow routine manually with `<M-w><M-f>` by default.
+
+## Edit & add
+
 If you want to edit a file and add it to the current group (circle),
 you can use `<plug>(wheel-add-file)`. It is bound to `<M-w>+f` by default.
 
 To edit and add a buffer, you can use `<plug>(wheel-add-buffer)`, bound to
 `<M-w>+b` by default.
 
-If you also want to trigger this auto-follow process when you edit a
-file with a native vim command (like `:edit`), you can also add it to the
-`BufRead` event :
+## Other events
+
+I find these events less useful but they are worth mentioning, just in
+case you need them in your workflow.
+
+If you want to trigger the auto-follow process when you edit a file with a
+native vim command (like `:edit`), just add it to the `BufRead` event :
 
 ```vim
 autocmd BufRead * call wheel#projection#follow()
 ```
 
-If you also want to trigger this auto-follow process when you enter a
-buffer with a native vim command (like `:buffer`), you can also add it
-to the `BufEnter` event :
+Same thing when you enter a buffer with a native vim command (like
+`:buffer`), just add it to the `BufEnter` event :
 
 ```vim
 autocmd BufEnter * call wheel#projection#follow()

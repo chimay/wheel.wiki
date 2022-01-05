@@ -9,12 +9,12 @@
 	* [Menus](#menus)
 	* [Add](#add)
 	* [Next / previous](#next--previous)
+	* [History](#history)
 	* [Read / Write file](#read--write-file)
 + [Level 1](#level-1)
+	* [Switch, prompting functions with completion](#switch-prompting-functions-with-completion)
 	* [Rename](#rename)
 	* [Delete](#delete)
-	* [Switch, prompting functions with completion](#switch-prompting-functions-with-completion)
-	* [History](#history)
 	* [Dedicated buffers](#dedicated-buffers)
 + [Level 2](#level-2)
 	* [Search for files](#search-for-files)
@@ -123,6 +123,17 @@ trigger all sort of actions on the Wheel. See the
 | `<S-left>`  | `<M-w><S-left>`       | Go to previous torus    |
 | `<S-right>` | `<M-w><S-right>`      | Go to next torus        |
 
+## History
+
+| Prefix +    | With default prefix | Action                                        |
+| ----------- | ------------------- | --------------------------------------------- |
+| `<Up>`      | `<M-w><PageUp>`     | Go to newer location in history               |
+| `<Down>`    | `<M-w><PageDown>`   | Go to older location in history               |
+| `^`         | `<M-w>`^            | Alternate menu                                |
+| `<C-^>`     | `<M-w><C-^>`        | Alternate anywhere                            |
+| `<M-^>`     | `<M-w><M-^>`        | Alternate in the same circle                  |
+| `<M-C-^>`   | `<M-w><M-C-^>`      | Alternate in another circle of the same torus |
+
 ## Read / Write file
 
 | Prefix + | With default prefix | Action                 |
@@ -133,6 +144,15 @@ trigger all sort of actions on the Wheel. See the
 | `W`      | `<M-w>W`            | Save session to file   |
 
 # Level 1
+## Switch, prompting functions with completion
+
+| Prefix +  | With default prefix | Action                      |
+| --------- | ------------------- | --------------------------- |
+| `<Enter>` | `<M-w><Enter>`      | Switch to location          |
+| `<C-CR>`  | `<M-w><C-Enter>`    | Switch to circle            |
+| `<S-CR>`  | `<M-w><S-Enter>`    | Switch to torus             |
+| `x`       | `<M-w>x`            | Switch location in index    |
+
 ## Rename
 
 | Prefix + | With default prefix | Action                  |
@@ -149,26 +169,6 @@ trigger all sort of actions on the Wheel. See the
 | `<C-d>`  | `<M-w><C-d>`        | Delete current circle   |
 | `D`      | `<M-w>D`            | Delete current torus    |
 
-## Switch, prompting functions with completion
-
-| Prefix +  | With default prefix | Action                      |
-| --------- | ------------------- | --------------------------- |
-| `<Enter>` | `<M-w><Enter>`      | Switch to location          |
-| `<C-CR>`  | `<M-w><C-Enter>`    | Switch to circle            |
-| `<S-CR>`  | `<M-w><S-Enter>`    | Switch to torus             |
-| `x`       | `<M-w>x`            | Switch location in index    |
-
-## History
-
-| Prefix +    | With default prefix | Action                                        |
-| ----------- | ------------------- | --------------------------------------------- |
-| `<Up>`      | `<M-w><PageUp>`     | Go to newer location in history               |
-| `<Down>`    | `<M-w><PageDown>`   | Go to older location in history               |
-| `^`         | `<M-w>`^            | Alternate menu                                |
-| `<C-^>`     | `<M-w><C-^>`        | Alternate anywhere                            |
-| `<M-^>`     | `<M-w><M-^>`        | Alternate in the same circle                  |
-| `<M-C-^>`   | `<M-w><M-C-^>`      | Alternate in another circle of the same torus |
-
 ## Dedicated buffers
 
 | Prefix +    | With default prefix   | Action                                 |
@@ -183,6 +183,9 @@ trigger all sort of actions on the Wheel. See the
 | `o`         | `<M-w>o`              | Reorder locations in current circle    |
 | `<C-o>`     | `<M-w><C-o>`          | Reorder circles in current torus       |
 | `O`         | `<M-w>O`              | Reorder toruses in wheel               |
+| `!n`        | `<M-w>!n`             | Rename locations in current circle     |
+| `!<C-n>`    | `<M-w>!<C-n>`         | Rename circles in current torus        |
+| `!N`        | `<M-w>!N`             | Rename toruses in wheel                |
 
 # Level 2
 ## Search for files
@@ -539,6 +542,7 @@ All of these plugs are listed below.
 | `<plug>(wheel-index-circles)`                   | index of circles                       |
 | `<plug>(wheel-tree)`                            | index of locations in tree fold format |
 | `<plug>(wheel-history)`                         | index of locations history             |
+| `<plug>(wheel-follow)`                          | follow current file                    |
 | `<plug>(wheel-locate)`                          | search file with locate                |
 | `<plug>(wheel-find)`                            | find file in current dir               |
 | `<plug>(wheel-async-find)`                      | search file with !find in async mode   |
@@ -559,6 +563,9 @@ All of these plugs are listed below.
 | `<plug>(wheel-reorder-location)`                | reorder locations                      |
 | `<plug>(wheel-reorder-circle)`                  | reorder circles                        |
 | `<plug>(wheel-reorder-torus)`                   | reorder toruses                        |
+| `<plug>(wheel-batch-rename-location)`           | batch rename locations                 |
+| `<plug>(wheel-batch-rename-circle)`             | batch rename circles                   |
+| `<plug>(wheel-batch-rename-torus)`              | batch rename toruses                   |
 | `<plug>(wheel-reorganize)`                      | reorganize wheel treeish structure     |
 | `<plug>(wheel-reorg-tabwins)`                   | reorganize tabs & windows              |
 | `<plug>(wheel-grep-edit)`                       | grep circle files in edit mode         |

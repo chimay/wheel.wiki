@@ -4,6 +4,10 @@
 
 + [Numbers](#numbers)
 + [File system](#file-system)
+	* [Test](#test)
+	* [Globbing](#globbing)
++ [Buffers](#buffers)
+	* [Lines](#lines)
 + [Output](#output)
 	* [Ex command output into a variable](#ex-command-output-into-a-variable)
 	* [Shell command output into a variable](#shell-command-output-into-a-variable)
@@ -22,7 +26,7 @@
 	* [Method](#method)
 	* [Closure](#closure)
 	* [Dict functions](#dict-functions)
-+ [Buffers](#buffers)
++ [Buffers](#buffers-1)
 + [Tabs & windows](#tabs--windows)
 	* [Introduction](#introduction)
 	* [Tab number](#tab-number)
@@ -40,23 +44,24 @@
 
 Float to integer with `float2nr()` :
 
-```
+```vim
 let float = 2.01
 echo float2nr(float)
 ```
 
 Integer to float with `round()` :
 
-```
+```vim
 let int = 2
 echo round(int)
 ```
 
 # File system
+## Test
 
 Test for a regular file :
 
-```
+```vim
 if filereadable(my_file)
 	call do_something (my_file)
 endif
@@ -64,18 +69,58 @@ endif
 
 Test for a directory :
 
-```
+```vim
 if isdirectory(my_dir)
 	call do_something (my_dir)
 endif
 ```
+
+## Globbing
+
+List of files & dirs in current folder :
+
+```vim
+echo glob('*', v:false, v:true)
+```
+
+Recursive, all tree of files & dirs in current folder :
+
+```vim
+echo glob('**', v:false, v:true)
+```
+
+Note the double asterisk.
+
+Tree of vim files :
+
+```vim
+echo glob('**/*.vim', v:false, v:true)
+```
+
+# Buffers
+## Lines
+
+List of lines :
+
+```
+echo getline(1, 10)
+echo getline('.', '$')
+```
+
+With `setline(line, text)`, you can change a line.
+
+With `:put =var`, you can add `var` content below the cursor.
+
+With `:put =list`, you add an element of `list` per line.
+
+See also `getbufline()`, `setbufline()`, `appendbufline()`.
 
 # Output
 ## Ex command output into a variable
 
 With `execute()` :
 
-```
+```vim
 let var = execute('tabs')
 echo var
 let list = split(var, "\n")
@@ -84,7 +129,7 @@ echo list
 
 With `:redir` :
 
-```
+```vim
 redir => var
 tabs
 redir END
@@ -97,7 +142,7 @@ echo list
 
 With `system*()` :
 
-```
+```vim
 let var = system('ls -l')
 echo var
 let list = systemlist('ls -l')
@@ -108,7 +153,7 @@ echo list
 
 With `writefile()` :
 
-```
+```vim
 let list = ['first line', 'second line', 'third line']
 let file = expand('~/Documents/list-file')
 " replace content
@@ -119,7 +164,7 @@ call writefile(list, file, 'a')
 
 With `:redir` :
 
-```
+```vim
 let list = ['first line', 'second line', 'third line']
 let content = join(list, "\n")
 let file = expand('~/Documents/content-file')
@@ -139,7 +184,7 @@ and the command `:execute`
 
 With `:execute` :
 
-```
+```vim
 let code = 'let var = range(5)'
 execute code
 echo var
@@ -149,14 +194,14 @@ echo var
 
 With `eval()` :
 
-```
+```vim
 let expression = "strftime('%H:%M')"
 echo eval(expression)
 ```
 
 Can be used to revert `string()` :
 
-```
+```vim
 let list = range(10)
 let str = string(list)
 " returns 1 = string
@@ -169,7 +214,7 @@ echo type(new_list)
 
 With `:normal` :
 
-```
+```vim
 let delta = 2
 execute 'normal! ' . delta . "\<c-o>"
 
@@ -179,7 +224,7 @@ execute 'normal! ' . delta . "\<c-o>"
 
 Variable containing the name of another variable :
 
-```
+```vim
 let var = 'hello'
 let ptr = 'var'
 echo {ptr}
@@ -191,7 +236,7 @@ echo {ptr}
 Most of the time, variables used inside a function are local, even
 without the `l:` prefix :
 
-```
+```vim
 let var = 1
 let box = 2
 fun! Locals ()
@@ -211,7 +256,7 @@ confusion with a (neo)vim `v:` variable, like `v:count`.
 
 Its almost for readability, for the editor seem to see the difference :
 
-```
+```vim
 fun! VimVars ()
 	let l:count = 3
 	echo 'l:count : ' l:count
@@ -224,7 +269,7 @@ endfun
 
 Variable containing a function name :
 
-```
+```vim
 let fun = 'strftime'
 echo {fun}('%H:%M')
 ```
@@ -233,7 +278,7 @@ echo {fun}('%H:%M')
 
 Function `call(function, argument-list)` :
 
-```
+```vim
 let list = range(5)
 let element = 'new'
 " add(list, element)
@@ -244,7 +289,7 @@ echo list
 ## References
 
 
-```
+```vim
 let list = range(3)
 let Fun = function('add')
 echo Fun(list, 4)
@@ -253,7 +298,7 @@ echo list
 
 With predefined argument(s) :
 
-```
+```vim
 let list = range(3)
 " add(list, element)
 let Fun = function('add', [list])
@@ -264,7 +309,7 @@ echo list
 
 ## Lambda
 
-```
+```vim
 let list = [2, 3, 5, 4, 1]
 echo filter(list, {index, value -> value >= 4})
 let list = [2, 3, 5, 1, -1]
@@ -273,7 +318,7 @@ echo map(list, {index, value -> index + value})
 
 ## Method
 
-```
+```vim
 let number = -3.14
 echo number->abs()
 echo number->abs()->cos()
@@ -282,7 +327,7 @@ echo number->abs()->cos()->acos()
 
 Lambda method :
 
-```
+```vim
 let number = 3
 echo number->{ x -> 2 * x }()
 echo number->{ x, y -> x + y }(4)
@@ -291,7 +336,7 @@ echo number->{ x, y -> x + y }(4)
 
 ## Closure
 
-```
+```vim
 fun! Fonctional(fn, value)
 	fun! Function(arg) closure
 		return a:fn(a:arg, a:value)
@@ -310,7 +355,7 @@ echo F(list)
 
 Dict function :
 
-```
+```vim
 fun! Fundict (arg) dict
 	echo self.name a:arg
 endfun
@@ -332,7 +377,7 @@ call H()
 
 Anonymous function :
 
-```
+```vim
 let dict = {'name' : 'John'}
 fun! dict.iam (arg) dict
 	echo self.name a:arg
@@ -344,13 +389,13 @@ call dict.iam('Will')
 
 Name from number :
 
-```
+```vim
 echo bufname(1)
 ```
 
 Number from name :
 
-```
+```vim
 let name = bufname(1)
 echo bufnr(name)
 ```
@@ -365,7 +410,7 @@ Each window has a :
 
 ## Tab number
 
-```
+```vim
 let current_tab = tabpagenr()
 let last_tab = tabpagenr('$')
 ```
@@ -374,14 +419,14 @@ let last_tab = tabpagenr('$')
 
 Get id :
 
-```
+```vim
 let win_nr = winnr()
 echo win_nr
 ```
 
 Current local number in a given tab :
 
-```
+```vim
 let tab_nr = 2
 let win_nr = tabpagewinnr(tab_nr)
 let last_win_nr = tabpagewinnr(tab_nr, '$')
@@ -390,7 +435,7 @@ let num_win_on_tab = last_win_nr
 
 Go to it :
 
-```
+```vim
 let win_nr = 2
 execute win_nr 'wincmd w'
 ```
@@ -399,7 +444,7 @@ execute win_nr 'wincmd w'
 
 Get id :
 
-```
+```vim
 let win_local_nr = 2
 let tab_nr = 3
 let win_id = win_getid(win_local_nr, tab_nr)
@@ -410,14 +455,14 @@ echo current_win_id
 
 Go to id :
 
-```
+```vim
 let win_id = 1012
 call win_gotoid(win_id)
 ```
 
 ## Find a window
 
-```
+```vim
 let win_list = win_findbuf(buf_nr)
 ```
 
@@ -426,13 +471,13 @@ let win_list = win_findbuf(buf_nr)
 
 You can trigger a custom event, somewhere in your plugin :
 
-```
+```vim
 doautocmd User MyPluginEvent
 ```
 
 and let the user add whatever command he wants to it :
 
-```
+```vim
 autocmd User MyPluginEvent echo 'hello there !'
 ```
 
@@ -442,13 +487,13 @@ To avoid auto-execution, use `noautocmd`.
 
 This one change window without triggering autocommand :
 
-```
+```vim
 noautocmd call win_gotoid(window_id)
 ```
 
 If needed, you can trigger them later by using `doautocmd` :
 
-```
+```vim
 doautocmd WinEnter
 doautocmd BufEnter
 	...
@@ -458,13 +503,13 @@ doautocmd BufEnter
 
 First define a global var to hold the ring :
 
-```
+```vim
 let g:yankring = []
 ```
 
 then define a function to add yanks :
 
-```
+```vim
 fun! Add2yankring ()
 	let content = getreg('"')
 	call insert(yanks, content)
@@ -473,6 +518,6 @@ endfun
 
 With this autocommand, your function will be triggered at each yank :
 
-```
+```vim
 autocmd TextYankPost * call Add2yankring()
 ```
