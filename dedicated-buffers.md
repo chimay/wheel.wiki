@@ -50,13 +50,16 @@
 	* [Rename locations & files](#rename-locations--files)
 	* [Mappings](#mappings-2)
 	* [Menus](#menus-3)
-+ [Reorganizing](#reorganizing)
++ [Copy & move](#copy--move)
 	* [Mappings](#mappings-3)
 	* [Menus](#menus-4)
-	* [Pressed the wrong button ?](#pressed-the-wrong-button--1)
-+ [Reorganize tabs and windows](#reorganize-tabs-and-windows)
++ [Reorganizing](#reorganizing)
 	* [Mappings](#mappings-4)
 	* [Menus](#menus-5)
+	* [Pressed the wrong button ?](#pressed-the-wrong-button--1)
++ [Reorganize tabs and windows](#reorganize-tabs-and-windows)
+	* [Mappings](#mappings-5)
+	* [Menus](#menus-6)
 	* [From context menu](#from-context-menu)
 + [Grep edit mode](#grep-edit-mode)
 + [Undo list](#undo-list)
@@ -498,8 +501,7 @@ the file names on the file system remain unchanged.
 ## Rename locations & files
 
 This function display two columns : the first one is for the locations, and the
-second one for the filenames. Please be cautious and make backup before trying
-this one, it’s not heavily tested yet.
+second one for the filenames. You can edit both of them.
 
 ## Mappings
 
@@ -513,6 +515,24 @@ The default mappings launching renaming buffers are :
 ## Menus
 
 The renaming buffers can also be launched from the main & meta menus.
+
+# Copy & move
+
+The copy/move buffers allow you to batch copy or move Wheel elements by
+selecting the buffer lines. To validate your selection, simply |:write|
+the buffer.
+
+## Mappings
+
+The default mappings launching renaming buffers are :
+
+- `<M-w>@c`     : copy/move locations
+- `<M-w>@<M-c>` : copy/move circles
+- `<M-w>@C`     : copy/move toruses
+
+## Menus
+
+The copy/move buffers can also be launched from the main & meta menus.
 
 # Reorganizing
 

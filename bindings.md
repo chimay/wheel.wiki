@@ -188,21 +188,24 @@ trigger all sort of actions on the Wheel. See the
 
 ## Dedicated buffers
 
-| Prefix +    | With default prefix   | Action                                 |
-| ----------  | --------------------- | -------------------------------------- |
-| `<Space>`   | `<M-w><Space>`        | Go to location                         |
-| `<C-Space>` | `<M-w><C-Space>`      | Go to circle                           |
-| `<S-Space>` | `<M-w><S-Space>`      | Go to torus                            |
-| `X`         | `<M-w>X`              | Index of toruses > circles > locations |
-| `<C-x>`     | `<M-w><C-x>`          | Index of toruses > circles             |
-| `<M-x>`     | `<M-w><M-x>`          | Treeish index with folds               |
-| `h`         | `<M-w>h`              | History                                |
-| `o`         | `<M-w>o`              | Reorder locations in current circle    |
-| `<C-o>`     | `<M-w><C-o>`          | Reorder circles in current torus       |
-| `O`         | `<M-w>O`              | Reorder toruses in wheel               |
-| `@n`        | `<M-w>@n`             | Rename locations in current circle     |
-| `@<C-n>`    | `<M-w>@<C-n>`         | Rename circles in current torus        |
-| `@N`        | `<M-w>@N`             | Rename toruses in wheel                |
+| Prefix +    | With default prefix   | Action                                   |
+| ----------  | --------------------- | --------------------------------------   |
+| `<Space>`   | `<M-w><Space>`        | Go to location                           |
+| `<C-Space>` | `<M-w><C-Space>`      | Go to circle                             |
+| `<S-Space>` | `<M-w><S-Space>`      | Go to torus                              |
+| `X`         | `<M-w>X`              | Index of toruses > circles > locations   |
+| `<C-x>`     | `<M-w><C-x>`          | Index of toruses > circles               |
+| `<M-x>`     | `<M-w><M-x>`          | Treeish index with folds                 |
+| `h`         | `<M-w>h`              | History                                  |
+| `o`         | `<M-w>o`              | Reorder locations in current circle      |
+| `<C-o>`     | `<M-w><C-o>`          | Reorder circles in current torus         |
+| `O`         | `<M-w>O`              | Reorder toruses in wheel                 |
+| `@n`        | `<M-w>@n`             | Rename locations in current circle       |
+| `@<C-n>`    | `<M-w>@<C-n>`         | Rename circles in current torus          |
+| `@N`        | `<M-w>@N`             | Rename toruses in wheel                  |
+| `@c`        | `<M-w>@c`             | Copy or move locations in current circle |
+| `@<M-c>`    | `<M-w>@<M-c>`         | Copy or move circles in current torus    |
+| `@C`        | `<M-w>@C`             | Copy or move toruses in wheel            |
 
 # Level 2
 ## Search for files
@@ -505,6 +508,7 @@ All of these plugs are listed below.
 | -----------------------------------------------   | ----------------------------------------- |
 | `<plug>(wheel-menu-main)`                         | main menu                                 |
 | `<plug>(wheel-menu-meta)`                         | meta menu                                 |
+| `<plug>(wheel-dashboard)`                         | dashboard                                 |
 | `<plug>(wheel-read-all)`                          | read wheel from file                      |
 | `<plug>(wheel-write-all)`                         | save wheel to file                        |
 | `<plug>(wheel-previous-location)`                 | go to previous location                   |
@@ -539,6 +543,9 @@ All of these plugs are listed below.
 | `<plug>(wheel-delete-location)`     | delete current location                   |
 | `<plug>(wheel-delete-circle)`       | delete current circle                     |
 | `<plug>(wheel-delete-torus)`        | delete current torus                      |
+| `<plug>(wheel-copy-location)`       | copy current location                     |
+| `<plug>(wheel-copy-circle)`         | copy current circle                       |
+| `<plug>(wheel-copy-torus)`          | copy current torus                        |
 | `<plug>(wheel-move-location)`       | move current location                     |
 | `<plug>(wheel-move-circle)`         | move current circle                       |
 | `<plug>(wheel-switch-location)`     | switch location (completion available)    |
@@ -585,6 +592,9 @@ All of these plugs are listed below.
 | `<plug>(wheel-batch-rename-location)`           | batch rename locations                 |
 | `<plug>(wheel-batch-rename-circle)`             | batch rename circles                   |
 | `<plug>(wheel-batch-rename-torus)`              | batch rename toruses                   |
+| `<plug>(wheel-batch-copy-move-location)`        | batch copy-move locations              |
+| `<plug>(wheel-batch-copy-move-circle)`          | batch copy-move circles                |
+| `<plug>(wheel-batch-copy-move-torus)`           | batch copy-move toruses                |
 | `<plug>(wheel-reorganize)`                      | reorganize wheel treeish structure     |
 | `<plug>(wheel-reorg-tabwins)`                   | reorganize tabs & windows              |
 | `<plug>(wheel-grep-edit)`                       | grep circle files in edit mode         |
