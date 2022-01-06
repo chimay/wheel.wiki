@@ -205,9 +205,9 @@ shortcut for `g<enter>` : launch action and leave the menu opened.
 
 ## Main menu
 
-The main menu is triggered with `<M-w><M-m>` by default. From there, you
-can launch the action you want by pressing `<enter>` on its line. Same
-thing for `g<enter>`, but it will leave the dedicated buffer opened.
+The main menu is triggered with `<M-w><M-m>` by default. From there,
+you can launch an action by pressing `<enter>` on its line. Same thing
+for `g<enter>`, but it will leave the dedicated buffer opened.
 
 The available actions are grouped by themes and folded. Just open a fold to
 access its content.
@@ -215,11 +215,14 @@ access its content.
 ## Meta menu
 
 Press `<M-w>=` to open the meta menu : each line in this buffer will
-launch a sub-menu. Each sub-menu holds the actions of the same category :
+launch a sub-menu. Each sub-menu holds actions of the same category :
 
+- wheel help
 - add a new element to the wheel
 - rename an element
 - delete an element
+- copy an element
+- move an element
 - navigation
 - alternate last two elements
 - reorganize elements
@@ -292,7 +295,7 @@ The default mappings launching navigation buffers are :
 - `<M-w>'`         : markers
 - `<M-w><M-t>`     : tags
 - `<M-w>j`         : jumps list
-- `<M-w>c`         : changes list
+- `<M-w>;`         : changes list
 
 ## Menus
 
@@ -406,7 +409,7 @@ The default mapping is `<M-w>j`.
 
 Go to element in changes list.
 
-The default mapping is `<M-w>c`.
+The default mapping is `<M-w>;`.
 
 # Yank
 

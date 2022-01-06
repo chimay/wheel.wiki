@@ -15,6 +15,7 @@
 	* [Switch, prompting functions with completion](#switch-prompting-functions-with-completion)
 	* [Rename](#rename)
 	* [Delete](#delete)
+	* [Copy](#copy)
 	* [Move](#move)
 	* [Dedicated buffers](#dedicated-buffers)
 + [Level 2](#level-2)
@@ -99,7 +100,7 @@ trigger all sort of actions on the Wheel. See the
 
 | Prefix + | With default prefix | Action                  |
 | -------- | ------------------- | ----------------------- |
-| `m`      | `<M-w><M-m>`        | Main menu               |
+| `<M-m>`  | `<M-w><M-m>`        | Main menu               |
 | `=`      | `<M-w>=`            | Meta menu               |
 
 ## Add
@@ -170,6 +171,14 @@ trigger all sort of actions on the Wheel. See the
 | `<C-d>`  | `<M-w><C-d>`        | Delete current circle   |
 | `D`      | `<M-w>D`            | Delete current torus    |
 
+## Copy
+
+| Prefix + | With default prefix | Action                  |
+| -------- | ------------------- | ----------------------- |
+| `c`      | `<M-w>c`            | Copy current location   |
+| `<M-c>`  | `<M-w><M-c>`        | Copy current circle     |
+| `C`      | `<M-w>C`            | Copy current torus      |
+
 ## Move
 
 | Prefix + | With default prefix | Action                  |
@@ -221,9 +230,9 @@ trigger all sort of actions on the Wheel. See the
 | `s`      | `<M-w>s`            | Search lines in current file         |
 | `g`      | `<M-w>g`            | Search in circle files with grep     |
 | `<M-o>`  | `<M-w><M-o>`        | Outline : folds, markdown, org mode  |
-| `<M-m>`  | `<M-w><M-m>`        | Markers                              |
+| `'`      | `<M-w>'`            | Markers                              |
 | `j`      | `<M-w>j`            | Jumps                                |
-| `c`      | `<M-w>c`            | Changes                              |
+| `<M-c>`  | `<M-w>;`            | Changes                              |
 | `t`      | `<M-w>t`            | Tags, prompting function             |
 | `<M-t>`  | `<M-w><M-t>`        | Tags in dedicated buffer             |
 
