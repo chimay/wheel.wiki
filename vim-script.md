@@ -5,6 +5,7 @@
 + [Numbers](#numbers)
 + [File system](#file-system)
 	* [Test](#test)
+	* [File name](#file-name)
 	* [Globbing](#globbing)
 + [Buffers](#buffers)
 	* [Lines](#lines)
@@ -76,6 +77,37 @@ Test for a directory :
 if isdirectory(my_dir)
 	call do_something (my_dir)
 endif
+```
+
+## File name
+
+Expand the tilde with `expand()` :
+
+```vim
+echo expand('~/Documents')
+```
+
+Modify the name with `fnamemodify()` :
+
+```vim
+" full path
+echo fnamemodify('~/Documents/file', ':p')
+echo fnamemodify('Documents/folder/file', ':p')
+" directory part (head)
+echo fnamemodify('~/Documents/file', ':h')
+echo fnamemodify('Documents/folder/file', ':h')
+" file part (tail)
+echo fnamemodify('~/Documents/file', ':t')
+echo fnamemodify('Documents/folder/file', ':t')
+" without extension
+echo fnamemodify('~/Documents/file.ext', ':r')
+echo fnamemodify('Documents/folder/file.ext', ':r')
+echo fnamemodify('~/Documents/file.tar.gz', ':r')
+echo fnamemodify('~/Documents/file.tar.gz', ':r:r')
+" extension
+echo fnamemodify('~/Documents/file.ext', ':e')
+echo fnamemodify('~/Documents/file.tar.gz', ':e')
+echo fnamemodify('~/Documents/file.tar.gz', ':e:e')
 ```
 
 ## Globbing
