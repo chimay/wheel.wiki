@@ -1,10 +1,8 @@
 <!-- vim: set filetype=markdown: -->
 
-[[configuration]]
-
-[[bindings]]
-
 [[step-by-step]]
+
+[[operate-on-elements]]
 
 [[completion]]
 
@@ -12,7 +10,11 @@
 
 [[dedicated-buffers]]
 
+[[configuration]]
+
 [[autocommands]]
+
+[[bindings]]
 
 [[examples]]
 
