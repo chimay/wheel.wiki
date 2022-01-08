@@ -2,9 +2,25 @@
 
 <!-- vim-markdown-toc GFM -->
 
++ [Plugin](#plugin)
++ [After](#after)
 + [Autoload files](#autoload-files)
 
 <!-- vim-markdown-toc -->
+
+# Plugin
+
+plugin/wheel.vim :
+
+- wheel initialization
+- define commands
+- link `<plug>` maps to wheel functions
+
+# After
+
+after/plugin/wheel.vim :
+
+- link keys to `<plug>` maps
 
 # Autoload files
 
