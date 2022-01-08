@@ -13,7 +13,7 @@
 + [Switch](#switch)
 	* [Switch element in the wheel](#switch-element-in-the-wheel)
 	* [Switch visible buffer](#switch-visible-buffer)
-	* [Switch layer stack](#switch-layer-stack)
+	* [Switch layer ring](#switch-layer-ring)
 	* [Switch dedicated buffer](#switch-dedicated-buffer)
 
 <!-- vim-markdown-toc -->
@@ -89,11 +89,11 @@ The completion is the same as for adding a location.
 | ---------------- | --------------------------------- | --------------- |
 | switch tabwins   | visible buffers in tabs & windows | `<M-w>v`        |
 
-## Switch layer stack
+## Switch layer ring
 
 You must be in a dedicated buffer to launch it. The local mapping is `<M-l>`.
 
-See also [layer stack](dedicated-buffers#layer-stack).
+See also [layer ring](dedicated-buffers#layer-ring).
 
 You can complete by layer types, wich will lead you to
 the layer you want.
@@ -110,7 +110,7 @@ Example of layer type :
 
 The default mapping is `<M-w><M-space>`.
 
-See [buffer stack](dedicated-buffers#buffer-stack).
+See [buffer stack](dedicated-buffers#buffer-ring).
 
 You can complete by dedicated buffer pseudo-filename, wich will lead
 you to the buffer you want.

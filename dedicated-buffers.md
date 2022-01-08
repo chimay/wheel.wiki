@@ -4,6 +4,7 @@
 
 + [Introduction](#introduction)
 	* [Mandala](#mandala)
+	* [Leaf](#leaf)
 	* [Wrapping up things](#wrapping-up-things)
 	* [Filtering](#filtering)
 	* [Input history](#input-history)
@@ -11,8 +12,8 @@
 	* [Select entries](#select-entries)
 	* [Reload](#reload)
 	* [Quit](#quit)
-+ [Layer stack](#layer-stack)
-+ [Buffer stack](#buffer-stack)
++ [Buffer ring](#buffer-ring)
+	* [Layer ring](#layer-ring)
 + [Menu buffers](#menu-buffers)
 	* [Action](#action-1)
 	* [Main menu](#main-menu)
@@ -70,10 +71,6 @@
 <!-- vim-markdown-toc -->
 
 # Introduction
-
-Dedicated buffers allow you to perform Wheel operations intuitively, using
-full power of your editor : search, yank, paste, completion, and so on.
-
 The available actions depend on the buffer type :
 
 - Menu buffers allow you to launch a wheel function
@@ -92,6 +89,12 @@ The available actions depend on the buffer type :
 ## Mandala
 
 A mandala is a synonym for a wheel dedicated buffer.
+
+## Leaf
+
+A leaf is a synonym for a layer in a dedicated buffer.
+
+Each dedicated buffer has its own layer ring.
 
 ## Wrapping up things
 
@@ -166,7 +169,19 @@ Press `q` to quit the dedicated buffer. It is not lost : you can reopen it
 any time with `<m-w><end>`.
 
 
-# Layer stack
+# Buffer ring
+
+Wheel manages a dedicated buffers ring. You can :
+
+- push a new dedicated buffer as default one with `<M-w><Tab>`
+- switch to another dedicated buffer with `<M-w><M-Space>`, completion is available
+- cycle the dedicated buffers with `<M-w><home>` (left) or `<M-w><end>` (right)
+- remove the current dedicated buffer with `<M-w><Backspace>`
+  + it is removed from the stack and wiped from vim buffers
+
+A wheel dedicated buffer is also called a mandala.
+
+## Layer ring
 
 Each time you launch a wheel function involving a dedicated buffer, a new
 associated layer is added to a stack local to the buffer. You can see it
@@ -177,22 +192,14 @@ as a kind of dedicated buffer history. You can :
 - switch to another layer with `<M-l>`, completion is available
 - destroy current layer and go back to the previous one by pressing `<backspace>`
 
-The maximum size of the layer stack is determined by `g:wheel_config.maxim.layers`
+The maximum size of the layer ring is determined by `g:wheel_config.maxim.layers`
 
-# Buffer stack
+So, there are two levels :
 
-Wheel manages a dedicated buffers stack. You can :
+- a layer ring in each dedicated buffer
+- a dedicated buffer ring
 
-- push a new dedicated buffer as default one with `<M-w><Tab>`
-- switch to another dedicated buffer with `<M-w><M-Space>`, completion is available
-- cycle the dedicated buffers with `<M-w><home>` (left) or `<M-w><end>` (right)
-- remove the current dedicated buffer with `<M-w><Backspace>`
-  + it is removed from the stack and wiped from vim buffers
-
-So, there are two stack levels :
-
-- a layer stack in each dedicated buffer
-- a buffer stack
+A layer in a dedicated buffer is also called a leaf.
 
 # Menu buffers
 

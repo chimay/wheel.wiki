@@ -275,7 +275,7 @@ let g:wheel_config.maxim.yank_size = 3000
 
 # Max layers in dedicated buffers
 
-Maximum size of layer stack in dedicated buffers :
+Maximum size of layer ring in dedicated buffers :
 
 ~~~vim
 let g:wheel_config.maxim.layers = 5

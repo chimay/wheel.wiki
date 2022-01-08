@@ -40,7 +40,7 @@ of the modules within them.
 | complete.vim      | Completion functions                     |
 | crystal.vim       | Internal variables                       |
 | cuboctahedron.vim | Reshaping : reorder, reorganize          |
-| cylinder.vim      | Dedicated buffers stack                  |
+| cylinder.vim      | Dedicated buffers ring                   |
 | delta.vim         | Undo & diff                              |
 | disc.vim          | Read & Write wheel file                  |
 | gear.vim          | Generic helpers                          |

@@ -5,7 +5,7 @@
 + [Display some locations in tabs](#display-some-locations-in-tabs)
 + [Display matching files in splits](#display-matching-files-in-splits)
 + [Search and replace](#search-and-replace)
-	* [Replace everywhere, except in a file](#replace-everywhere-except-in-a-file)
+	* [Replace everywhere, except in a given file](#replace-everywhere-except-in-a-given-file)
 + [Add a tab with a similar file](#add-a-tab-with-a-similar-file)
 + [List all tags of a kind](#list-all-tags-of-a-kind)
 
@@ -59,7 +59,7 @@ the dedicated buffer, and write again.
 
 You can of course reuse the `shell` group for later refactoring.
 
-## Replace everywhere, except in a file
+## Replace everywhere, except in a given file
 
 Simply use the `:global` command in invert mode `:vglobal` (|:v| in
 short form) in combination with `:substitute` :
