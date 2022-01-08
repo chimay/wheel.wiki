@@ -5,6 +5,7 @@
 + [Display some locations in tabs](#display-some-locations-in-tabs)
 + [Display matching files in splits](#display-matching-files-in-splits)
 + [Search and replace](#search-and-replace)
+	* [Replace everywhere, except in a file](#replace-everywhere-except-in-a-file)
 + [Add a tab with a similar file](#add-a-tab-with-a-similar-file)
 + [List all tags of a kind](#list-all-tags-of-a-kind)
 
@@ -41,9 +42,14 @@ call this circle `shell`.
 Now that you have your group ready, you can start the search with
 `<M-w><M-g>`. It will open the grep dedicated buffer in edit mode. You
 are now in a buffer where you can edit and propagate your changes. So,
-we use the classic `:%s/old_var_name/new_var_name/g` to replace all the
-occurences of the old var name. Then, just `:write` the buffer to apply
-these changes to all your shell scripts.
+we use the classic `:substitute` (|:s| in short form) :
+
+```vim
+:%s/old_var_name/new_var_name/g
+```
+
+to replace all the occurences of the old var name. Then, just `:write`
+the buffer to apply these changes to all your shell scripts.
 
 Satisfied with the changes ? Just save all your modified buffers with
 `:wa`.
@@ -52,6 +58,15 @@ Want to go back to previous state ? You can undo your substitution in
 the dedicated buffer, and write again.
 
 You can of course reuse the `shell` group for later refactoring.
+
+## Replace everywhere, except in a file
+
+Simply use the `:global` command in invert mode `:vglobal` (|:v| in
+short form) in combination with `:substitute` :
+
+```vim
+:v/my_file/s/old_var_name/new_var_name/g
+```
 
 # Add a tab with a similar file
 
