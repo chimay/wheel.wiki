@@ -12,6 +12,7 @@
 	* [Rename the current location](#rename-the-current-location)
 + [Switch](#switch)
 	* [Switch element in the wheel](#switch-element-in-the-wheel)
+	* [Switch in (neo)vim lists](#switch-in-neovim-lists)
 	* [Switch visible buffer](#switch-visible-buffer)
 	* [Switch layer ring](#switch-layer-ring)
 	* [Switch dedicated buffer](#switch-dedicated-buffer)
@@ -82,6 +83,14 @@ The completion is the same as for adding a location.
 | switch circle   | circles of the current torus | `<M-w><C-Enter>` |
 | switch torus    | toruses in the wheel         | `<M-w><S-Enter>` |
 | switch in index | index entries                | `<M-w>x`         |
+
+## Switch in (neo)vim lists
+
+| Function              | Completion list    | Default binding |
+| ----------------      | ------------------ | --------------- |
+| switch marker         | markers            | `<M-w>'`        |
+| switch in jump list   | jumps              | `<M-w>j`        |
+| switch in change list | changes            | `<M-w>;`        |
 
 ## Switch visible buffer
 

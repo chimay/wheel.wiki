@@ -79,6 +79,13 @@ let int = 2
 echo round(int)
 ```
 
+String to integer with `str2nr()` :
+
+```vim
+let string = '   0002  '
+echo str2nr(string)
+```
+
 # Variables
 ## Local variables
 

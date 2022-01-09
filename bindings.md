@@ -2,20 +2,6 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Levels](#levels)
-+ [Prefix](#prefix)
-+ [Mnemonic](#mnemonic)
-+ [Level 0](#level-0)
-	* [Menus](#menus)
-	* [Add](#add)
-	* [Next / previous](#next--previous)
-	* [History](#history)
-	* [Read / Write file](#read--write-file)
-+ [Level 1](#level-1)
-	* [Switch, prompting functions with completion](#switch-prompting-functions-with-completion)
-	* [Rename](#rename)
-	* [Delete](#delete)
-	* [Copy](#copy)
 	* [Move](#move)
 	* [Dedicated buffers](#dedicated-buffers)
 + [Level 2](#level-2)
@@ -41,142 +27,6 @@
 + [Other ideas](#other-ideas)
 
 <!-- vim-markdown-toc -->
-
-# Levels
-
-The mappings are organized in levels :
-
-- level 0  : basic
-- level 1  : common
-- level 2  : advanced
-- level 10 : non-prefix mappings
-
-If you set the option `g:wheel_config.mappings` to an integer `N`, all
-mappings of level less or equal to `N` will be bound to keys. So, the
-higher this option, the more mappings available.
-
-E.g., if you set it to 2 :
-
-~~~vim
-let g:wheel_config.prefix = 2
-~~~
-
-mappings levels 0, 1 and 2 will be available.
-
-Level 1 or 2 is fine for most usages. Level 10 is interesting if you are
-looking for ideas of non-prefix mappings. See the [level 0](#level-0)
-and subsequent for more information.
-
-
-# Prefix
-
-Prefix for mappings of level 0, 1, 2 :
-
-~~~vim
- let g:wheel_config.prefix = '<M-w>'
-~~~
-
-It's `<M-w>` by default.
-
-In the following discussion, I assume that you have kept the default
-prefix.
-
-# Mnemonic
-
-Most mappings respect the following convention :
-
-- prefix + `letter`     : location operation
-- prefix + `<C-letter>` : circle operation
-- prefix + `<S-letter>` : torus operation
-- prefix + `<M-letter>` : alternative operation
-
-# Level 0
-## Menus
-
-The most useful mapping to discover wheel functions is `<M-w><M-m>`
-: it launches a menu in a dedicated buffer, and from there you can
-trigger all sort of actions on the Wheel. See the
-[dedicated buffers menus](dedicated-buffers#menu-buffers) for more information.
-
-| Prefix + | With default prefix | Action                  |
-| -------- | ------------------- | ----------------------- |
-| `<M-m>`  | `<M-w><M-m>`        | Main menu               |
-| `=`      | `<M-w>=`            | Meta menu               |
-
-## Add
-
-| Prefix +   | With default prefix   | Action                             |
-| ---------- | --------------------- | ---------------------------------- |
-| `a`        | `<M-w>a`              | Add location to the current circle |
-| `<C-a>`    | `<M-w><C-a>`          | Add circle to the current torus    |
-| `A`        | `<M-w>A`              | Add torus to the wheel             |
-| `f`        | `<M-w>+f`             | Add file                           |
-| `b`        | `<M-w>+b`             | Add buffer                         |
-| `*`        | `<M-w>*`              | Add files matching glob            |
-
-## Next / previous
-
-| Prefix +    | With default prefix   | Action                  |
-| ----------  | --------------------- | ------------------------|
-| `<left>`    | `<M-w><left>`         | Go to previous location |
-| `<right>`   | `<M-w><right>`        | Go to next location     |
-| `<C-left>`  | `<M-w><C-left>`       | Go to previous circle   |
-| `<C-right>` | `<M-w><C-right>`      | Go to next circle       |
-| `<S-left>`  | `<M-w><S-left>`       | Go to previous torus    |
-| `<S-right>` | `<M-w><S-right>`      | Go to next torus        |
-
-## History
-
-| Prefix +    | With default prefix | Action                                        |
-| ----------- | ------------------- | --------------------------------------------- |
-| `<Up>`      | `<M-w><PageUp>`     | Go to newer location in history               |
-| `<Down>`    | `<M-w><PageDown>`   | Go to older location in history               |
-| `^`         | `<M-w>`^            | Alternate menu                                |
-| `<C-^>`     | `<M-w><C-^>`        | Alternate anywhere                            |
-| `<M-^>`     | `<M-w><M-^>`        | Alternate in the same circle                  |
-| `<M-C-^>`   | `<M-w><M-C-^>`      | Alternate in another circle of the same torus |
-
-## Read / Write file
-
-| Prefix + | With default prefix | Action                 |
-| -------- | ------------------- | -------------------    |
-| `r`      | `<M-w>r`            | Load wheel file        |
-| `w`      | `<M-w>w`            | Save wheel in file     |
-| `R`      | `<M-w>R`            | Load session from file |
-| `W`      | `<M-w>W`            | Save session to file   |
-
-# Level 1
-## Switch, prompting functions with completion
-
-| Prefix +  | With default prefix | Action                      |
-| --------- | ------------------- | --------------------------- |
-| `<Enter>` | `<M-w><Enter>`      | Switch to location          |
-| `<C-CR>`  | `<M-w><C-Enter>`    | Switch to circle            |
-| `<S-CR>`  | `<M-w><S-Enter>`    | Switch to torus             |
-| `x`       | `<M-w>x`            | Switch location in index    |
-
-## Rename
-
-| Prefix + | With default prefix | Action                  |
-| -------- | ------------------- | ----------------------- |
-| `n`      | `<M-w>n`            | Rename current location |
-| `<C-n>`  | `<M-w><C-n>`        | Rename current circle   |
-| `N`      | `<M-w>N`            | Rename current torus    |
-
-## Delete
-
-| Prefix + | With default prefix | Action                  |
-| -------- | ------------------- | ----------------------- |
-| `d`      | `<M-w>d`            | Delete current location |
-| `<C-d>`  | `<M-w><C-d>`        | Delete current circle   |
-| `D`      | `<M-w>D`            | Delete current torus    |
-
-## Copy
-
-| Prefix + | With default prefix | Action                  |
-| -------- | ------------------- | ----------------------- |
-| `c`      | `<M-w>c`            | Copy current location   |
-| `<M-c>`  | `<M-w><M-c>`        | Copy current circle     |
 | `C`      | `<M-w>C`            | Copy current torus      |
 
 ## Move
@@ -433,9 +283,10 @@ exe nmap '<m-s>          <plug>(wheel-occur)'
 exe nmap '<m-g>          <plug>(wheel-grep)'
 exe nmap '<m-o>          <plug>(wheel-outline)'
 " (neo)vim points
-exe nmap '<m-k>          <plug>(wheel-markers)'
-exe nmap '<m-j>          <plug>(wheel-jumps)'
-exe nmap '<m-c>          <plug>(wheel-changes)'
+exe nmap "<m-'>          <plug>(wheel-switch-marker)"
+exe nmap '<m-k>          <plug>(wheel-switch-marker)'
+exe nmap '<m-j>          <plug>(wheel-switch-jump)'
+exe nmap '<m-c>          <plug>(wheel-switch-change)'
 " tags, labels
 exe nmap '<m-t>          <plug>(wheel-switch-tag)'
 exe nmap '<m-l>          <plug>(wheel-tags)'
@@ -579,9 +430,14 @@ All of these plugs are listed below.
 | `<plug>(wheel-occur)`                           | occurences of pattern in current file  |
 | `<plug>(wheel-grep)`                            | grep pattern in all circle files       |
 | `<plug>(wheel-outline)`                         | headers in all circle files            |
-| `<plug>(wheel-tags)`                            | tags                                   |
-| `<plug>(wheel-jumps)`                           | vim jumps                              |
-| `<plug>(wheel-changes)`                         | vim changes                            |
+| `<plug>(wheel-switch-marker)`                   | markers, prompt completion             |
+| `<plug>(wheel-switch-jump)`                     | vim jumps, prompt completion           |
+| `<plug>(wheel-switch-change)`                   | vim changes, prompt completion         |
+| `<plug>(wheel-switch-tag)`                      | tags, prompt completion                |
+| `<plug>(wheel-markers)`                         | markers, dedicated buffer              |
+| `<plug>(wheel-jumps)`                           | vim jumps, dedicated buffer            |
+| `<plug>(wheel-changes)`                         | vim changes, dedicated buffer          |
+| `<plug>(wheel-tags)`                            | tags, dedicated buffer                 |
 | `<plug>(wheel-yank-list)`                       | yank wheel in list format              |
 | `<plug>(wheel-yank-plain)`                      | yank wheel in plain format             |
 | `<plug>(wheel-command)`                         | output of ex or shell command          |

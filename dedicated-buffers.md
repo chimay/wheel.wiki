@@ -302,10 +302,10 @@ The default mappings launching navigation buffers are :
 - `<M-w>s`         : occur in current file
 - `<M-w>g`         : grep in circle files
 - `<M-w><M-o>`     : outline headers in circle files
-- `<M-w>'`         : markers
+- `<M-w><M-'>`     : markers
+- `<M-w><M-j>`     : jumps list
+- `<M-w>,`         : changes list
 - `<M-w><M-t>`     : tags
-- `<M-w>j`         : jumps list
-- `<M-w>;`         : changes list
 
 ## Menus
 
@@ -436,19 +436,19 @@ The default mapping is `<M-w><M-t>`.
 
 Go to selected marker.
 
-The default mapping is `<M-w>'`.
+The default mapping is `<M-w><M-'>`. It is inspired by the normal command `'a`.
 
 # Jumps
 
 Go to element in jump list.
 
-The default mapping is `<M-w>j`.
+The default mapping is `<M-w><M-j>`.
 
 # Changes
 
 Go to element in changes list.
 
-The default mapping is `<M-w>;`.
+The default mapping is `<M-w>,`. It is inspired by the normal commands `g;`/ `g,`.
 
 # Yank
 
