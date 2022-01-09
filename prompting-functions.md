@@ -15,7 +15,7 @@
 	* [Switch in (neo)vim lists](#switch-in-neovim-lists)
 	* [Switch visible buffer](#switch-visible-buffer)
 	* [Switch dedicated buffer](#switch-dedicated-buffer)
-	* [Switch layer ring](#switch-layer-ring)
+	* [Switch layer in ring](#switch-layer-in-ring)
 
 <!-- vim-markdown-toc -->
 
@@ -114,7 +114,7 @@ Example of pseudo-filenames :
 - /wheel/1/history
 - ...
 
-## Switch layer ring
+## Switch layer in ring
 
 You must be in a dedicated buffer to launch it. The local mapping is `<M-l>`.
 
