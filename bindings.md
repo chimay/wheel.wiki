@@ -64,7 +64,7 @@
 | -------- | ------------------- | ------------------------------------------------ |
 | `l`      | `<M-w>l`            | Search files with locate                         |
 | `f`      | `<M-w>f`            | Find files in current directory using glob       |
-| `<M-f>`  | `<M-w><M-f>`        | Search files with find in async mode             |
+| `&f`     | `<M-w>&f`           | Search files with find in async mode             |
 | `u`      | `<M-w>u`            | Most recently used files not found in wheel      |
 | `b`      | `<M-w>b`            | Buffers (opened files)                           |
 

@@ -294,7 +294,7 @@ The default mappings launching navigation buffers are :
 - `<M-w>h`         : history index
 - `<M-w>l`         : search files with `locate`
 - `<M-w>f`         : find files in current directory using `**/*pattern*` glob
-- `<M-w><M-f>`     : search files with `find` in async mode
+- `<M-w>&f`        : search files with `find` in async mode
 - `<M-w>u`         : most recently used files not found in wheel (mru)
 - `<M-w>b`         : switch to buffer (opened file)
 - `<M-w>V`         : switch to visible buffer in tab & window (plain mode)
@@ -701,7 +701,7 @@ Examples :
 You can run a shell command in async mode and display the output in a
 dedicated buffer.
 
-Default mapping : `<M-w>&`
+Default mapping : `<M-w>&&`
 
 You can stop the process by using `<c-s>` in the dedicated buffer.
 
