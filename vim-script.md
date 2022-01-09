@@ -24,6 +24,7 @@
 + [Functions](#functions)
 	* [Name](#name)
 	* [Arguments](#arguments)
+	* [Optional arguments](#optional-arguments)
 	* [References](#references)
 	* [Lambda](#lambda)
 	* [Method](#method)
@@ -33,6 +34,7 @@
 + [Tabs & windows](#tabs--windows)
 	* [Introduction](#introduction)
 	* [Tab number](#tab-number)
+	* [Buffer list of a tab](#buffer-list-of-a-tab)
 	* [Local window number](#local-window-number)
 	* [Global id](#global-id)
 	* [Find a window](#find-a-window)
@@ -339,6 +341,27 @@ echo call('add', [list, element])
 echo list
 ```
 
+## Optional arguments
+
+Variables linked to optional arguments :
+
+- a:0 : number of optional args
+- a:1 : first optional arg
+- a:2 : second optional arg
+- ...
+- a:000 : list of optional args
+
+Pass the optional arguments of a function to another one :
+
+```vim
+fun! Fun (...)
+	let var = call('add', a:000)
+	return var
+endfun
+let list = range(5)
+echo Fun (list, 7)
+```
+
 ## References
 
 
@@ -468,6 +491,18 @@ let current_tab = tabpagenr()
 let last_tab = tabpagenr('$')
 ```
 
+## Buffer list of a tab
+
+With `tabpagebuflist()` :
+
+```vim
+let last = tabpagenr('$')
+for tab in range(1, last)
+	echo tab ':' tabpagebuflist(tab)
+endfor
+```
+
+
 ## Local window number
 
 Get id :
@@ -514,6 +549,8 @@ call win_gotoid(win_id)
 ```
 
 ## Find a window
+
+Find buffer window(s) :
 
 ```vim
 let win_list = win_findbuf(buf_nr)
