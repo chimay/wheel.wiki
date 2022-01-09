@@ -34,10 +34,10 @@
 + [Grep buffer](#grep-buffer)
 	* [Context menu](#context-menu)
 + [Outline](#outline)
-+ [Tags](#tags)
 + [Markers](#markers)
 + [Jumps](#jumps)
 + [Changes](#changes)
++ [Tags](#tags)
 + [Yank](#yank)
 	* [List mode](#list-mode)
 	* [Plain mode](#plain-mode)
@@ -426,12 +426,6 @@ can choose between the following header formats :
 - org mode
 - vimwiki
 
-# Tags
-
-Go to selected tag.
-
-The default mapping is `<M-w><M-t>`.
-
 # Markers
 
 Go to selected marker.
@@ -449,6 +443,12 @@ The default mapping is `<M-w><M-j>`.
 Go to element in changes list.
 
 The default mapping is `<M-w>,`. It is inspired by the normal commands `g;`/ `g,`.
+
+# Tags
+
+Go to selected tag.
+
+The default mapping is `<M-w><M-t>`.
 
 # Yank
 
