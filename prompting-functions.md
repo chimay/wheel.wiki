@@ -14,8 +14,8 @@
 	* [Switch element in the wheel](#switch-element-in-the-wheel)
 	* [Switch in (neo)vim lists](#switch-in-neovim-lists)
 	* [Switch visible buffer](#switch-visible-buffer)
-	* [Switch layer ring](#switch-layer-ring)
 	* [Switch dedicated buffer](#switch-dedicated-buffer)
+	* [Switch layer ring](#switch-layer-ring)
 
 <!-- vim-markdown-toc -->
 
@@ -99,6 +99,21 @@ The completion is the same as for adding a location.
 | ---------------- | --------------------------------- | --------------- |
 | switch tabwins   | visible buffers in tabs & windows | `<M-w>v`        |
 
+## Switch dedicated buffer
+
+The default mapping is `<M-w><M-space>`.
+
+See [buffer stack](dedicated-buffers#buffer-ring).
+
+You can complete by dedicated buffer pseudo-filename, wich will lead
+you to the buffer you want.
+
+Example of pseudo-filenames :
+
+- /wheel/0/tree
+- /wheel/1/history
+- ...
+
 ## Switch layer ring
 
 You must be in a dedicated buffer to launch it. The local mapping is `<M-l>`.
@@ -114,19 +129,4 @@ Example of layer type :
 - tree
 - buffers
 - yank/plain
-- ...
-
-## Switch dedicated buffer
-
-The default mapping is `<M-w><M-space>`.
-
-See [buffer stack](dedicated-buffers#buffer-ring).
-
-You can complete by dedicated buffer pseudo-filename, wich will lead
-you to the buffer you want.
-
-Example of pseudo-filenames :
-
-- /wheel/0/tree
-- /wheel/1/history
 - ...
