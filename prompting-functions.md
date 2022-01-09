@@ -91,6 +91,7 @@ The completion is the same as for adding a location.
 | switch marker         | markers            | `<M-w>'`        |
 | switch in jump list   | jumps              | `<M-w>j`        |
 | switch in change list | changes            | `<M-w>;`        |
+| switch tag            | tags               | `<M-w>t`        |
 
 ## Switch visible buffer
 
