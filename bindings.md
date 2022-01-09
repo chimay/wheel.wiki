@@ -8,6 +8,7 @@
 	* [Search for files](#search-for-files)
 	* [Tabs & windows](#tabs--windows)
 	* [Search inside files](#search-inside-files)
+	* [(Neo)vim lists](#neovim-lists)
 	* [Yank wheel](#yank-wheel)
 	* [Command output buffer](#command-output-buffer)
 	* [Reorganizing buffer](#reorganizing-buffer)
@@ -83,10 +84,18 @@
 | `s`      | `<M-w>s`            | Search lines in current file         |
 | `g`      | `<M-w>g`            | Search in circle files with grep     |
 | `<M-o>`  | `<M-w><M-o>`        | Outline : folds, markdown, org mode  |
-| `'`      | `<M-w>'`            | Markers                              |
-| `j`      | `<M-w>j`            | Jumps                                |
-| `<M-c>`  | `<M-w>;`            | Changes                              |
+
+## (Neo)vim lists
+
+| Prefix + | With default prefix | Action                               |
+| -------- | ------------------- | ------------------------------------ |
+| `'`      | `<M-w>'`            | Markers, dedicated buffer            |
+| `j`      | `<M-w>j`            | Jumps, prompting function            |
+| `;`      | `<M-w>;`            | Changes, prompting function          |
 | `t`      | `<M-w>t`            | Tags, prompting function             |
+| `<M-'>`  | `<M-w><M-'>`        | Markers, dedicated buffer            |
+| `<M-j>`  | `<M-w><M-j>`        | Jumps, dedicated buffer              |
+| `,`      | `<M-w>,`            | Changes, dedicated buffer            |
 | `<M-t>`  | `<M-w><M-t>`        | Tags in dedicated buffer             |
 
 ## Yank wheel
@@ -205,15 +214,20 @@ adapt them to your taste and add them to your init file.
 | `<M-C-f>`       | Async find                                    |
 | `<M-u>`         | Most Recently Used files not found in wheel   |
 | `<M-b>`         | Buffers (opened files)                        |
+| `<M-C-b>`       | All buffers, including unlisted ones          |
 | `<M-v>`         | Go to tabs & windows, prompt mode             |
 | `<M-C-v>`       | Tabs & windows in tree mode : visible buffers |
 | `<M-s>`         | Occur in current file                         |
 | `<M-g>`         | Grep in current circle files                  |
 | `<M-o>`         | Outline in current circle files               |
-| `<M-t>`         | Tags                                          |
-| `<M-k>`         | Markers                                       |
-| `<M-j>`         | Jumps                                         |
-| `<M-c>`         | Changes                                       |
+| <M-'>           | Markers, prompting function                   |
+| `<M-j>`         | Jumps, prompting function                     |
+| `<M-;>`         | Changes, prompting function                   |
+| `<M-t>`         | Tags, prompting function                      |
+| `<M-k>`         | Markers, dedicated buffer                     |
+| `<M-C-j>`       | Jumps, dedicated buffer                       |
+| `<M-,>`         | Changes, dedicated buffer                     |
+| `<M-C-t>`       | Tags, dedicated buffer                        |
 | `<M-y>`         | Paste yank wheel element in list mode         |
 | `<M-p>`         | Paste yank wheel element in plain mode        |
 | `<M-r>`         | Reorganize wheel elements                     |
@@ -275,6 +289,7 @@ exe nmap '<m-c-f>        <plug>(wheel-async-find)'
 exe nmap '<m-u>          <plug>(wheel-mru)'
 " Buffers
 exe nmap '<m-b>          <plug>(wheel-buffers)'
+exe nmap '<m-c-b>        <plug>(wheel-buffers-all)'
 " Tabs & windows : visible buffers
 exe nmap '<m-v>          <plug>(wheel-switch-tabwin)'
 exe nmap '<m-c-v>        <plug>(wheel-tabwins-tree)'
@@ -292,7 +307,7 @@ exe nmap '<m-t>          <plug>(wheel-switch-tag)'
 exe nmap "<m-k>          <plug>(wheel-markers)"
 exe nmap '<m-c-j>        <plug>(wheel-jumps)'
 exe nmap '<m-,>          <plug>(wheel-changes)'
-exe nmap '<m-l>          <plug>(wheel-tags)'
+exe nmap '<m-c-t>        <plug>(wheel-tags)'
 " Yank
 exe nmap '<m-y>          <plug>(wheel-yank-list)'
 exe nmap '<m-p>          <plug>(wheel-yank-plain)'
