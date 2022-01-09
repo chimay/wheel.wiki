@@ -39,7 +39,7 @@
 	* [Buffer list of a tab](#buffer-list-of-a-tab)
 	* [Local window number](#local-window-number)
 	* [Global id](#global-id)
-	* [Find buffer window(s)](#find-buffer-windows)
+	* [Find a window](#find-a-window)
 + [Autocommands](#autocommands)
 	* [Custom](#custom)
 	* [Control execution](#control-execution)
@@ -584,9 +584,9 @@ let win_id = 1012
 call win_gotoid(win_id)
 ```
 
-## Find buffer window(s)
+## Find a window
 
-Find buffer window(s) :
+Find in which window(s) is displayed a buffer :
 
 ```vim
 let win_list = win_findbuf(buf_nr)
