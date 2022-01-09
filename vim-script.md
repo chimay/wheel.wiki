@@ -56,8 +56,9 @@ As a VimL programmer, the most used help file is :
 :help eval.txt
 ```
 
-Once there, you can use a plain search, e.g. `buf.*()` for buffer
-related functions.
+Once there, you can use a plain search.
+
+E.g., searching for `buf.*()` will give you buffer related functions.
 
 There is also `:helpgrep`, if you want to search all help files.
 
