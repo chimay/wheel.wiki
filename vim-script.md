@@ -39,7 +39,7 @@
 	* [Buffer list of a tab](#buffer-list-of-a-tab)
 	* [Local window number](#local-window-number)
 	* [Global id](#global-id)
-	* [Find a window](#find-a-window)
+	* [Find buffer window(s)](#find-buffer-windows)
 + [Autocommands](#autocommands)
 	* [Custom](#custom)
 	* [Control execution](#control-execution)
@@ -584,7 +584,7 @@ let win_id = 1012
 call win_gotoid(win_id)
 ```
 
-## Find a window
+## Find buffer window(s)
 
 Find buffer window(s) :
 
