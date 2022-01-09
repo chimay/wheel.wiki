@@ -4,14 +4,6 @@
 
 + [Help](#help)
 + [Numbers](#numbers)
-+ [File system](#file-system)
-	* [Test](#test)
-	* [File name](#file-name)
-	* [Globbing](#globbing)
-+ [Buffers](#buffers)
-	* [Number & name](#number--name)
-	* [List of buffers](#list-of-buffers)
-	* [Lines](#lines)
 + [Variables](#variables)
 	* [Local variables](#local-variables)
 + [Constants](#constants)
@@ -20,6 +12,14 @@
 	* [Expression](#expression)
 	* [Normal mode](#normal-mode)
 	* [Pointer : variable name](#pointer--variable-name)
++ [File system](#file-system)
+	* [Test](#test)
+	* [File name](#file-name)
+	* [Globbing](#globbing)
++ [Buffers](#buffers)
+	* [Number & name](#number--name)
+	* [List of buffers](#list-of-buffers)
+	* [Lines](#lines)
 + [Output](#output)
 	* [Ex command output into a variable](#ex-command-output-into-a-variable)
 	* [Shell command output into a variable](#shell-command-output-into-a-variable)
@@ -77,6 +77,109 @@ Integer to float with `round()` :
 ```vim
 let int = 2
 echo round(int)
+```
+
+# Variables
+## Local variables
+
+Most of the time, variables used inside a function are local, even
+without the `l:` prefix :
+
+```vim
+let var = 1
+let box = 2
+fun! Locals ()
+	let var = 3
+	let l:box = 4
+	echo 'var from inside : ' var
+	echo 'l:box from inside : ' l:box
+	echo 'box from inside : ' box
+endfun
+call Locals ()
+echo 'var : ' var
+echo 'box : ' box
+```
+
+The `l:` can sometimes be useful however, for instance to avoid
+confusion with a (neo)vim `v:` variable, like `v:count`.
+
+Its almost for readability, for the editor seem to see the difference :
+
+```vim
+fun! VimVars ()
+	let l:count = 3
+	echo 'l:count : ' l:count
+	echo 'count : ' count
+	echo 'v:count : ' v:count
+endfun
+```
+
+# Constants
+
+```vim
+let box = 3
+echo box
+" box -> constant
+lockvar box
+" throws error E741
+let box = 4
+echo box
+" box -> variable
+unlockvar box
+" ok
+let box = 5
+echo box
+```
+
+# Variable containing code
+## Ex command
+
+With `:execute` :
+
+```vim
+let code = 'let var = range(5)'
+execute code
+echo var
+```
+
+## Expression
+
+With `eval()` :
+
+```vim
+let expression = "strftime('%H:%M')"
+echo eval(expression)
+```
+
+Can be used to revert `string()` :
+
+```vim
+let list = range(10)
+let str = string(list)
+" returns 1 = string
+echo type(str)
+let new_list = eval(str)
+" returns 3 = list
+echo type(new_list)
+```
+## Normal mode
+
+With `:normal` :
+
+```vim
+let delta = 2
+execute 'normal! ' . delta . "\<c-o>"
+
+```
+
+## Pointer : variable name
+
+Variable containing the name of another variable :
+
+```vim
+let var = 'hello'
+let ptr = 'var'
+echo {ptr}
 ```
 
 # File system
@@ -202,109 +305,6 @@ With `:put =var`, you can add `var` content below the cursor.
 With `:put =list`, you add an element of `list` per line.
 
 See also `getbufline()`, `setbufline()`, `appendbufline()`.
-
-# Variables
-## Local variables
-
-Most of the time, variables used inside a function are local, even
-without the `l:` prefix :
-
-```vim
-let var = 1
-let box = 2
-fun! Locals ()
-	let var = 3
-	let l:box = 4
-	echo 'var from inside : ' var
-	echo 'l:box from inside : ' l:box
-	echo 'box from inside : ' box
-endfun
-call Locals ()
-echo 'var : ' var
-echo 'box : ' box
-```
-
-The `l:` can sometimes be useful however, for instance to avoid
-confusion with a (neo)vim `v:` variable, like `v:count`.
-
-Its almost for readability, for the editor seem to see the difference :
-
-```vim
-fun! VimVars ()
-	let l:count = 3
-	echo 'l:count : ' l:count
-	echo 'count : ' count
-	echo 'v:count : ' v:count
-endfun
-```
-
-# Constants
-
-```vim
-let box = 3
-echo box
-" box -> constant
-lockvar box
-" throws error E741
-let box = 4
-echo box
-" box -> variable
-unlockvar box
-" ok
-let box = 5
-echo box
-```
-
-# Variable containing code
-## Ex command
-
-With `:execute` :
-
-```vim
-let code = 'let var = range(5)'
-execute code
-echo var
-```
-
-## Expression
-
-With `eval()` :
-
-```vim
-let expression = "strftime('%H:%M')"
-echo eval(expression)
-```
-
-Can be used to revert `string()` :
-
-```vim
-let list = range(10)
-let str = string(list)
-" returns 1 = string
-echo type(str)
-let new_list = eval(str)
-" returns 3 = list
-echo type(new_list)
-```
-## Normal mode
-
-With `:normal` :
-
-```vim
-let delta = 2
-execute 'normal! ' . delta . "\<c-o>"
-
-```
-
-## Pointer : variable name
-
-Variable containing the name of another variable :
-
-```vim
-let var = 'hello'
-let ptr = 'var'
-echo {ptr}
-```
 
 # Output
 ## Ex command output into a variable
