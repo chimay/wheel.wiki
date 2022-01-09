@@ -532,10 +532,12 @@ let last_tab = tabpagenr('$')
 With `tabpagebuflist()` :
 
 ```vim
+set cmdheight=10
 let last = tabpagenr('$')
 for tab in range(1, last)
 	echo tab ':' tabpagebuflist(tab)
 endfor
+set cmdheight=5
 ```
 
 
