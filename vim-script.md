@@ -16,14 +16,14 @@
 	* [Ex command output into a variable](#ex-command-output-into-a-variable)
 	* [Shell command output into a variable](#shell-command-output-into-a-variable)
 	* [List content into a file](#list-content-into-a-file)
++ [Variables](#variables)
+	* [Local variables](#local-variables)
++ [Constants](#constants)
 + [Variable containing code](#variable-containing-code)
 	* [Ex command](#ex-command)
 	* [Expression](#expression)
 	* [Normal mode](#normal-mode)
 	* [Pointer : variable name](#pointer--variable-name)
-+ [Variables](#variables)
-	* [Local variables](#local-variables)
-+ [Constants](#constants)
 + [Functions](#functions)
 	* [Name](#name)
 	* [Arguments](#arguments)
@@ -267,57 +267,6 @@ redir END
 Note the distinction between the function `execute()`
 and the command `:execute`
 
-# Variable containing code
-## Ex command
-
-With `:execute` :
-
-```vim
-let code = 'let var = range(5)'
-execute code
-echo var
-```
-
-## Expression
-
-With `eval()` :
-
-```vim
-let expression = "strftime('%H:%M')"
-echo eval(expression)
-```
-
-Can be used to revert `string()` :
-
-```vim
-let list = range(10)
-let str = string(list)
-" returns 1 = string
-echo type(str)
-let new_list = eval(str)
-" returns 3 = list
-echo type(new_list)
-```
-## Normal mode
-
-With `:normal` :
-
-```vim
-let delta = 2
-execute 'normal! ' . delta . "\<c-o>"
-
-```
-
-## Pointer : variable name
-
-Variable containing the name of another variable :
-
-```vim
-let var = 'hello'
-let ptr = 'var'
-echo {ptr}
-```
-
 # Variables
 ## Local variables
 
@@ -368,6 +317,57 @@ unlockvar box
 " ok
 let box = 5
 echo box
+```
+
+# Variable containing code
+## Ex command
+
+With `:execute` :
+
+```vim
+let code = 'let var = range(5)'
+execute code
+echo var
+```
+
+## Expression
+
+With `eval()` :
+
+```vim
+let expression = "strftime('%H:%M')"
+echo eval(expression)
+```
+
+Can be used to revert `string()` :
+
+```vim
+let list = range(10)
+let str = string(list)
+" returns 1 = string
+echo type(str)
+let new_list = eval(str)
+" returns 3 = list
+echo type(new_list)
+```
+## Normal mode
+
+With `:normal` :
+
+```vim
+let delta = 2
+execute 'normal! ' . delta . "\<c-o>"
+
+```
+
+## Pointer : variable name
+
+Variable containing the name of another variable :
+
+```vim
+let var = 'hello'
+let ptr = 'var'
+echo {ptr}
 ```
 
 # Functions
