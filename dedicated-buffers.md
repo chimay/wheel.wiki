@@ -692,9 +692,9 @@ Default mapping : `<M-w>:`
 
 Examples :
 
-- `<M-w>:<plug>(wheel-`
-- `<M-w>:<M-w>`
-- `<M-w>:!ls -l % #`
+- `<M-w>:` then `nmap <silent> <plug>(wheel-`
+- `<M-w>:` then `nmap <silent> <M-w>`
+- `<M-w>:` then `!ls -l % #`
 
 ## Async mode
 
