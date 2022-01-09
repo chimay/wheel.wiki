@@ -20,6 +20,8 @@
 	* [Number & name](#number--name)
 	* [List of buffers](#list-of-buffers)
 	* [Lines](#lines)
+		- [Current buffer](#current-buffer)
+		- [Any buffer](#any-buffer)
 + [Output](#output)
 	* [Ex command output into a variable](#ex-command-output-into-a-variable)
 	* [Shell command output into a variable](#shell-command-output-into-a-variable)
@@ -297,10 +299,17 @@ endfor
 ```
 
 ## Lines
+### Current buffer
 
-List of lines :
+List of lines in current buffer :
 
 ```
+" -- line number, output is a string
+" current line
+echo getline('.')
+" last line
+echo getline('$')
+" -- range of line, output is a list
 echo getline(1, 10)
 echo getline('.', '$')
 ```
@@ -311,7 +320,21 @@ With `:put =var`, you can add `var` content below the cursor.
 
 With `:put =list`, you add an element of `list` per line.
 
-See also `getbufline()`, `setbufline()`, `appendbufline()`.
+### Any buffer
+
+```
+" alternate buffer
+let bufnum = '#'
+" -- line number, output is a string
+echo getbufline(bufnum, 5)
+echo getbufline(bufnum, '$')
+" -- range of line, output is a list
+echo getbufline(bufnum, 1, 10)
+echo getbufline(bufnum, 1, '$')
+echo getbufline(bufnum, 1, '$')[4]
+```
+
+See also `setbufline()`, `appendbufline()`.
 
 # Output
 ## Ex command output into a variable
