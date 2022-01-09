@@ -12,10 +12,6 @@
 	* [Number & name](#number--name)
 	* [List of buffers](#list-of-buffers)
 	* [Lines](#lines)
-+ [Output](#output)
-	* [Ex command output into a variable](#ex-command-output-into-a-variable)
-	* [Shell command output into a variable](#shell-command-output-into-a-variable)
-	* [List content into a file](#list-content-into-a-file)
 + [Variables](#variables)
 	* [Local variables](#local-variables)
 + [Constants](#constants)
@@ -24,6 +20,10 @@
 	* [Expression](#expression)
 	* [Normal mode](#normal-mode)
 	* [Pointer : variable name](#pointer--variable-name)
++ [Output](#output)
+	* [Ex command output into a variable](#ex-command-output-into-a-variable)
+	* [Shell command output into a variable](#shell-command-output-into-a-variable)
+	* [List content into a file](#list-content-into-a-file)
 + [Functions](#functions)
 	* [Name](#name)
 	* [Arguments](#arguments)
@@ -203,70 +203,6 @@ With `:put =list`, you add an element of `list` per line.
 
 See also `getbufline()`, `setbufline()`, `appendbufline()`.
 
-# Output
-## Ex command output into a variable
-
-With `execute()` :
-
-```vim
-let var = execute('tabs')
-echo var
-let list = split(var, "\n")
-echo list
-```
-
-With `:redir` :
-
-```vim
-redir => var
-tabs
-redir END
-let list = split(var, "\n")
-echo list
-```
-
-## Shell command output into a variable
-
-
-With `system*()` :
-
-```vim
-let var = system('ls -l')
-echo var
-let list = systemlist('ls -l')
-echo list
-```
-
-## List content into a file
-
-With `writefile()` :
-
-```vim
-let list = ['first line', 'second line', 'third line']
-let file = expand('~/Documents/list-file')
-" replace content
-call writefile(list, file)
-" add content
-call writefile(list, file, 'a')
-```
-
-With `:redir` :
-
-```vim
-let list = ['first line', 'second line', 'third line']
-let content = join(list, "\n")
-let file = expand('~/Documents/content-file')
-execute 'redir! >' file
-silent! echo content
-redir END
-execute 'redir! >>' file
-silent! echo content
-redir END
-```
-
-Note the distinction between the function `execute()`
-and the command `:execute`
-
 # Variables
 ## Local variables
 
@@ -369,6 +305,70 @@ let var = 'hello'
 let ptr = 'var'
 echo {ptr}
 ```
+
+# Output
+## Ex command output into a variable
+
+With `execute()` :
+
+```vim
+let var = execute('tabs')
+echo var
+let list = split(var, "\n")
+echo list
+```
+
+With `:redir` :
+
+```vim
+redir => var
+tabs
+redir END
+let list = split(var, "\n")
+echo list
+```
+
+## Shell command output into a variable
+
+
+With `system*()` :
+
+```vim
+let var = system('ls -l')
+echo var
+let list = systemlist('ls -l')
+echo list
+```
+
+## List content into a file
+
+With `writefile()` :
+
+```vim
+let list = ['first line', 'second line', 'third line']
+let file = expand('~/Documents/list-file')
+" replace content
+call writefile(list, file)
+" add content
+call writefile(list, file, 'a')
+```
+
+With `:redir` :
+
+```vim
+let list = ['first line', 'second line', 'third line']
+let content = join(list, "\n")
+let file = expand('~/Documents/content-file')
+execute 'redir! >' file
+silent! echo content
+redir END
+execute 'redir! >>' file
+silent! echo content
+redir END
+```
+
+Note the distinction between the function `execute()`
+and the command `:execute`
 
 # Functions
 ## Name
