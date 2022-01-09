@@ -2,12 +2,15 @@
 
 <!-- vim-markdown-toc GFM -->
 
++ [Help](#help)
 + [Numbers](#numbers)
 + [File system](#file-system)
 	* [Test](#test)
 	* [File name](#file-name)
 	* [Globbing](#globbing)
 + [Buffers](#buffers)
+	* [Number & name](#number--name)
+	* [List of buffers](#list-of-buffers)
 	* [Lines](#lines)
 + [Output](#output)
 	* [Ex command output into a variable](#ex-command-output-into-a-variable)
@@ -30,7 +33,6 @@
 	* [Method](#method)
 	* [Closure](#closure)
 	* [Dict functions](#dict-functions)
-+ [Buffers](#buffers-1)
 + [Tabs & windows](#tabs--windows)
 	* [Introduction](#introduction)
 	* [Tab number](#tab-number)
@@ -45,6 +47,20 @@
 	* [Yank ring](#yank-ring)
 
 <!-- vim-markdown-toc -->
+
+# Help
+
+As a VimL programmer, the most used help file is :
+
+```vim
+:help eval.txt
+```
+
+Once there, you can use a plain search, e.g. `buf.*()` for buffer
+related functions.
+
+There is also `:helpgrep`, if you want to search all help files.
+
 
 # Numbers
 
@@ -135,6 +151,40 @@ echo glob('**/*.vim', v:false, v:true)
 ```
 
 # Buffers
+## Number & name
+
+Name from number :
+
+```vim
+echo bufname(1)
+```
+
+Number from name :
+
+```vim
+let name = bufname(1)
+echo bufnr(name)
+```
+
+## List of buffers
+
+All buffers :
+
+```vim
+let buffers = getbufinfo()
+for buf in buffers
+	echo buf.number ':' buf.name
+endfor
+```
+Listed buffers :
+
+```vim
+let buffers = getbufinfo({'buflisted' : 1})
+for buf in buffers
+	echo buf.number ':' buf.name
+endfor
+```
+
 ## Lines
 
 List of lines :
@@ -459,21 +509,6 @@ fun! dict.iam (arg) dict
 	echo self.name a:arg
 endfun
 call dict.iam('Will')
-```
-
-# Buffers
-
-Name from number :
-
-```vim
-echo bufname(1)
-```
-
-Number from name :
-
-```vim
-let name = bufname(1)
-echo bufnr(name)
 ```
 
 # Tabs & windows
