@@ -19,8 +19,8 @@
 + [Variable containing code](#variable-containing-code)
 	* [Ex command](#ex-command)
 	* [Expression](#expression)
-+ [Normal mode](#normal-mode)
-+ [Pointer : variable name](#pointer--variable-name)
+	* [Normal mode](#normal-mode)
+	* [Pointer : variable name](#pointer--variable-name)
 + [Variables](#variables)
 	* [Local variables](#local-variables)
 + [Constants](#constants)
@@ -298,7 +298,7 @@ let new_list = eval(str)
 " returns 3 = list
 echo type(new_list)
 ```
-# Normal mode
+## Normal mode
 
 With `:normal` :
 
@@ -308,7 +308,7 @@ execute 'normal! ' . delta . "\<c-o>"
 
 ```
 
-# Pointer : variable name
+## Pointer : variable name
 
 Variable containing the name of another variable :
 
