@@ -306,7 +306,6 @@ let g:wheel_config.maxim.vertical = 4
 ~~~
 
 # Tabline
-
 ## Text
 
 If you want wheel to manage your tabline, use this function :
@@ -314,6 +313,12 @@ If you want wheel to manage your tabline, use this function :
 ~~~vim
 set tabline=%!wheel#status#tabline()
 ~~~
+
+The format is :
+
+- tabnumber:filename
+- tabnumber:filename[+] if at least a file is modified
+- tabnumber:filename(win_num) if there is more than one window
 
 ## Gui tabs of gvim
 
