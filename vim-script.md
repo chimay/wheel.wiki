@@ -641,7 +641,7 @@ nnoremap <c-right> :call goto_next_tab()<cr>
 inoremap <c-right> <esc>:tabnext<cr>i
 ```
 
-but it’soften better to use `<cmd>` :
+but it’s often better to use `<cmd>` :
 
 ```vim
 " command, no need to add <c-u>
