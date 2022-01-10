@@ -65,8 +65,36 @@ Once there, you can use a plain search.
 
 E.g., searching for `buf.*()` will give you buffer related functions.
 
-There is also `:helpgrep`, if you want to search all help files.
+You can also use the completion in command mode :
 
+```vim
+:help buf*(<tab>
+```
+
+will give you a list of candidates, like `bufnr()` or `bufadd()`.
+
+The `:helpgrep` command search in all help files and fill the quickfix
+list.
+
+Each kind of VimL object has its own syntax :
+
+- normal mode key : `ctrl-a`
+- insert mode key : `i_ctrl-a`
+- visual mode key : `v_o`
+- command mode key : `c_ctrl-d`, `c_<tab>`
+- command : `:buffers`
+- function : `getbufinfo()`
+- option : `'option'`
+- expression : `expr-&&`
+- regex pattern : `/*`
+- vim flag : `-p`
+
+Finally, the reference :
+
+```vim
+:help help
+:help help-context
+```
 
 # Numbers
 
