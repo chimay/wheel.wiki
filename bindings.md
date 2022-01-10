@@ -266,8 +266,8 @@ Dedicated buffers :
 
 | Prefix + | With default prefix | Action                               |
 | -------- | ------------------- | ------------------------------------ |
-| `b`        | `<M-w>b`              | Buffers                              |
-| `B`        | `<M-w>B`              | All buffers, including unlisted ones |
+| `b`      | `<M-w>b`            | Buffers                              |
+| `B`      | `<M-w>B`            | All buffers, including unlisted ones |
 
 ## Tabs & windows
 
@@ -421,7 +421,8 @@ adapt them to your taste and add them to your init file.
 | `<M-f>`           | Find                                          |
 | `<M-C-f>`         | Async find                                    |
 | `<M-u>`           | Most Recently Used files not found in wheel   |
-| `<M-b>`           | Buffers (opened files)                        |
+| `<M-b>`           | Buffers, prompting function                   |
+| `<M-S-b>`         | Buffers, dedicated buffer                     |
 | `<M-C-b>`         | All buffers, including unlisted ones          |
 | `<M-v>`           | Go to tabs & windows, prompt mode             |
 | `<M-C-v>`         | Tabs & windows in tree mode : visible buffers |
@@ -498,7 +499,8 @@ exe nmap '<m-f>          <plug>(wheel-dedibuf-find)'
 exe nmap '<m-c-f>        <plug>(wheel-dedibuf-async-find)'
 exe nmap '<m-u>          <plug>(wheel-dedibuf-mru)'
 " Buffers
-exe nmap '<m-b>          <plug>(wheel-dedibuf-buffers)'
+exe nmap '<m-b>          <plug>(wheel-prompt-buffers)'
+exe nmap '<m-s-b>        <plug>(wheel-dedibuf-buffers)'
 exe nmap '<m-c-b>        <plug>(wheel-dedibuf-buffers-all)'
 " Tabs & windows : visible buffers
 exe nmap '<m-v>          <plug>(wheel-prompt-tabwin)'
