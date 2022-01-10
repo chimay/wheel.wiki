@@ -3,8 +3,6 @@
 <!-- vim-markdown-toc GFM -->
 
 + [Introduction](#introduction)
-	* [Mandala](#mandala)
-	* [Leaf](#leaf)
 	* [Wrapping up things](#wrapping-up-things)
 	* [Filtering](#filtering)
 	* [Input history](#input-history)
@@ -87,18 +85,6 @@ The available actions depend on the buffer type :
   + Change locations settings like name, line, col
   + Be sure you know what you’re doing
 - Reorganize tabs and windows
-
-## Mandala
-
-A mandala is a synonym for a wheel dedicated buffer.
-
-Wheel manages a ring of dedicated buffers in `g:wheel_mandalas`.
-
-## Leaf
-
-A leaf is a synonym for a layer in a dedicated buffer.
-
-Each dedicated buffer has its own layer ring.
 
 ## Wrapping up things
 
@@ -186,6 +172,8 @@ Wheel manages a dedicated buffers ring. You can :
 A wheel dedicated buffer is also called a mandala.
 
 # Layer ring
+
+Each dedicated buffer has its own layer ring.
 
 Each time you launch a wheel function involving a dedicated buffer, a new
 associated layer is added to a stack local to the buffer. You can see it
