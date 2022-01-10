@@ -42,6 +42,9 @@
 	* [Local window number](#local-window-number)
 	* [Global id](#global-id)
 	* [Find a window](#find-a-window)
++ [Mappings](#mappings)
+	* [Command maps](#command-maps)
+	* [Plugs](#plugs)
 + [Autocommands](#autocommands)
 	* [Custom](#custom)
 	* [Control execution](#control-execution)
@@ -621,6 +624,57 @@ Find in which window(s) is displayed a buffer :
 ```vim
 let win_list = win_findbuf(buf_nr)
 ```
+
+# Mappings
+## Command maps
+
+Of course, you can use :
+
+```vim
+" command
+nnoremap <c-right> :tabnext<cr>
+" with <c-u> to avoid things like :'<,'>
+nnoremap <c-right> :<c-u>tabnext<cr>
+" call function
+nnoremap <c-right> :call goto_next_tab()<cr>
+" from insert mode
+inoremap <c-right> <esc>:tabnext<cr>i
+```
+
+but it’soften better to use `<cmd>` :
+
+```vim
+" command, no need to add <c-u>
+nnoremap <c-right> <cmd>tabnext<cr>
+" call function
+nnoremap <c-right> <cmd>call goto_next_tab()<cr>
+" from insert mode, no need to surround with <esc>...i
+inoremap <c-right> <cmd>tabnext<cr>
+```
+
+Advantages :
+
+- execute the command without leaving the mode
+- no need to add `<c-u>` after the colon
+- also works from insert mode without addition
+- faster
+- silent
+
+## Plugs
+
+Define a plug :
+
+```vim
+noremap <plug>(myplugin-function) <cmd>call plugin#file#function()<cr>
+```
+
+and let the user use it for his own map :
+
+```vim
+map <user-key> <plug>(myplugin-function)
+```
+
+This last map must be recursive to work.
 
 # Autocommands
 ## Custom
