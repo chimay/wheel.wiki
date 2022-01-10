@@ -92,6 +92,8 @@ The available actions depend on the buffer type :
 
 A mandala is a synonym for a wheel dedicated buffer.
 
+Wheel manages a ring of dedicated buffers in `g:wheel_mandalas`.
+
 ## Leaf
 
 A leaf is a synonym for a layer in a dedicated buffer.
