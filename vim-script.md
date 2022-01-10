@@ -6,6 +6,10 @@
 + [Numbers](#numbers)
 + [Variables](#variables)
 	* [Local variables](#local-variables)
+	* [List](#list)
+	* [Dictionary](#dictionary)
+	* [Copy](#copy)
+	* [Nested](#nested)
 + [Constants](#constants)
 + [Variable containing code](#variable-containing-code)
 	* [Ex command](#ex-command)
@@ -152,6 +156,126 @@ fun! VimVars ()
 	echo 'count : ' count
 	echo 'v:count : ' v:count
 endfun
+```
+
+## List
+
+```vim
+let list = [3, 4, 5, 6, 7]
+echo list[0]
+echo list[2]
+echo list[-1]
+echo list[-2]
+echo list[1:]
+echo list[:-2]
+echo list[1:3]
+```
+
+## Dictionary
+
+```vim
+" empty
+let dict = {}
+echo dict
+" with some keys & values
+let dict = { 'one' : 'value one', 'two' : 'value 2'}
+echo dict
+" add keys & valuse
+let dict.name = 'john'
+let dict.hobbies = ['tennis', 'music']
+" access values using keys
+echo dict.name
+echo dict['hobbies']
+" using key variable
+let key = 'name'
+echo dict[key]
+let key = 'hobbies'
+echo dict[key]
+" list of keys
+echo keys(dict)
+" list of values
+echo values(dict)
+```
+
+## Copy
+
+By default, list & dictionaries are accessed by reference :
+
+```vim
+" list
+let list = [3, 4, 5, 6, 7]
+let ref = list
+let ref[2] = 100
+echo list
+echo ref
+" dict
+let dict = { 'one' : 'value one', 'two' : 'value 2'}
+let shadow = dict
+let shadow.one = 'changed'
+let shadow['two'] = 'again'
+echo dict
+echo shadow
+```
+
+You can explicitly make a copy :
+
+```vim
+let list = [3, 4, 5, 6, 7]
+let snapshot = copy(list)
+let snapshot[2] = 100
+echo list
+echo snapshot
+" dict
+let dict = { 'one' : 'value one', 'two' : 'value 2'}
+let snapshot = copy(dict)
+let snapshot.one = 'changed'
+let snapshot['two'] = 'again'
+echo dict
+echo snapshot
+```
+
+## Nested
+
+In case of a nested list or dict, `copy()` only copy the first level.
+
+```vim
+let nested_list = [range(1,3), range(2, 10)]
+let shallow = copy(nested_list)
+echo nested_list
+echo shallow
+" modifying first level
+let shallow[0] = ['new', 'list']
+" no change in original
+echo nested_list
+echo shallow
+```
+
+The objects inside it are passed by reference :
+
+```vim
+let nested_list = [range(1,3), range(2, 10)]
+let shallow = copy(nested_list)
+echo nested_list
+echo shallow
+" modifying second level
+let shallow[0][1] = 100
+" the original is modified
+echo nested_list
+echo shallow
+```
+
+To avoid changing the original by mistake, use `deepcopy()` :
+
+```vim
+let nested_list = [range(1,3), range(2, 10)]
+let shallow = deepcopy(nested_list)
+echo nested_list
+echo shallow
+" modifying second level
+let shallow[0][1] = 100
+" the original is intact
+echo nested_list
+echo shallow
 ```
 
 # Constants
