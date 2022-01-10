@@ -526,26 +526,23 @@ Some bindings that you may find useful :
 
 ~~~vim
 " switch to location in wheel index
-nmap <silent> <d-cr> <plug>(wheel-switch-in-index)
+nmap <silent> <d-cr>      <plug>(wheel-prompt-index)
 
 " index of locations in torus > circle > location format
-nmap <silent> <d-x> <plug>(wheel-index-locations)
+nmap <silent> <d-x>       <plug>(wheel-dedibuf-index)
 
 " switch to tab or window
-nmap <silent> <d-b> <plug>(wheel-switch-tabwin)
+nmap <silent> <d-t>       <plug>(wheel-prompt-tabwin)
 
 " alternate
-nmap <silent> <d-^> <plug>(wheel-alternate-other-torus)
+nmap <silent> <d-^>       <plug>(wheel-alternate-other-torus)
 
 " next/previous dedicated buffer
 nmap <silent> <d-space>   <plug>(wheel-mandala-forward)
 nmap <silent> <d-s-space> <plug>(wheel-mandala-backward)
 
 " reorganize tabs & windows (visible buffers)
-nmap <silent> <d-v> <plug>(wheel-reorg-tabwins)
-
-" undo list
-nmap <silent> <d-u> <plug>(wheel-undo-list)
+nmap <silent> <d-r> <plug>(wheel-reorg-tabwins)
 
 " k on the beginning of the buffer -> end
 nmap <silent> k :call wheel#mandala#wrap_up()<cr>
@@ -557,4 +554,3 @@ nmap <silent> <c-l> :nohl<cr><plug>(wheel-spiral-cursor)
 " same in insert mode
 imap <silent> <c-l> <esc>:nohl<cr><plug>(wheel-spiral-cursor)a
 ~~~
-
