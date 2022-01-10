@@ -584,6 +584,9 @@ You can find an exhaustive list of these maps in :
 :help wheel-mappings-exhaustive-list
 ```
 
+It’s also available in the help section of the main or meta menu, as
+`available mappings (plugs)`.
+
 # Other ideas
 
 Some bindings that you may find useful :

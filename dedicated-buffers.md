@@ -13,8 +13,8 @@
 	* [Reload](#reload)
 	* [Quit](#quit)
 + [Buffer ring](#buffer-ring)
-	* [Layer ring](#layer-ring)
-+ [Menu buffers](#menu-buffers)
++ [Layer ring](#layer-ring)
++ [Menu](#menu)
 	* [Action](#action-1)
 	* [Main menu](#main-menu)
 	* [Meta menu](#meta-menu)
@@ -24,6 +24,7 @@
 	* [Menus](#menus)
 	* [Folding](#folding)
 	* [Selection](#selection)
++ [Within the wheel](#within-the-wheel)
 + [Locate](#locate)
 + [Find](#find)
 + [Async find](#async-find)
@@ -71,6 +72,7 @@
 <!-- vim-markdown-toc -->
 
 # Introduction
+
 The available actions depend on the buffer type :
 
 - Menu buffers allow you to launch a wheel function
@@ -181,7 +183,7 @@ Wheel manages a dedicated buffers ring. You can :
 
 A wheel dedicated buffer is also called a mandala.
 
-## Layer ring
+# Layer ring
 
 Each time you launch a wheel function involving a dedicated buffer, a new
 associated layer is added to a stack local to the buffer. You can see it
@@ -201,10 +203,9 @@ So, there are two levels :
 
 A layer in a dedicated buffer is also called a leaf.
 
-# Menu buffers
+# Menu
 
-Each menu has its own dedicated dedicated buffer. You can filter the menu
-lines by entering patterns in insert mode.
+You can filter the menu lines by entering patterns in insert mode.
 
 ## Action
 
@@ -289,9 +290,9 @@ The default mappings launching navigation buffers are :
 - `<M-w><C-space>` : go to current location of the chosen circle
 - `<M-w><S-space>` : go to current location of the chosen torus
 - `<M-w>X`         : index of toruses > circles > locations
-- `<M-w><C-x>`     : index of toruses > circles
 - `<M-w><M-x>`     : index with folds (see below)
-- `<M-w>h`         : history index
+- `<M-w><C-x>`     : index of toruses > circles
+- `<M-w><M-h>`     : history index
 - `<M-w>l`         : search files with `locate`
 - `<M-w>f`         : find files in current directory using `**/*pattern*` glob
 - `<M-w>&f`        : search files with `find` in async mode
@@ -324,6 +325,18 @@ empty folds will be removed.
 Pressing `<Space>` will toggle the selection of the current line. If a
 line is selected, it will begin with an asterisk. You can then open all
 selected files in tabs, splits or vertical splits.
+
+# Within the wheel
+
+The dedicated buffers that allow us to navigate in the wheel are :
+
+- `<M-w><Space>`   : location
+- `<M-w><C-space>` : current location of the chosen circle
+- `<M-w><S-space>` : current location of the chosen torus
+- `<M-w>X`         : index of toruses > circles > locations
+- `<M-w><C-x>`     : index of toruses > circles
+- `<M-w><M-x>`     : index with folds (see below)
+- `<M-w><M-h>`     : history index
 
 # Locate
 
