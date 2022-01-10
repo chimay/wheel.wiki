@@ -272,14 +272,14 @@ To avoid changing the original by mistake, use `deepcopy()` :
 
 ```vim
 let nested_list = [range(1,3), range(2, 10)]
-let shallow = deepcopy(nested_list)
+let deep = deepcopy(nested_list)
 echo nested_list
-echo shallow
+echo deep
 " modifying second level
-let shallow[0][1] = 100
+let deep[0][1] = 100
 " no change in original
 echo nested_list
-echo shallow
+echo deep
 ```
 
 # Constants
