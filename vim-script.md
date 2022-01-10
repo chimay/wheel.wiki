@@ -206,6 +206,7 @@ By default, list & dictionaries are accessed by reference :
 let list = [3, 4, 5, 6, 7]
 let ref = list
 let ref[2] = 100
+" original is modified
 echo list
 echo ref
 " dict
@@ -213,6 +214,7 @@ let dict = { 'one' : 'value one', 'two' : 'value 2'}
 let shadow = dict
 let shadow.one = 'changed'
 let shadow['two'] = 'again'
+" original is modified
 echo dict
 echo shadow
 ```
@@ -223,6 +225,7 @@ You can explicitly make a copy :
 let list = [3, 4, 5, 6, 7]
 let snapshot = copy(list)
 let snapshot[2] = 100
+" no change in original
 echo list
 echo snapshot
 " dict
@@ -230,13 +233,14 @@ let dict = { 'one' : 'value one', 'two' : 'value 2'}
 let snapshot = copy(dict)
 let snapshot.one = 'changed'
 let snapshot['two'] = 'again'
+" no change in original
 echo dict
 echo snapshot
 ```
 
 ## Nested
 
-In case of a nested list or dict, `copy()` only copy the first level.
+In case of a nested list or dict, `copy()` only copy the first level :
 
 ```vim
 let nested_list = [range(1,3), range(2, 10)]
@@ -273,7 +277,7 @@ echo nested_list
 echo shallow
 " modifying second level
 let shallow[0][1] = 100
-" the original is intact
+" no change in original
 echo nested_list
 echo shallow
 ```
