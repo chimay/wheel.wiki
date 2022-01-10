@@ -594,17 +594,20 @@ It’s also available in the help section of the main or meta menu, as
 Some bindings that you may find useful :
 
 ~~~vim
+" jump to current location in wheel
+nmap <silent> <d-$>       <plug>(wheel-sync-down)
+
+" alternate
+nmap <silent> <d-^>       <plug>(wheel-alternate-other-torus)
+
 " switch to location in wheel index
 nmap <silent> <d-cr>      <plug>(wheel-prompt-index)
 
 " index of locations in torus > circle > location format
 nmap <silent> <d-x>       <plug>(wheel-dedibuf-index)
 
-" switch to tab or window
-nmap <silent> <d-t>       <plug>(wheel-prompt-tabwin)
-
-" alternate
-nmap <silent> <d-^>       <plug>(wheel-alternate-other-torus)
+" undo list
+nmap <silent> <d-u>       <plug>(wheel-dedibuf-undo-list)
 
 " next/previous dedicated buffer
 nmap <silent> <d-space>   <plug>(wheel-mandala-forward)
