@@ -34,6 +34,7 @@
 	* [Name](#name)
 	* [Arguments](#arguments)
 	* [Optional arguments](#optional-arguments)
+	* [Autoload](#autoload)
 	* [References](#references)
 	* [Lambda](#lambda)
 	* [Method](#method)
@@ -602,8 +603,21 @@ let list = range(5)
 echo Fun (list, 7)
 ```
 
+## Autoload
+
+It is a good idea to use the autoload feature as much as possible. The
+definition of a function `myfunction` in a file `myfile` located in
+`autoload/myfolder/` looks like :
+
+```vim
+fun! myfolder#myfile#myfunction ()
+	...
+endfun
+```
+
 ## References
 
+Funcref :
 
 ```vim
 let list = range(3)
