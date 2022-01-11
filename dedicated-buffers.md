@@ -287,13 +287,13 @@ The default mappings launching navigation buffers are :
 - `<M-w>l`         : search files with `locate`
 - `<M-w>f`         : find files in current directory using `**/*pattern*` glob
 - `<M-w>&f`        : search files with `find` in async mode
-- `<M-w>u`         : most recently used files not found in wheel (mru)
+- `<M-w><M-u>`     : most recently used files not found in wheel (mru)
+- `<M-w><M-s>`     : occur in current file
+- `<M-w>g`         : grep in circle files
+- `<M-w><M-o>`     : outline headers in circle files
 - `<M-w>b`         : switch to buffer (opened file)
 - `<M-w>V`         : switch to visible buffer in tab & window (plain mode)
 - `<M-w><M-v>`     : switch to visible buffer in tab & window (tree fold mode)
-- `<M-w>s`         : occur in current file
-- `<M-w>g`         : grep in circle files
-- `<M-w><M-o>`     : outline headers in circle files
 - `<M-w><M-'>`     : markers
 - `<M-w><M-j>`     : jumps list
 - `<M-w>,`         : changes list
@@ -382,7 +382,7 @@ You can stop the process by using `<c-s>` in the dedicated buffer.
 
 Open file in Most Recently Used file list.
 
-The default mapping is `<M-w>u`.
+The default mapping is `<M-w><M-u>`.
 
 # Tabs & windows
 
@@ -401,7 +401,7 @@ The default mapping is `<M-w><M-v>`.
 
 List of lines matching a pattern.
 
-The default mapping is `<M-w>s`.
+The default mapping is `<M-w><M-s>`.
 
 # Grep buffer
 

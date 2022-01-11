@@ -12,6 +12,8 @@
 	* [Rename the current location](#rename-the-current-location)
 + [Switch](#switch)
 	* [Switch element in the wheel](#switch-element-in-the-wheel)
+	* [Switch file](#switch-file)
+	* [Switch inside file](#switch-inside-file)
 	* [Switch buffer](#switch-buffer)
 	* [Switch in (neo)vim lists](#switch-in-neovim-lists)
 	* [Switch dedicated buffer](#switch-dedicated-buffer)
@@ -85,6 +87,18 @@ The completion is the same as for adding a location.
 | multi switch      | toruses, circles & locations | `<M-w><M-Enter>` |
 | switch in index   | index entries                | `<M-w>x`         |
 | switch in history | history entries              | `<M-w>h`         |
+
+## Switch file
+
+| Function         | Completion list                     | Default binding |
+| ---------------- | ----------------------------------- | --------------- |
+| switch mru file  | most recently used, non wheel files | <M-w>u          |
+
+## Switch inside file
+
+| Function         | Completion list                   | Default binding |
+| ---------------- | --------------------------------- | --------------- |
+| switch line      | lines of current buffer           | <M-w>s          |
 
 ## Switch buffer
 

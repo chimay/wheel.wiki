@@ -251,14 +251,14 @@ Dedicated buffers :
 | `l`      | `<M-w>l`            | Search files with locate                    |
 | `f`      | `<M-w>f`            | Find files in current directory using glob  |
 | `&f`     | `<M-w>&f`           | Search files with find in async mode        |
-| `u`      | `<M-w>u`            | Most recently used files not found in wheel |
+| `u`      | `<M-w><M-u>`        | Most recently used files not found in wheel |
 | `b`      | `<M-w>b`            | Buffers (opened files)                      |
 
 ## Search inside files
 
 | Prefix + | With default prefix | Action                               |
 | -------- | ------------------- | ------------------------------------ |
-| `s`      | `<M-w>s`            | Search lines in current file         |
+| `<M-s>`  | `<M-w><M-s>`        | Search lines in current file         |
 | `g`      | `<M-w>g`            | Search in circle files with grep     |
 | `<M-o>`  | `<M-w><M-o>`        | Outline : folds, markdown, org mode  |
 
@@ -426,7 +426,8 @@ adapt them to your taste and add them to your init file.
 | `<M-C-b>`         | All buffers, including unlisted ones          |
 | `<M-v>`           | Go to tabs & windows, prompt mode             |
 | `<M-C-v>`         | Tabs & windows in tree mode : visible buffers |
-| `<M-s>`           | Occur in current file                         |
+| `<M-s>`           | Occur in current file, prompting function     |
+| `<M-c-s>`         | Occur in current file, dedicated buffer       |
 | `<M-g>`           | Grep in current circle files                  |
 | `<M-o>`           | Outline in current circle files               |
 | `<M-singlequote>` | Markers, prompting function                   |
@@ -497,7 +498,8 @@ exe nmap '<m-c-h>       <plug>(wheel-dedibuf-history)'
 exe nmap '<m-l>          <plug>(wheel-dedibuf-locate)'
 exe nmap '<m-f>          <plug>(wheel-dedibuf-find)'
 exe nmap '<m-c-f>        <plug>(wheel-dedibuf-async-find)'
-exe nmap '<m-u>          <plug>(wheel-dedibuf-mru)'
+exe nmap '<m-u>          <plug>(wheel-prompt-mru)'
+exe nmap '<m-c-u>        <plug>(wheel-dedibuf-mru)'
 " Buffers
 exe nmap '<m-b>          <plug>(wheel-prompt-buffers)'
 exe nmap '<m-s-b>        <plug>(wheel-dedibuf-buffers)'
@@ -506,7 +508,8 @@ exe nmap '<m-c-b>        <plug>(wheel-dedibuf-buffers-all)'
 exe nmap '<m-v>          <plug>(wheel-prompt-tabwin)'
 exe nmap '<m-c-v>        <plug>(wheel-dedibuf-tabwins-tree)'
 " Search inside files
-exe nmap '<m-s>          <plug>(wheel-dedibuf-occur)'
+exe nmap '<m-s>          <plug>(wheel-prompt-occur)'
+exe nmap '<m-c-s>        <plug>(wheel-dedibuf-occur)'
 exe nmap '<m-g>          <plug>(wheel-dedibuf-grep)'
 exe nmap '<m-o>          <plug>(wheel-dedibuf-outline)'
 " (neo)vim lists
@@ -530,7 +533,7 @@ exe nmap '<m-c-r>        <plug>(wheel-dedibuf-reorg-tabwins)'
 " grep edit
 exe nmap '<m-c-g>        <plug>(wheel-dedibuf-grep-edit)'
 " Undo list
-exe nmap '<m-c-u>        <plug>(wheel-dedibuf-undo-list)'
+exe nmap '<m-s-u>        <plug>(wheel-dedibuf-undo-list)'
 " Command
 exe nmap '<m-!>          <plug>(wheel-dedibuf-command)'
 exe nmap '<m-&>          <plug>(wheel-dedibuf-async)'
