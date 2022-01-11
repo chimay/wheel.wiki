@@ -114,6 +114,7 @@ You can switch :
 - circle with `<M-w><C-Enter>`
 - torus with `<M-w><S-Enter>`
 - to any location in the wheel index with `<M-w>x`
+- to any circle in the wheel index with `<M-w><C-x>`
 
 A completion is available, see [completion](completion).
 

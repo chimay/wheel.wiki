@@ -72,6 +72,7 @@
 - circle : `<M-w><C-Space>`
 - torus : `<M-w><S-Space>`
 - location in index : `<M-w>x`
+- circle in index : `<M-w><C-x>`
 - location in history : `<M-w>h`
 
 # Info

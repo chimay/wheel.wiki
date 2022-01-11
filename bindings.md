@@ -169,6 +169,7 @@ Prompting functions :
 | `<S-CR>`  | `<M-w><S-Enter>`    | Switch to torus                          |
 | `<M-CR>`  | `<M-w><M-Enter>`    | Switch to torus, circle & location       |
 | `x`       | `<M-w>x`            | Switch location in index                 |
+| `<C-x>`   | `<M-w><C-x>`        | Switch circle in index                   |
 | `h`       | `<M-w>h`            | History index                            |
 
 Dedicated buffers :
@@ -179,8 +180,8 @@ Dedicated buffers :
 | `<C-Space>` | `<M-w><C-Space>`    | Go to circle                             |
 | `<S-Space>` | `<M-w><S-Space>`    | Go to torus                              |
 | `X`         | `<M-w>X`            | Index of toruses > circles > locations   |
-| `<C-x>`     | `<M-w><C-x>`        | Index of toruses > circles               |
 | `<M-x>`     | `<M-w><M-x>`        | Treeish index with folds                 |
+| `<M-S-x>`   | `<M-w><M-S-x>`      | Index of toruses > circles               |
 | `<M-h>`     | `<M-w><M-h>`        | History index                            |
 
 ## Rename

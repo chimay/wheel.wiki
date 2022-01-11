@@ -79,14 +79,15 @@ The completion is the same as for adding a location.
 # Switch
 ## Switch element in the wheel
 
-| Function          | Completion list              | Default binding  |
-| ---------------   | ---------------------------- | ---------------- |
-| switch location   | locations of current circle  | `<M-w><Enter>`   |
-| switch circle     | circles of the current torus | `<M-w><C-Enter>` |
-| switch torus      | toruses in the wheel         | `<M-w><S-Enter>` |
-| multi switch      | toruses, circles & locations | `<M-w><M-Enter>` |
-| switch in index   | index entries                | `<M-w>x`         |
-| switch in history | history entries              | `<M-w>h`         |
+| Function                 | Completion list              | Default binding  |
+| ------------------------ | ---------------------------- | ---------------- |
+| switch location          | locations of current circle  | `<M-w><Enter>`   |
+| switch circle            | circles of the current torus | `<M-w><C-Enter>` |
+| switch torus             | toruses in the wheel         | `<M-w><S-Enter>` |
+| multi switch             | toruses, circles & locations | `<M-w><M-Enter>` |
+| switch location in index | index locations              | `<M-w>x`         |
+| switch circle in index   | index circles                | `<M-w><C-x>`     |
+| switch in history        | history entries              | `<M-w>h`         |
 
 ## Switch file
 

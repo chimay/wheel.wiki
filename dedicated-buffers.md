@@ -282,7 +282,7 @@ The default mappings launching navigation buffers are :
 - `<M-w><S-space>` : go to current location of the chosen torus
 - `<M-w>X`         : index of toruses > circles > locations
 - `<M-w><M-x>`     : index with folds (see below)
-- `<M-w><C-x>`     : index of toruses > circles
+- `<M-w><M-S-x>`   : index of toruses > circles
 - `<M-w><M-h>`     : history index
 - `<M-w>l`         : search files with `locate`
 - `<M-w>f`         : find files in current directory using `**/*pattern*` glob
@@ -325,8 +325,8 @@ The dedicated buffers that allow us to navigate in the wheel are :
 - `<M-w><C-space>` : current location of the chosen circle
 - `<M-w><S-space>` : current location of the chosen torus
 - `<M-w>X`         : index of toruses > circles > locations
-- `<M-w><C-x>`     : index of toruses > circles
 - `<M-w><M-x>`     : index with folds (see below)
+- `<M-w><M-S-x>`   : index of toruses > circles
 - `<M-w><M-h>`     : history index
 
 # Locate
