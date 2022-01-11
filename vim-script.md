@@ -615,6 +615,8 @@ fun! myfolder#myfile#myfunction ()
 endfun
 ```
 
+The `autoload/myfolder` has to be somewhere in your `runtimepath`.
+
 ## References
 
 Funcref :
