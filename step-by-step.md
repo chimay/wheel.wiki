@@ -194,4 +194,4 @@ For instance, `pro fol<tab>` gives me the function
 You can also search for a tag in a dedicated buffer with `<M-w><M-t>`.
 
 There are also functions for native vim list, like marks, jumps or
-changes. See the [switching prompt functions](prompting-functions#switch).
+changes. See the [switching prompting functions](prompting-functions#switch).
