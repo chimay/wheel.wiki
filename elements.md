@@ -118,4 +118,4 @@ manually launch the sync-up process. The default mapping is :
 <M-w><M-$>
 ```
 
-This process can be partly automated, see [autocommands](#auto-follow).
+This process can be partly automated, see the [follow autocommand](autocommands#auto-follow).
