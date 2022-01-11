@@ -410,12 +410,12 @@ adapt them to your taste and add them to your init file.
 | `<M-Enter>`       | Prompt for a location to switch to            |
 | `<C-Enter>`       | Prompt for a circle to switch to              |
 | `<S-Enter>`       | Prompt for a torus to switch to               |
-| `<M-C-Enter>`     | Prompt for an index entry to switch to        |
+| `<M-x>`           | Prompt for an index entry to switch to        |
 | `<Space>`         | Choose location in dedicated buffer           |
 | `<C-Space>`       | Choose circle in dedicated buffer             |
 | `<S-Space>`       | Choose torus in dedicated buffer              |
-| `<M-x>`           | Choose element in wheel folding tree          |
-| `<M-C-x>`         | Index of toruses > circles > locations        |
+| `<M-C-x>`         | Choose element in wheel folding tree          |
+| `<M-S-x>`         | Index of toruses > circles > locations        |
 | `<M-h>`           | History index                                 |
 | `<M-l>`           | Locate                                        |
 | `<M-f>`           | Find                                          |
@@ -486,13 +486,13 @@ exe nmap '<m-c-^>        <plug>(wheel-alternate-same-torus-other-circle)'
 exe nmap '<m-cr>        <plug>(wheel-prompt-location)'
 exe nmap '<c-cr>        <plug>(wheel-prompt-circle)'
 exe nmap '<s-cr>        <plug>(wheel-prompt-torus)'
-exe nmap '<m-c-cr>      <plug>(wheel-prompt-index)'
+exe nmap '<m-x>         <plug>(wheel-prompt-index)'
 exe nmap '<m-h>         <plug>(wheel-prompt-history)'
 exe nmap '<space>       <plug>(wheel-dedibuf-location)'
 exe nmap '<c-space>     <plug>(wheel-dedibuf-circle)'
 exe nmap '<s-space>     <plug>(wheel-dedibuf-torus)'
-exe nmap '<m-x>         <plug>(wheel-dedibuf-tree)'
-exe nmap '<m-c-x>       <plug>(wheel-dedibuf-index)'
+exe nmap '<m-c-x>       <plug>(wheel-dedibuf-tree)'
+exe nmap '<m-s-x>       <plug>(wheel-dedibuf-index)'
 exe nmap '<m-c-h>       <plug>(wheel-dedibuf-history)'
 " Search for files
 exe nmap '<m-l>          <plug>(wheel-dedibuf-locate)'
@@ -602,9 +602,6 @@ nmap <silent> <d-$>       <plug>(wheel-sync-down)
 
 " alternate
 nmap <silent> <d-^>       <plug>(wheel-alternate-other-torus)
-
-" switch to location in wheel index
-nmap <silent> <d-cr>      <plug>(wheel-prompt-index)
 
 " index of locations in torus > circle > location format
 nmap <silent> <d-x>       <plug>(wheel-dedibuf-index)

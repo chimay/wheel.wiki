@@ -192,3 +192,6 @@ For instance, `pro fol<tab>` gives me the function
 `wheel#projection#follow` straight away. Warp speed, Scotty.
 
 You can also search for a tag in a dedicated buffer with `<M-w><M-t>`.
+
+There are also functions for native vim list, like marks, jumps or
+changes. See [prompting-functions](#switch).

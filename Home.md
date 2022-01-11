@@ -2,7 +2,7 @@
 
 [[step-by-step]]
 
-[[operate-on-elements]]
+[[elements]]
 
 [[completion]]
 
