@@ -240,10 +240,10 @@ let g:wheel_config.message = 'multi-line'
 Defaults to `one-line`.
 
 if you set this option to multi-line, I recommend you set `'cmdheight'`
-option to a minimum of 2 :
+option to a minimum of 3 :
 
 ```vim
-    set cmdheight=2
+    set cmdheight=3
 ```
 
 # Max number of elements in history
