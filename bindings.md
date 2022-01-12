@@ -326,7 +326,7 @@ Dedicated buffers :
 
 | Prefix + | With default prefix | Action     |
 | -------- | ------------------- | ---------- |
-| `<M-u>`    | `<M-w><M-u>`          | Undo list  |
+| `<M-u>`  | `<M-w>U`            | Undo list  |
 
 ## Command output buffer
 
