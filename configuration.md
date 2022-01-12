@@ -239,8 +239,8 @@ let g:wheel_config.message = 'multi-line'
 
 Defaults to `one-line`.
 
-if you set this option to multi-line, I recommend you set |'cmdheight'| to
-a minimum of 2 :
+if you set this option to multi-line, I recommend you set `'cmdheight'`
+option to a minimum of 2 :
 
 ```vim
     set cmdheight=2
