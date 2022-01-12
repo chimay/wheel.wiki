@@ -4,7 +4,7 @@
 
 + [Plugin](#plugin)
 + [After](#after)
-+ [Autoload files](#autoload-files)
++ [Autoload](#autoload)
 
 <!-- vim-markdown-toc -->
 
@@ -22,7 +22,7 @@ after/plugin/wheel.vim :
 
 - link keys to `<plug>` maps
 
-# Autoload files
+# Autoload
 
 Here is a list of files in `autoload/wheel/`, and a brief description
 of the modules within them.
@@ -37,7 +37,6 @@ of the modules within them.
 | checknfix.vim     | Check & fix variables                                   |
 | clipper.vim       | Yank buffers                                            |
 | codex.vim         | Yank wheel                                              |
-| completelist.vim  | List completion functions                               |
 | complete.vim      | Completion functions                                    |
 | crystal.vim       | Internal variables                                      |
 | cuboctahedron.vim | Reshaping : reorder, reorganize                         |
