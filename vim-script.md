@@ -5,7 +5,9 @@
 + [Help](#help)
 + [Numbers](#numbers)
 + [Variables](#variables)
-	* [Local variables](#local-variables)
+	* [Global variable](#global-variable)
+	* [Function local variables](#function-local-variables)
+	* [Buffer local variable](#buffer-local-variable)
 	* [List](#list)
 	* [Dictionary](#dictionary)
 	* [Copy](#copy)
@@ -125,7 +127,16 @@ echo str2nr(string)
 ```
 
 # Variables
-## Local variables
+## Global variable
+
+You can define and access global vars with the `g:` prefix :
+
+```vim
+let g:var = 'global var content'
+echo g:var
+```
+
+## Function local variables
 
 Most of the time, variables used inside a function are local, even
 without the `l:` prefix :
@@ -157,6 +168,18 @@ fun! VimVars ()
 	echo 'count : ' count
 	echo 'v:count : ' v:count
 endfun
+```
+
+## Buffer local variable
+
+You can define and access buffer local vars with the `b:` prefix :
+
+```vim
+let b:var = 'buffer local var content'
+echo b:var
+buffer #
+" throws an error
+echo b:var
 ```
 
 ## List
