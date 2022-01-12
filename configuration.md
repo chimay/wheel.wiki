@@ -2,7 +2,6 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Vim options](#vim-options)
 + [Dictionary](#dictionary)
 + [File](#file)
 + [Autoread](#autoread)
@@ -17,6 +16,7 @@
 + [Project markers](#project-markers)
 + [Locate database](#locate-database)
 + [Grep ex command](#grep-ex-command)
++ [Messages](#messages)
 + [Max number of elements in history](#max-number-of-elements-in-history)
 + [Max number of elements in input history](#max-number-of-elements-in-input-history)
 + [Max number of elements in mru](#max-number-of-elements-in-mru)
@@ -33,12 +33,6 @@
 + [Example](#example)
 
 <!-- vim-markdown-toc -->
-
-# Vim options
-
-To facilitate the navigation between buffers, the following vim options
-can be useful :
-
 ~~~vim
 set hidden
 set bufhidden=hide
@@ -233,6 +227,25 @@ let g:wheel_config.grep = 'grep'
 
 Defaults to internal vimgrep, in case external grep is not available.
 
+# Messages
+
+Whether you accept multi-line messages or not :
+
+```vim
+let g:wheel_config.message = 'one-line'
+" or
+let g:wheel_config.message = 'multi-line'
+```
+
+Defaults to `one-line`.
+
+if you set this option to multi-line, I recommend you set |'cmdheight'| to
+a minimum of 2 :
+
+```vim
+    set cmdheight=2
+```
+
 # Max number of elements in history
 
 Maximum number of elements in the wheel history :
@@ -366,6 +379,8 @@ let g:wheel_config.project_markers = ['.git', '.racine-projet']
 let g:wheel_config.locate_db = '~/racine/index/locate/racine.db'
 " Grep command : :grep or :vimpgrep
 let g:wheel_config.grep = 'grep'
+" Wheel message : all in one-line or accept multi-line
+let g:wheel_config.message = 'one-line'
 
 " Maximum number of elements in history
 let g:wheel_config.maxim.history = 50
