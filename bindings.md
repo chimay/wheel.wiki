@@ -261,7 +261,7 @@ Dedicated buffers :
 | -------- | ------------------- | ------------------------------------ |
 | `<M-s>`  | `<M-w><M-s>`        | Search lines in current file         |
 | `g`      | `<M-w>g`            | Search in circle files with grep     |
-| `<M-o>`  | `<M-w><M-o>`        | Outline : folds, markdown, org mode  |
+| `o`      | `<M-w>o`            | Outline : folds, markdown, org mode  |
 
 ## Buffers
 

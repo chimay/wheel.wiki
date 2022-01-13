@@ -290,7 +290,7 @@ The default mappings launching navigation buffers are :
 - `<M-w><M-u>`     : most recently used files not found in wheel (mru)
 - `<M-w><M-s>`     : occur in current file
 - `<M-w>g`         : grep in circle files
-- `<M-w><M-o>`     : outline headers in circle files
+- `<M-w>o`         : outline headers in circle files
 - `<M-w>b`         : switch to buffer (opened file)
 - `<M-w>V`         : switch to visible buffer in tab & window (plain mode)
 - `<M-w><M-v>`     : switch to visible buffer in tab & window (tree fold mode)
@@ -420,7 +420,7 @@ The context menu contains :
 
 # Outline
 
-The default mapping is `<M-w><M-o>`.
+The default mapping is `<M-w>o`.
 
 An outline buffer is a grep buffer where all your headers are displayed. You
 can choose between the following header formats :
