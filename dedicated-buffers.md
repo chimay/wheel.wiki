@@ -511,9 +511,9 @@ lines, Wheel will refuse to apply your change.
 
 The default mappings launching reordering buffers are :
 
-- `<M-w>o`     : reorder locations
-- `<M-w><C-o>` : reorder circles
-- `<M-w>O`     : reorder toruses
+- `<M-w>@o`     : reorder locations
+- `<M-w>@<C-o>` : reorder circles
+- `<M-w>@O`     : reorder toruses
 
 ## Menus
 

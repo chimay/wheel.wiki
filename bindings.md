@@ -240,9 +240,9 @@ Dedicated buffers :
 
 | Prefix +   | With default prefix   | Action                                   |
 | ---------- | --------------------- | ---------------------------------------- |
-| `o`        | `<M-w>o`              | Reorder locations in current circle      |
-| `<C-o>`    | `<M-w><C-o>`          | Reorder circles in current torus         |
-| `O`        | `<M-w>O`              | Reorder toruses in wheel                 |
+| `@o`       | `<M-w>@o`             | Reorder locations in current circle      |
+| `@<C-o>`   | `<M-w>@<C-o>`         | Reorder circles in current torus         |
+| `@O`       | `<M-w>@O`             | Reorder toruses in wheel                 |
 
 # Level 2
 ## Search for files
