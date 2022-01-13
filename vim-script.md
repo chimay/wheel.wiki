@@ -36,6 +36,8 @@
 	* [Name](#name)
 	* [Arguments](#arguments)
 	* [Optional arguments](#optional-arguments)
+		- [Named optional argument](#named-optional-argument)
+		- [Anonymous optional arguments](#anonymous-optional-arguments)
 	* [Autoload](#autoload)
 	* [References](#references)
 	* [Lambda](#lambda)
@@ -51,6 +53,7 @@
 	* [Find a window](#find-a-window)
 + [Mappings](#mappings)
 	* [Command maps](#command-maps)
+	* [Expression](#expression-1)
 	* [Plugs](#plugs)
 + [Autocommands](#autocommands)
 	* [Custom](#custom)
@@ -606,8 +609,22 @@ echo list
 ```
 
 ## Optional arguments
+### Named optional argument
 
-Variables linked to optional arguments :
+YOu can give a name to an optional argument :
+
+```vim
+fun! Fun (optional = 'default value')
+	return a:optional
+endfun
+echo Fun ()
+echo Fun ('another value')
+```
+
+### Anonymous optional arguments
+
+Optional arguments can be defined with the three dots syntax `Fun(...)`.
+You can access them with these special variables :
 
 - a:0 : number of optional args
 - a:1 : first optional arg
@@ -615,7 +632,7 @@ Variables linked to optional arguments :
 - ...
 - a:000 : list of optional args
 
-Pass the optional arguments of a function to another one :
+Application : pass the optional arguments of a function to another one :
 
 ```vim
 fun! Fun (...)
@@ -854,6 +871,28 @@ Advantages :
 - also works from insert mode without addition
 - faster
 - silent
+
+## Expression
+
+An expression map is an indirect one : it calls the function given on
+the rhs to obtain the actual rhs of the map.
+
+Example : if we define the function :
+
+```vim
+fun! TakeFive ()
+	return '5j'
+endfun
+```
+
+and the map :
+
+```vim
+nnoremap <expr> <F3> TakeFive()
+```
+
+hitting `<F3>` will move the cursor down five lines.
+
 
 ## Plugs
 
