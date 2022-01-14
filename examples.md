@@ -79,7 +79,7 @@ We open the narrow circle buffer with `<M-w>-c`and run a substitution :
 :%s/old_var_name/new_var_name/g
 ```
 
-to replace all the occurences of the old var name. Then, just |:write|
+to replace all the occurences of the old var name. Then, just `:write`
 the buffer to apply these changes to all your shell scripts.
 
 ## Replace everywhere, except in a given file
