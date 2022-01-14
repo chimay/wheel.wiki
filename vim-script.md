@@ -3,6 +3,7 @@
 <!-- vim-markdown-toc GFM -->
 
 + [Help](#help)
++ [Expression](#expression)
 + [Numbers](#numbers)
 + [Variables](#variables)
 	* [Global variable](#global-variable)
@@ -15,7 +16,7 @@
 + [Constants](#constants)
 + [Variable containing code](#variable-containing-code)
 	* [Ex command](#ex-command)
-	* [Expression](#expression)
+	* [Expression](#expression-1)
 	* [Normal mode](#normal-mode)
 	* [Pointer : variable name](#pointer--variable-name)
 + [File system](#file-system)
@@ -53,7 +54,7 @@
 	* [Find a window](#find-a-window)
 + [Mappings](#mappings)
 	* [Command maps](#command-maps)
-	* [Expression](#expression-1)
+	* [Expression](#expression-2)
 	* [Plugs](#plugs)
 + [Autocommands](#autocommands)
 	* [Custom](#custom)
@@ -104,6 +105,31 @@ Finally, the reference :
 ```vim
 :help help
 :help help-context
+```
+
+# Expression
+
+The command `:let` evaluate an expression and assign the result :
+
+```vim
+let list = range(5)
+echo list
+```
+
+The command `:eval` evaluate an expression without assigning the result :
+
+```vim
+let list = range(5)
+eval list->add(10)
+echo list
+```
+
+The command `:call` calls a function, without assigning the result :
+
+```vim
+let list = range(5)
+call add(list, 10)
+echo list
 ```
 
 # Numbers
@@ -357,6 +383,7 @@ let new_list = eval(str)
 " returns 3 = list
 echo type(new_list)
 ```
+
 ## Normal mode
 
 With `:normal` :
