@@ -321,6 +321,20 @@ Dedicated buffers :
 | `<M-r>`  | `<M-w><M-r>`        | Reorganize wheel elements |
 | `<C-r>`  | `<M-w><C-r>`        | Reorganize tabs & windows |
 | `<M-g>`  | `<M-w><M-g>`        | Grep edit mode            |
+| `-%`     | `<M-w>-%`           | Narrow current file       |
+| `-c`     | `<M-w>-c`           | Narrow all circle files   |
+
+Operator command, waiting for a move :
+
+| Prefix + | With default prefix | Action               |
+| -------- | ------------------- | -------------------- |
+| `--`     | `<M-w>--`           | Narrow current file  |
+
+Visual mode :
+
+| Prefix + | With default prefix | Action               |
+| -------- | ------------------- | -------------------- |
+| `--`     | `<M-w>--`           | Narrow current file  |
 
 ## Undo
 
@@ -444,6 +458,8 @@ adapt them to your taste and add them to your init file.
 | `<M-r>`           | Reorganize wheel elements                     |
 | `<M-C-r>`         | Reorganize tabs and windows                   |
 | `<M-C-g>`         | Grep in edit mode                             |
+| `<M-n>`           | Narrow current file                           |
+| `<M-C-n>`         | Narrow all circle files                       |
 | `<M-C-u>`         | Undo list                                     |
 | `<M-!>`           | Buffer with output of ex or shell command     |
 | `<M-&>`           | Async shell command in dedicated buffer       |
