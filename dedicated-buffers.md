@@ -774,6 +774,10 @@ Default mappings :
   + in visual mode : open a narrow buffer with the visual range
 - `<M-w>-%` : open a narrow buffer with the entire original file content
 
+Actions :
+
+- `<M-s>` : substitute a pattern by a replacement
+
 Fields :
 
 This buffer displays the following columns :
@@ -790,6 +794,10 @@ Be aware that only the visible lines will be reflected to the original
 file : this is intended.
 
 Default mapping : `<M-w>-c`
+
+Actions :
+
+- `<M-s>` : substitute a pattern by a replacement
 
 Fields :
 
