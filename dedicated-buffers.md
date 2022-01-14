@@ -65,7 +65,6 @@
 + [Grep edit mode](#grep-edit-mode)
 + [Narrow](#narrow)
 	* [Current file](#current-file)
-	* [Default mappings](#default-mappings)
 	* [All circle files](#all-circle-files)
 + [Undo list](#undo-list)
 	* [Diff mode](#diff-mode)
@@ -675,16 +674,21 @@ Anyway, it's always a good thing to do a backup of your files first,
 or even better, to work within a VCS repository, like git.
 
 # Narrow
-
 ## Current file
 
-This buffer lets you filter and edit filtered lines. Just `:write` the
-buffer to propagate your changes to the original file.
+This buffer lets you filter and edit filtered lines.
+
+To let you edit the buffer as usual :
+
+- `i` and `a` are not mapped : press `<M-i>` or `<Ins>` instead
+- `<esc>` are `<space>` are not mapped, press `<enter>` instead
+
+Just `:write` the buffer to propagate your changes to the original file.
 
 Be aware that only the visible lines will be reflected to the original
 file : this is intended.
 
-## Default mappings
+Default mappings :
 
 - `<M-w>--` : depends on the mode :
   + in normal mode : waits for a movement or a `text-objects` to select

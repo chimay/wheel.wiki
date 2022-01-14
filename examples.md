@@ -4,8 +4,10 @@
 
 + [Display some locations in tabs](#display-some-locations-in-tabs)
 + [Display matching files in splits](#display-matching-files-in-splits)
-+ [Search and replace](#search-and-replace)
++ [Search and replace in grep edit mode](#search-and-replace-in-grep-edit-mode)
 	* [Replace everywhere, except in a given file](#replace-everywhere-except-in-a-given-file)
++ [Search and replace in narrow circle mode](#search-and-replace-in-narrow-circle-mode)
+	* [Replace everywhere, except in a given file](#replace-everywhere-except-in-a-given-file-1)
 + [Add a tab with a similar file](#add-a-tab-with-a-similar-file)
 + [List all tags of a kind](#list-all-tags-of-a-kind)
 
@@ -19,14 +21,14 @@ locations you want and press `t`
 # Display matching files in splits
 
 - `<M-w><space>` to launch the location navigator
-- `i` to go to insert mode
+- `i` to go to insert mode & filter line
 - enter the pattern you want
   + e.g. `\.vim$` if all your vim locations end with `.vim`
 - `<enter>` to validate the pattern
 - `*` to select all the visible (filtered) locations
 - `v` to open all selected locations in vertical splits
 
-# Search and replace
+# Search and replace in grep edit mode
 
 Let's say you want to refactory some shell scripts, and replace
 `old_var_name` by `new_var_name`.
@@ -64,9 +66,28 @@ You can of course reuse the `shell` group for later refactoring.
 Simply use the `:global` command in invert mode `:vglobal` (|:v| in
 short form) in combination with `:substitute` :
 
+SEARCH AND REPLACE WITH NARROW CIRCLE    *wheel-examples-search-replace-narrow*
 ```vim
 :v/my_file/s/old_var_name/new_var_name/g
 ```
+
+# Search and replace in narrow circle mode
+
+We open the narrow circle buffer with `<M-w>-c`and run a substitution : >
+
+    :%s/old_var_name/new_var_name/g
+<
+
+to replace all the occurences of the old var name. Then, just |:write|
+the buffer to apply these changes to all your shell scripts.
+
+## Replace everywhere, except in a given file
+
+Once in the narrow buffer, press `<m-i>`, insert `!my_file` and press
+`<enter>` to apply the filter.
+
+You can then run a substitute on the visible lines and propagate your
+changes by writing the buffer.
 
 # Add a tab with a similar file
 
