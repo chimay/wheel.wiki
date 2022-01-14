@@ -442,7 +442,7 @@ adapt them to your taste and add them to your init file.
 | `<M-v>`           | Go to tabs & windows, prompt mode             |
 | `<M-C-v>`         | Tabs & windows in tree mode : visible buffers |
 | `<M-o>`           | Occur in current file, prompting function     |
-| `<M-c-o>`         | Occur in current file, dedicated buffer       |
+| `<M-C-o>`         | Occur in current file, dedicated buffer       |
 | `<M-g>`           | Grep in current circle files                  |
 | `<M-S-o>`         | Outline in current circle files               |
 | `<M-singlequote>` | Markers, prompting function                   |
