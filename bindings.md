@@ -461,6 +461,9 @@ mapping level to less than 10, then copy and adapt the following lines :
 
 ~~~vim
 let nmap = 'nmap <silent>'
+let vmap = 'vmap <silent>'
+let nmap_expr = 'nnoremap <expr>'
+
 " Menus
 exe nmap '<m-m>          <plug>(wheel-menu-main)'
 exe nmap '<m-=>          <plug>(wheel-menu-meta)'
@@ -532,8 +535,11 @@ exe nmap '<m-p>          <plug>(wheel-dedibuf-yank-plain)'
 exe nmap '<m-r>          <plug>(wheel-dedibuf-reorganize)'
 " tabs & windows : visible buffers
 exe nmap '<m-c-r>        <plug>(wheel-dedibuf-reorg-tabwins)'
-" grep edit
+" Grep edit
 exe nmap '<m-c-g>        <plug>(wheel-dedibuf-grep-edit)'
+" Narrow
+exe nmap_expr '<m-n>     wheel#polyphony#operator()'
+exe nmap '<m-c-n>        <plug>(wheel-dedibuf-narrow-circle)'
 " Undo list
 exe nmap '<m-s-u>        <plug>(wheel-dedibuf-undo-list)'
 " Command

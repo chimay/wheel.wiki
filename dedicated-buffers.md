@@ -27,10 +27,11 @@
 + [Find](#find)
 + [Async find](#async-find)
 + [MRU](#mru)
++ [Buffers](#buffers)
 + [Tabs & windows](#tabs--windows)
 + [Tabs and windows in tree mode](#tabs-and-windows-in-tree-mode)
 + [Occur](#occur)
-+ [Grep buffer](#grep-buffer)
++ [Grep](#grep)
 	* [Context menu](#context-menu)
 + [Outline](#outline)
 + [Markers](#markers)
@@ -62,6 +63,10 @@
 	* [Menus](#menus-6)
 	* [From context menu](#from-context-menu)
 + [Grep edit mode](#grep-edit-mode)
++ [Narrow](#narrow)
+	* [Current file](#current-file)
+	* [Default mappings](#default-mappings)
+	* [All circle files](#all-circle-files)
 + [Undo list](#undo-list)
 	* [Diff mode](#diff-mode)
 + [Command output](#command-output)
@@ -384,6 +389,12 @@ Open file in Most Recently Used file list.
 
 The default mapping is `<M-w><M-u>`.
 
+# Buffers
+
+Go to buffer.
+
+The default mapping is `<M-w><M-b>`.
+
 # Tabs & windows
 
 Switch to visible buffer, displayed in a tab or window.
@@ -403,7 +414,7 @@ List of lines matching a pattern.
 
 The default mapping is `<M-w><M-s>`.
 
-# Grep buffer
+# Grep
 
 The default mapping is `<M-w>g`.
 
@@ -662,6 +673,35 @@ Default mapping : `<M-w><M-g>`
 
 Anyway, it's always a good thing to do a backup of your files first,
 or even better, to work within a VCS repository, like git.
+
+# Narrow
+
+## Current file
+
+This buffer lets you filter and edit filtered lines. Just `:write` the
+buffer to propagate your changes to the original file.
+
+Be aware that only the visible lines will be reflected to the original
+file : this is intended.
+
+## Default mappings
+
+- `<M-w>--` : depends on the mode :
+  + in normal mode : waits for a movement or a `text-objects` to select
+    the range used in the narrow buffer
+  + in visual mode : open a narrow buffer with the visual range
+- `<M-w>-%` : open a narrow buffer with the entire original file content
+
+## All circle files
+
+This is similar as the grep edit mode, but it provides a powerful filter
+in the first line. You can narrow down the lines as much as you want
+before editing and propagate your changes.
+
+Be aware that only the visible lines will be reflected to the original
+file : this is intended.
+
+Default mapping : `<M-w>-c`
 
 # Undo list
 
