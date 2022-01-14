@@ -73,8 +73,8 @@ SEARCH AND REPLACE WITH NARROW CIRCLE    *wheel-examples-search-replace-narrow*
 
 # Search and replace in narrow circle mode
 
-We open the narrow circle buffer with `<M-w>-c` and run a substitution,
-either with `:substitute` or with `<M-s>`.
+We open the narrow circle buffer with `<M-w>-c` and run a substitution
+with `<M-s>`.
 
 Then, just `:write` the buffer to apply these changes to all your
 circle files.

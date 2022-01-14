@@ -774,15 +774,18 @@ Default mappings :
   + in visual mode : open a narrow buffer with the visual range
 - `<M-w>-%` : open a narrow buffer with the entire original file content
 
-Actions :
-
-- `<M-s>` : substitute a pattern by a replacement
-
 Fields :
 
 This buffer displays the following columns :
 
 lin number | line content
+
+Actions :
+
+- `<M-s>` : substitute a pattern by a replacement
+
+Advantage : only the line content is modified, the other fields remain
+all intact.
 
 ## All circle files
 
@@ -795,15 +798,18 @@ file : this is intended.
 
 Default mapping : `<M-w>-c`
 
-Actions :
-
-- `<M-s>` : substitute a pattern by a replacement
-
 Fields :
 
 This buffer displays the following columns :
 
 buffer number | line number | filename | line content
+
+Actions :
+
+- `<M-s>` : substitute a pattern by a replacement
+
+Advantage : only the line content is modified, the other fields remain
+all intact.
 
 # Undo list
 
