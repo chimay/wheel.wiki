@@ -27,17 +27,27 @@
 + [Find](#find)
 + [Async find](#async-find)
 + [MRU](#mru)
+	* [Fields](#fields)
 + [Buffers](#buffers)
+	* [Fields](#fields-1)
 + [Tabs & windows](#tabs--windows)
+	* [Fields](#fields-2)
 + [Tabs and windows in tree mode](#tabs-and-windows-in-tree-mode)
 + [Occur](#occur)
+	* [Fields](#fields-3)
 + [Grep](#grep)
 	* [Context menu](#context-menu)
+	* [Fields](#fields-4)
 + [Outline](#outline)
+	* [Fields](#fields-5)
 + [Markers](#markers)
+	* [Fields](#fields-6)
 + [Jumps](#jumps)
+	* [Fields](#fields-7)
 + [Changes](#changes)
+	* [Fields](#fields-8)
 + [Tags](#tags)
+	* [Fields](#fields-9)
 + [Yank](#yank)
 	* [List mode](#list-mode)
 	* [Plain mode](#plain-mode)
@@ -63,11 +73,13 @@
 	* [Menus](#menus-6)
 	* [From context menu](#from-context-menu)
 + [Grep edit mode](#grep-edit-mode)
+	* [Fields](#fields-10)
 + [Narrow](#narrow)
 	* [Current file](#current-file)
 	* [All circle files](#all-circle-files)
 + [Undo list](#undo-list)
 	* [Diff mode](#diff-mode)
+	* [Fields](#fields-11)
 + [Command output](#command-output)
 	* [Async mode](#async-mode)
 
@@ -388,17 +400,35 @@ Open file in Most Recently Used file list.
 
 The default mapping is `<M-w><M-u>`.
 
+## Fields
+
+This buffer displays the following columns :
+
+date & time of last edit | filename
+
 # Buffers
 
 Go to buffer.
 
 The default mapping is `<M-w><M-b>`.
 
+## Fields
+
+This buffer displays the following columns :
+
+buffer number | indicator | line number | filename
+
 # Tabs & windows
 
 Switch to visible buffer, displayed in a tab or window.
 
 The default mapping is `<M-w>V`.
+
+## Fields
+
+This buffer displays the following columns :
+
+tab number | window number | filename
 
 # Tabs and windows in tree mode
 
@@ -412,6 +442,12 @@ The default mapping is `<M-w><M-v>`.
 List of lines matching a pattern.
 
 The default mapping is `<M-w><M-o>`.
+
+## Fields
+
+This buffer displays the following columns :
+
+tab number | window number | filename
 
 # Grep
 
@@ -428,9 +464,15 @@ The context menu contains :
 - an edit mode, see the [grep edit mode](#grep-edit-mode)
 - a quickfix window opener
 
+## Fields
+
+This buffer displays the following columns :
+
+error number | line number | column number | filename | line content
+
 # Outline
 
-The default mapping is `<M-w>o`.
+The default mapping is `<M-w>O`.
 
 An outline buffer is a grep buffer where all your headers are displayed. You
 can choose between the following header formats :
@@ -440,11 +482,23 @@ can choose between the following header formats :
 - org mode
 - vimwiki
 
+## Fields
+
+This buffer displays the following columns :
+
+error number | line number | column number | filename | line content
+
 # Markers
 
 Go to selected marker.
 
 The default mapping is `<M-w><M-'>`. It is inspired by the normal command `'a`.
+
+## Fields
+
+This buffer displays the following columns :
+
+mark | line number | column number | filename | line content
 
 # Jumps
 
@@ -452,17 +506,35 @@ Go to element in jump list.
 
 The default mapping is `<M-w><M-j>`.
 
+## Fields
+
+This buffer displays the following columns :
+
+buffer number | line number | column number | filename | line content
+
 # Changes
 
 Go to element in changes list.
 
 The default mapping is `<M-w>,`. It is inspired by the normal commands `g;`/ `g,`.
 
+## Fields
+
+This buffer displays the following columns :
+
+line number | column number | line content
+
 # Tags
 
 Go to selected tag.
 
 The default mapping is `<M-w><M-t>`.
+
+## Fields
+
+This buffer displays the following columns :
+
+tag type | tag iden | filename | search string
 
 # Yank
 
@@ -673,6 +745,12 @@ Default mapping : `<M-w><M-g>`
 Anyway, it's always a good thing to do a backup of your files first,
 or even better, to work within a VCS repository, like git.
 
+## Fields
+
+This buffer displays the following columns :
+
+error number | line number | column number | filename | line content
+
 # Narrow
 ## Current file
 
@@ -696,6 +774,12 @@ Default mappings :
   + in visual mode : open a narrow buffer with the visual range
 - `<M-w>-%` : open a narrow buffer with the entire original file content
 
+Fields :
+
+This buffer displays the following columns :
+
+lin number | line content
+
 ## All circle files
 
 This is similar as the grep edit mode, but it provides a powerful filter
@@ -706,6 +790,12 @@ Be aware that only the visible lines will be reflected to the original
 file : this is intended.
 
 Default mapping : `<M-w>-c`
+
+Fields :
+
+This buffer displays the following columns :
+
+buffer number | line number | filename | line content
 
 # Undo list
 
@@ -730,6 +820,12 @@ You can even make some modifications in this file with `do` and `dp`
 (or `:diffget` and `:diffput`).
 
 With `x`, you can close the diff split.
+
+## Fields
+
+This buffer displays the following columns :
+
+iden | modif | time | written
 
 # Command output
 
