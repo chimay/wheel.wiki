@@ -73,10 +73,11 @@ SEARCH AND REPLACE WITH NARROW CIRCLE    *wheel-examples-search-replace-narrow*
 
 # Search and replace in narrow circle mode
 
-We open the narrow circle buffer with `<M-w>-c`and run a substitution : >
+We open the narrow circle buffer with `<M-w>-c`and run a substitution :
 
-    :%s/old_var_name/new_var_name/g
-<
+```vim
+:%s/old_var_name/new_var_name/g
+```
 
 to replace all the occurences of the old var name. Then, just |:write|
 the buffer to apply these changes to all your shell scripts.
