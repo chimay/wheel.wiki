@@ -76,10 +76,14 @@
 	* [Fields](#fields-10)
 + [Narrow](#narrow)
 	* [Current file](#current-file)
+		- [Fields](#fields-11)
+		- [Actions](#actions)
 	* [All circle files](#all-circle-files)
+		- [Fields](#fields-12)
+		- [Actions](#actions-1)
 + [Undo list](#undo-list)
 	* [Diff mode](#diff-mode)
-	* [Fields](#fields-11)
+	* [Fields](#fields-13)
 + [Command output](#command-output)
 	* [Async mode](#async-mode)
 
@@ -774,13 +778,13 @@ Default mappings :
   + in visual mode : open a narrow buffer with the visual range
 - `<M-w>-%` : open a narrow buffer with the entire original file content
 
-Fields :
+### Fields
 
 This buffer displays the following columns :
 
 lin number | line content
 
-Actions :
+### Actions
 
 - `<M-s>` : substitute a pattern by a replacement
 
@@ -798,13 +802,13 @@ file : this is intended.
 
 Default mapping : `<M-w>-c`
 
-Fields :
+### Fields
 
 This buffer displays the following columns :
 
 buffer number | line number | filename | line content
 
-Actions :
+### Actions
 
 - `<M-s>` : substitute a pattern by a replacement
 
