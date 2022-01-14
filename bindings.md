@@ -441,10 +441,10 @@ adapt them to your taste and add them to your init file.
 | `<M-C-b>`         | All buffers, including unlisted ones          |
 | `<M-v>`           | Go to tabs & windows, prompt mode             |
 | `<M-C-v>`         | Tabs & windows in tree mode : visible buffers |
-| `<M-s>`           | Occur in current file, prompting function     |
-| `<M-c-s>`         | Occur in current file, dedicated buffer       |
+| `<M-o>`           | Occur in current file, prompting function     |
+| `<M-c-o>`         | Occur in current file, dedicated buffer       |
 | `<M-g>`           | Grep in current circle files                  |
-| `<M-o>`           | Outline in current circle files               |
+| `<M-S-o>`         | Outline in current circle files               |
 | `<M-singlequote>` | Markers, prompting function                   |
 | `<M-j>`           | Jumps, prompting function                     |
 | `<M-;>`           | Changes, prompting function                   |
@@ -529,10 +529,10 @@ exe nmap '<m-c-b>        <plug>(wheel-dedibuf-buffers-all)'
 exe nmap '<m-v>          <plug>(wheel-prompt-tabwin)'
 exe nmap '<m-c-v>        <plug>(wheel-dedibuf-tabwins-tree)'
 " Search inside files
-exe nmap '<m-s>          <plug>(wheel-prompt-occur)'
-exe nmap '<m-c-s>        <plug>(wheel-dedibuf-occur)'
+exe nmap '<m-o>          <plug>(wheel-prompt-occur)'
+exe nmap '<m-c-o>        <plug>(wheel-dedibuf-occur)'
 exe nmap '<m-g>          <plug>(wheel-dedibuf-grep)'
-exe nmap '<m-o>          <plug>(wheel-dedibuf-outline)'
+exe nmap '<m-s-o>        <plug>(wheel-dedibuf-outline)'
 " (neo)vim lists
 exe nmap "<m-'>          <plug>(wheel-prompt-marker)"
 exe nmap '<m-j>          <plug>(wheel-prompt-jump)'

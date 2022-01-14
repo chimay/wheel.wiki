@@ -97,9 +97,9 @@ The completion is the same as for adding a location.
 
 ## Switch inside file
 
-| Function         | Completion list                   | Default binding |
-| ---------------- | --------------------------------- | --------------- |
-| switch line      | lines of current buffer           | <M-w>s          |
+| Function            | Completion list                   | Default binding |
+| ----------------    | --------------------------------- | --------------- |
+| occur : switch line | lines of current buffer           | <M-w>o          |
 
 ## Switch buffer
 
