@@ -104,7 +104,7 @@ changes by writing the buffer.
 # List all tags of a kind
 
 - launch the tag navigator with `<M-w>t`
-- type `i` to go to insert mode
+- type `i` to go to insert mode on filter line
 - enter `\<f\>` to keep only functions tags
   + or `\<m\>` to keep only maps tags
   + ...
