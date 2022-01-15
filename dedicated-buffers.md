@@ -75,11 +75,11 @@
 + [Grep edit mode](#grep-edit-mode)
 	* [Fields](#fields-10)
 + [Narrow current file](#narrow-current-file)
-		- [Fields](#fields-11)
-		- [Substitution](#substitution)
+	* [Fields](#fields-11)
+	* [Substitution](#substitution)
 + [Narrow all circle files](#narrow-all-circle-files)
-		- [Fields](#fields-12)
-		- [Substitution](#substitution-1)
+	* [Fields](#fields-12)
+	* [Substitution](#substitution-1)
 + [Undo list](#undo-list)
 	* [Diff mode](#diff-mode)
 	* [Fields](#fields-13)
@@ -776,19 +776,20 @@ Default mappings :
   + in visual mode : open a narrow buffer with the visual range
 - `<M-w>-%` : open a narrow buffer with the entire original file content
 
-### Fields
+## Fields
 
 This buffer displays the following columns :
 
 lin number | line content
 
-### Substitution
+## Substitution
 
 The map `<M-s>` launch a `:substitute` wrapper. There are a few advantages
 to use it instead of a plain `:s/.../.../g`.
 
-First, only the line contents are modified, the line numbers remain
-intact.
+First, only the line contents are modified, the other fields remain
+intact. If you are curious about how it is done, check `/\@<=` in
+vim help.
 
 Second, if the replacing word is already present in the buffer, it will
 ask you confirmation before running the substitution. So, you can avoid
@@ -805,19 +806,20 @@ file : this is intended.
 
 Default mapping : `<M-w>-c`
 
-### Fields
+## Fields
 
 This buffer displays the following columns :
 
 buffer number | line number | filename | line content
 
-### Substitution
+## Substitution
 
 The map `<M-s>` launch a |:substitute| wrapper. There are a few advantages
 to use it instead of a plain `:s/.../.../g`.
 
 First, only the line contents are modified, the other fields remain
-intact.
+intact. If you are curious about how it is done, check `/\@<=` in
+vim help.
 
 Second, if the replacing word is already present in the buffer, it will
 ask you confirmation before running the substitution. So, you can avoid
