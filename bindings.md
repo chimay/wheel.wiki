@@ -273,14 +273,14 @@ Dedicated buffer :
 | -------- | ------------------- | ------------------------------------- |
 | `<M-o>`  | `<M-w><M-o>`        | Occur : search lines in current file  |
 | `g`      | `<M-w>g`            | Search in circle files with grep      |
-| `O`      | `<M-w>O`            | Outline : folds, markdown, org mode   |
+| `<C-o>`  | `<M-w><C-o>`        | Outline : folds, markdown, org mode   |
 
 ## Buffers
 
 | Prefix + | With default prefix | Action                               |
 | -------- | ------------------- | ------------------------------------ |
 | `b`      | `<M-w>b`            | Buffers                              |
-| `B`      | `<M-w>B`            | All buffers, including unlisted ones |
+| `<C-b>`  | `<M-w><C-b>`        | All buffers, including unlisted ones |
 
 ## Tabs & windows
 
@@ -294,10 +294,10 @@ Prompting functions :
 
 Dedicated buffers :
 
-| Prefix + | With default prefix | Action                      |
-| -------- | ------------------- | --------------------------- |
-| `V`        | `<M-w>V`              | Visible buffers             |
-| `<M-v>`    | `<M-w><M-v>`          | Tree view of tabs & windows |
+| Prefix + | With default prefix | Action                            |
+| -------- | ------------------- | --------------------------------- |
+| `<M-v>`  | `<M-w><M-v>`        | Tree view of tabs & windows       |
+| `<C-v>`  | `<M-w><C-v>`        | Visible buffers in tabs & windows |
 
 ## (Neo)vim lists
 
@@ -352,7 +352,7 @@ Visual mode :
 
 | Prefix + | With default prefix | Action     |
 | -------- | ------------------- | ---------- |
-| `<M-u>`  | `<M-w>U`            | Undo list  |
+| `<C-u>`  | `<M-w><C-u>`        | Undo list  |
 
 ## Command output buffer
 
@@ -363,13 +363,13 @@ Visual mode :
 
 ## Managing dedicated buffers
 
-| Prefix +    | With default prefix | Action                             |
-| --------    | ------------------- | ---------------------------------  |
-| `<Tab>`       | `<M-w><Tab>`          | Add new dedicated buffer           |
-| `<Backspace>` | `<M-w><Backspace>`    | Delete dedicated buffer            |
-| `<M-Home>`    | `<M-w><M-Home>`       | Cycle dedicated buffers, leftward  |
-| `<End>`       | `<M-w><End>`          | Cycle dedicated buffers, rightward |
-| `<M-Space>`   | `<M-w><M-Space>`      | Switch to another dedicated buffer |
+| Prefix +      | With default prefix | Action                             |
+| --------      | ------------------- | ---------------------------------- |
+| `<Tab>`       | `<M-w><Tab>`        | Add new dedicated buffer           |
+| `<Backspace>` | `<M-w><Backspace>`  | Delete dedicated buffer            |
+| `<M-Home>`    | `<M-w><M-Home>`     | Cycle dedicated buffers, leftward  |
+| `<End>`       | `<M-w><End>`        | Cycle dedicated buffers, rightward |
+| `<M-Space>`   | `<M-w><M-Space>`    | Switch to another dedicated buffer |
 
 ## Layouts
 
