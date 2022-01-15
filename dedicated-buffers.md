@@ -74,13 +74,12 @@
 	* [From context menu](#from-context-menu)
 + [Grep edit mode](#grep-edit-mode)
 	* [Fields](#fields-10)
-+ [Narrow](#narrow)
-	* [Current file](#current-file)
++ [Narrow current file](#narrow-current-file)
 		- [Fields](#fields-11)
-		- [Actions](#actions)
-	* [All circle files](#all-circle-files)
+		- [Substitution](#substitution)
++ [Narrow all circle files](#narrow-all-circle-files)
 		- [Fields](#fields-12)
-		- [Actions](#actions-1)
+		- [Substitution](#substitution-1)
 + [Undo list](#undo-list)
 	* [Diff mode](#diff-mode)
 	* [Fields](#fields-13)
@@ -755,10 +754,9 @@ This buffer displays the following columns :
 
 error number | line number | column number | filename | line content
 
-# Narrow
-## Current file
+# Narrow current file
 
-This buffer lets you filter and edit filtered lines.
+This buffer lets you filter and modify filtered lines.
 
 To let you edit the buffer as usual :
 
@@ -784,14 +782,19 @@ This buffer displays the following columns :
 
 lin number | line content
 
-### Actions
+### Substitution
 
-- `<M-s>` : substitute a pattern by a replacement
+The map `<M-s>` launch a `:substitute` wrapper. There are a few advantages
+to use it instead of a plain `:s/.../.../g`.
 
-Advantage : only the line content is modified, the other fields remain
-all intact.
+First, only the line contents are modified, the line numbers remain
+intact.
 
-## All circle files
+Second, if the replacing word is already present in the buffer, it will
+ask you confirmation before running the substitution. So, you can avoid
+confusion in variable names, for instance.
+
+# Narrow all circle files
 
 This is similar as the grep edit mode, but it provides a powerful filter
 in the first line. You can narrow down the lines as much as you want
@@ -808,12 +811,17 @@ This buffer displays the following columns :
 
 buffer number | line number | filename | line content
 
-### Actions
+### Substitution
 
-- `<M-s>` : substitute a pattern by a replacement
+The map `<M-s>` launch a |:substitute| wrapper. There are a few advantages
+to use it instead of a plain `:s/.../.../g`.
 
-Advantage : only the line content is modified, the other fields remain
-all intact.
+First, only the line contents are modified, the other fields remain
+intact.
+
+Second, if the replacing word is already present in the buffer, it will
+ask you confirmation before running the substitution. So, you can avoid
+confusion in variable names, for instance.
 
 # Undo list
 
