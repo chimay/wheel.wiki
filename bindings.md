@@ -141,6 +141,8 @@ trigger all sort of actions on the Wheel. See the
 | ----------- | ------------------- | --------------------------------------------- |
 | `<Up>`      | `<M-w><PageUp>`     | Go to newer location in history               |
 | `<Down>`    | `<M-w><PageDown>`   | Go to older location in history               |
+| `<M-Up>`    | `<M-w><M-PageUp>`   | Go to newer location in circle                |
+| `<M-Down>`  | `<M-w><M-PageDown>` | Go to older location in circle                |
 | `^`         | `<M-w>`^            | Alternate menu                                |
 | `<C-^>`     | `<M-w><C-^>`        | Alternate anywhere                            |
 | `<M-^>`     | `<M-w><M-^>`        | Alternate in the same circle                  |
@@ -507,6 +509,8 @@ exe nmap '<s-end>        <plug>(wheel-next-torus)'
 " History
 exe nmap '<s-pageup>     <plug>(wheel-history-newer)'
 exe nmap '<s-pagedown>   <plug>(wheel-history-older)'
+exe nmap '<s-m-pageup>     <plug>(wheel-history-newer-circle)'
+exe nmap '<s-m-pagedown>   <plug>(wheel-history-older-circle)'
 " Alternate
 exe nmap '<c-^>          <plug>(wheel-alternate-anywhere)'
 exe nmap '<m-^>          <plug>(wheel-alternate-same-circle)'
