@@ -763,8 +763,9 @@ This function narrow the current file lines. In the dedicated buffer, you can :
 
 To let you edit the buffer as usual :
 
-- `i` and `a` are not mapped : press `<M-i>` or `<Ins>` instead
-- `<esc>` are `<space>` are not mapped, press `<enter>` instead
+- `i` and `a` are not mapped in normal mode : press `<M-i>` or `<Ins>` instead
+- `<esc>` are `<space>` are not mapped in insert mode
+  + press `<enter>` instead of `<esc>`
 
 Just `:write` the buffer to propagate your changes to the original file.
 
@@ -809,6 +810,17 @@ buffer, you can :
 This is similar as the grep edit mode, but it provides a powerful filter
 in the first line. You can narrow down the lines as much as you want
 before editing and propagate your changes.
+
+To let you edit the buffer as usual :
+
+- `i` and `a` are not mapped in normal mode : press `<M-i>` or `<Ins>` instead
+- `<esc>` are `<space>` are not mapped in insert mode
+  + press `<enter>` instead of `<esc>`
+
+You can modify the existing lines as much as you want, but adding or
+removing lines is currently not supported.
+
+Just |:write| the buffer to propagate your changes to the original file.
 
 Be aware that only the visible lines will be reflected to the original
 file : this is intended.
