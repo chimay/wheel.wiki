@@ -756,7 +756,10 @@ error number | line number | column number | filename | line content
 
 # Narrow current file
 
-This buffer lets you filter and modify filtered lines.
+This function narrow the current file lines. In the dedicated buffer, you can :
+
+- navigate to the selected line(s)
+- modify filtered lines
 
 To let you edit the buffer as usual :
 
@@ -796,6 +799,12 @@ ask you confirmation before running the substitution. So, you can avoid
 confusion in variable names, for instance.
 
 # Narrow all circle files
+
+This function narrow the lines of all circle files. In the dedicated
+buffer, you can :
+
+- navigate to the selected line(s)
+- modify filtered lines
 
 This is similar as the grep edit mode, but it provides a powerful filter
 in the first line. You can narrow down the lines as much as you want
