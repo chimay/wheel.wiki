@@ -30,9 +30,9 @@
 	* [Fields](#fields)
 + [Buffers](#buffers)
 	* [Fields](#fields-1)
++ [Tabs and windows in tree mode](#tabs-and-windows-in-tree-mode)
 + [Tabs & windows](#tabs--windows)
 	* [Fields](#fields-2)
-+ [Tabs and windows in tree mode](#tabs-and-windows-in-tree-mode)
 + [Occur](#occur)
 	* [Fields](#fields-3)
 + [Grep](#grep)
@@ -307,13 +307,13 @@ The default mappings launching navigation buffers are :
 - `<M-w>f`         : find files in current directory using `**/*pattern*` glob
 - `<M-w>&f`        : search files with `find` in async mode
 - `<M-w><M-u>`     : most recently used files not found in wheel (mru)
-- `<M-w><M-o>`     : occur in current file
-- `<M-w>g`         : grep in circle files
-- `<M-w><C-o>`     : outline headers in circle files
 - `<M-w><M-b>`     : switch to buffer (opened file)
 - `<M-w><C-b>`     : switch to buffer, included unlisted ones
 - `<M-w><M-v>`     : switch to visible buffer in tab & window (tree fold mode)
 - `<M-w><C-v>`     : switch to visible buffer in tab & window (plain mode)
+- `<M-w><M-o>`     : occur in current file
+- `<M-w>g`         : grep in circle files
+- `<M-w><C-o>`     : outline headers in circle files
 - `<M-w><M-'>`     : markers
 - `<M-w><M-j>`     : jumps list
 - `<M-w>,`         : changes list
@@ -414,7 +414,10 @@ date & time of last edit | filename
 
 Go to buffer.
 
-The default mapping is `<M-w><M-b>`.
+The default mapping are :
+
+- `<M-w><M-b>` for ordinary buffers
+- `<M-w><C-b>` for all buffers, included unlisted ones
 
 ## Fields
 
@@ -422,24 +425,24 @@ This buffer displays the following columns :
 
 buffer number | indicator | line number | filename
 
-# Tabs & windows
-
-Switch to visible buffer, displayed in a tab or window.
-
-The default mapping is `<M-w>V`.
-
-## Fields
-
-This buffer displays the following columns :
-
-tab number | window number | filename
-
 # Tabs and windows in tree mode
 
 Switch to visible buffer, displayed in a tab or window. Folding mode
 matching the tree of tabs and windows.
 
 The default mapping is `<M-w><M-v>`.
+
+# Tabs & windows
+
+Switch to visible buffer, displayed in a tab or window.
+
+The default mapping is `<M-w><C-v>`.
+
+## Fields
+
+This buffer displays the following columns :
+
+tab number | window number | filename
 
 # Occur
 
@@ -476,7 +479,7 @@ error number | line number | column number | filename | line content
 
 # Outline
 
-The default mapping is `<M-w>O`.
+The default mapping is `<M-w><C-o>`.
 
 An outline buffer is a grep buffer where all your headers are displayed. You
 can choose between the following header formats :
@@ -855,7 +858,7 @@ just hit `<enter>` on an undo line.
 Before playing with this, be sure you have a backup of your file (VCS
 or so).
 
-Default mapping : `<M-w>U`
+Default mapping : `<M-w><C-u>`
 
 With `u`, you can go back to the last undo state.
 
