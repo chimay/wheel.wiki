@@ -57,14 +57,18 @@
 - location : `<M-w><Right>`
 - circle : `<M-w><C-Right>`
 - torus : `<M-w><S-Right>`
-- location in history : `<M-w><Down>`
+- older location in history : `<M-w><Down>`
+- older location in same circle : `<M-w><C-Down>`
+- older location in same torus : `<M-w><S-Down>`
 
 ## Previous
 
 - location : `<M-w><Left>`
 - circle : `<M-w><C-Left>`
 - torus : `<M-w><S-Left>`
-- location in history : `<M-w><Up>`
+- newer location in history : `<M-w><Up>`
+- newer location in same circle : `<M-w><C-Up>`
+- newer location in same torus : `<M-w><S-Up>`
 
 ## Switch
 

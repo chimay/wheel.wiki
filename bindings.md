@@ -141,8 +141,10 @@ trigger all sort of actions on the Wheel. See the
 | ----------- | ------------------- | --------------------------------------------- |
 | `<Up>`      | `<M-w><PageUp>`     | Go to newer location in history               |
 | `<Down>`    | `<M-w><PageDown>`   | Go to older location in history               |
-| `<M-Up>`    | `<M-w><M-PageUp>`   | Go to newer location in circle                |
-| `<M-Down>`  | `<M-w><M-PageDown>` | Go to older location in circle                |
+| `<C-Up>`    | `<M-w><C-PageUp>`   | Go to newer location in circle                |
+| `<C-Down>`  | `<M-w><C-PageDown>` | Go to older location in circle                |
+| `<S-Up>`    | `<M-w><S-PageUp>`   | Go to newer location in torus                 |
+| `<S-Down>`  | `<M-w><S-PageDown>` | Go to older location in torus                 |
 | `^`         | `<M-w>`^            | Alternate menu                                |
 | `<C-^>`     | `<M-w><C-^>`        | Alternate anywhere                            |
 | `<M-^>`     | `<M-w><M-^>`        | Alternate in the same circle                  |
@@ -427,8 +429,12 @@ adapt them to your taste and add them to your init file.
 | `<C-End>`         | Go to next circle                             |
 | `<S-Home>`        | Go to previous torus                          |
 | `<S-End>`         | Go to next torus                              |
-| `<S-PageUp>`      | Go to newer location in history               |
-| `<S-PageDown>`    | Go to older location in history               |
+| `<M-PageUp>`      | Go to newer location in history               |
+| `<M-PageDown>`    | Go to older location in history               |
+| `<M-C-PageUp>`    | Go to newer location in same circle           |
+| `<M-C-PageDown>`  | Go to older location in same circle           |
+| `<M-S-PageUp>`    | Go to newer location in same torus            |
+| `<M-S-PageDown>`  | Go to older location in same torus            |
 | `<C-^>`           | Alternate last two locations                  |
 | `<M-^>`           | Alternate in the same circle                  |
 | `<M-C-^>`         | Alternate in another circle of the same torus |
@@ -479,8 +485,8 @@ adapt them to your taste and add them to your init file.
 | `<M-End>`         | Cycle dedicated buffers, rightward            |
 | `<M-Space>`       | Switch dedicated buffer                       |
 | `<M-z>`           | Zoom : one tab, one window                    |
-| `<M-PageUp>`      | Rotate windows counter clockwise              |
-| `<M-PageDown>`    | Rotate windows clockwise                      |
+| `<S-PageUp>`      | Rotate windows counter clockwise              |
+| `<S-PageDown>`    | Rotate windows clockwise                      |
 
 Below is the default level 10. To customize it, first set your
 mapping level to less than 10, then copy and adapt the following lines :
@@ -507,10 +513,12 @@ exe nmap '<c-end>        <plug>(wheel-next-circle)'
 exe nmap '<s-home>       <plug>(wheel-previous-torus)'
 exe nmap '<s-end>        <plug>(wheel-next-torus)'
 " History
-exe nmap '<s-pageup>     <plug>(wheel-history-newer)'
-exe nmap '<s-pagedown>   <plug>(wheel-history-older)'
-exe nmap '<s-m-pageup>     <plug>(wheel-history-newer-circle)'
-exe nmap '<s-m-pagedown>   <plug>(wheel-history-older-circle)'
+exe nmap '<m-pageup>     <plug>(wheel-history-newer)'
+exe nmap '<m-pagedown>   <plug>(wheel-history-older)'
+exe nmap '<m-c-pageup>   <plug>(wheel-history-newer-in-circle)'
+exe nmap '<m-c-pagedown> <plug>(wheel-history-older-in-circle)'
+exe nmap '<m-s-pageup>   <plug>(wheel-history-newer-in-torus)'
+exe nmap '<m-s-pagedown> <plug>(wheel-history-older-in-torus)'
 " Alternate
 exe nmap '<c-^>          <plug>(wheel-alternate-anywhere)'
 exe nmap '<m-^>          <plug>(wheel-alternate-same-circle)'
