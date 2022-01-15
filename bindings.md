@@ -453,8 +453,8 @@ adapt them to your taste and add them to your init file.
 | `<M-C-f>`         | Async find                                    |
 | `<M-u>`           | Most Recently Used files not found in wheel   |
 | `<M-b>`           | Buffers, prompting function                   |
-| `<M-S-b>`         | Buffers, dedicated buffer                     |
-| `<M-C-b>`         | All buffers, including unlisted ones          |
+| `<M-C-b>`         | Buffers, dedicated buffer                     |
+| `<M-S-b>`         | All buffers, including unlisted ones          |
 | `<M-v>`           | Go to tabs & windows, prompt mode             |
 | `<M-C-v>`         | Tabs & windows in tree mode : visible buffers |
 | `<M-o>`           | Occur in current file, prompting function     |
