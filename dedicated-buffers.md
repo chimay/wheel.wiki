@@ -878,7 +878,7 @@ With `x`, you can close the diff split.
 
 This buffer displays the following columns :
 
-iden | modif | time | written
+iden | time | written
 
 # Command output
 
