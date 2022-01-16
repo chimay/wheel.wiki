@@ -687,8 +687,8 @@ echo Fun (list, 7)
 ### Mixed
 
 ```vim
-fun! Fun (opt = 'default', ...)
-	return #{opt: a:opt, anonymous: a:000}
+fun! Fun (named = 'default', ...)
+	return #{named: a:named, anonymous: a:000}
 endfun
 echo Fun ()
 echo Fun ('value')
