@@ -1020,7 +1020,7 @@ Can you see this one ?
 ```vim
 let bufnum = bufnr('%')
 let filename = bufname(bufnum)
-lef filename = fnamemodify(filename, ':t')
+let filename = fnamemodify(filename, ':t')
 lef filename = fnamemodify(filename, ':p')
 echo filename
 ```
