@@ -61,6 +61,7 @@
 	* [Control execution](#control-execution)
 	* [No ordinary write](#no-ordinary-write)
 	* [Yank ring](#yank-ring)
++ [Common typos](#common-typos)
 
 <!-- vim-markdown-toc -->
 
@@ -1008,3 +1009,24 @@ With this autocommand, your function will be triggered at each yank :
 ```vim
 autocmd TextYankPost * call Add2yankring()
 ```
+
+# Common typos
+
+Can you see this one ?
+
+```vim
+let bufnum = bufnr('%')
+let filename = bufname(bufnum)
+lef filename = fnamemodify(filename, ':t')
+lef filename = fnamemodify(filename, ':p')
+echo filename
+```
+
+The `filename` var is not what you could expect. In a big file, you can
+easily miss it, and you could lose time to find it, because vim will
+throw no error. In the fourth line, it's a `lef` where it should be a
+`let`. The former is a shortcut for `:left`.
+
+So, when things are not working as they should, always search for
+`\<lef\>` : either it is a typo for `let`, or it is intended and you
+want to type the full `left` instead.
