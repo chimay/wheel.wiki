@@ -39,6 +39,7 @@
 	* [Optional arguments](#optional-arguments)
 		- [Named optional argument](#named-optional-argument)
 		- [Anonymous optional arguments](#anonymous-optional-arguments)
+		- [Mixed](#mixed)
 	* [Autoload](#autoload)
 	* [References](#references)
 	* [Lambda](#lambda)
@@ -212,6 +213,8 @@ buffer #
 " throws an error
 echo b:var
 ```
+
+There are also window local `w:var` and tab local `t:var`.
 
 ## List
 
@@ -627,12 +630,21 @@ echo {fun}('%H:%M')
 
 ## Arguments
 
-Function `call(function, argument-list)` :
+Inside a function definition, arguments are accessed with a `a:` prefix :
+
+```vim
+fun! Fun (argument)
+	return a:argument
+endfun
+echo Fun('hello')
+```
+
+You can call a function with a given argument list : `call(function, argument-list)` :
 
 ```vim
 let list = range(5)
 let element = 'new'
-" add(list, element)
+" synonym of add(list, element)
 echo call('add', [list, element])
 echo list
 ```
@@ -670,6 +682,17 @@ fun! Fun (...)
 endfun
 let list = range(5)
 echo Fun (list, 7)
+```
+
+### Mixed
+
+```vim
+fun! Fun (opt = 'default', ...)
+	return #{opt: a:opt, anonymous: a:000}
+endfun
+echo Fun ()
+echo Fun ('value')
+echo Fun ('value', 'one', 'two')
 ```
 
 ## Autoload
