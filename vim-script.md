@@ -62,6 +62,7 @@
 	* [No ordinary write](#no-ordinary-write)
 	* [Yank ring](#yank-ring)
 + [Common typos](#common-typos)
+	* [Let it be](#let-it-be)
 
 <!-- vim-markdown-toc -->
 
@@ -1011,6 +1012,8 @@ autocmd TextYankPost * call Add2yankring()
 ```
 
 # Common typos
+
+## Let it be
 
 Can you see this one ?
 
