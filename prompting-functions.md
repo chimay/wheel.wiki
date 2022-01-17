@@ -20,7 +20,6 @@
 	* [Switch layer in ring](#switch-layer-in-ring)
 
 <!-- vim-markdown-toc -->
-
 # Add
 
 ## Add a new torus
@@ -114,7 +113,7 @@ The completion is the same as for adding a location.
 | ----------------      | ------------------ | --------------- |
 | switch marker         | markers            | `<M-w>'`        |
 | switch in jump list   | jumps              | `<M-w>j`        |
-| switch in change list | changes            | `<M-w>;`        |
+| switch in change list | changes            | `<M-w>,`        |
 | switch tag            | tags               | `<M-w>t`        |
 
 ## Switch dedicated buffer

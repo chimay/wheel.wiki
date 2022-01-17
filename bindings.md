@@ -303,20 +303,20 @@ Dedicated buffers :
 
 Prompting functions :
 
-| Prefix + | With default prefix | Action    |
-| -------- | ------------------- | --------- |
-| `single-quote`        | `<M-w>single-quote`              | Markers   |
-| `j`        | `<M-w>j`              | Jumps     |
-| `;`        | `<M-w>`;              | Changes   |
-| `t`        | `<M-w>t`              | Tags      |
+| Prefix +       | With default prefix | Action    |
+| -------------- | ------------------- | --------- |
+| `single-quote` | `<M-w>single-quote` | Markers   |
+| `j`            | `<M-w>j`            | Jumps     |
+| `,`            | `<M-w>,`            | Changes   |
+| `t`            | `<M-w>t`            | Tags      |
 
 Dedicated buffers :
 
 | Prefix +           | With default prefix     | Action     |
-| --------           | -------------------     | ---------- |
+| ------------------ | ----------------------- | ---------- |
 | `<M-single-quote>` | `<M-w><M-single-quote>` | Markers    |
 | `<M-j>`            | `<M-w><M-j>`            | Jumps      |
-| `,`                | `<M-w>`,                | Changes    |
+| `;`                | `<M-w>;`                | Changes    |
 | `<M-t>`            | `<M-w><M-t>`            | Tags       |
 
 ## Yank wheel
@@ -463,11 +463,11 @@ adapt them to your taste and add them to your init file.
 | `<M-S-o>`         | Outline in current circle files               |
 | `<M-singlequote>` | Markers, prompting function                   |
 | `<M-j>`           | Jumps, prompting function                     |
-| `<M-;>`           | Changes, prompting function                   |
+| `<M-,>`           | Changes, prompting function                   |
 | `<M-t>`           | Tags, prompting function                      |
 | `<M-k>`           | Markers, dedicated buffer                     |
 | `<M-C-j>`         | Jumps, dedicated buffer                       |
-| `<M-,>`           | Changes, dedicated buffer                     |
+| `<M-;>`           | Changes, dedicated buffer                     |
 | `<M-C-t>`         | Tags, dedicated buffer                        |
 | `<M-y>`           | Paste yank wheel element in list mode         |
 | `<M-p>`           | Paste yank wheel element in plain mode        |
@@ -556,12 +556,12 @@ exe nmap '<m-c-v>        <plug>(wheel-dedibuf-tabwins-tree)'
 " (neo)vim lists
 exe nmap "<m-'>          <plug>(wheel-prompt-marker)"
 exe nmap '<m-j>          <plug>(wheel-prompt-jump)'
-exe nmap '<m-;>          <plug>(wheel-prompt-change)'
+exe nmap '<m-,>          <plug>(wheel-prompt-change)'
 exe nmap '<m-c>          <plug>(wheel-prompt-change)'
 exe nmap '<m-t>          <plug>(wheel-prompt-tag)'
 exe nmap "<m-k>          <plug>(wheel-dedibuf-markers)"
 exe nmap '<m-c-j>        <plug>(wheel-dedibuf-jumps)'
-exe nmap '<m-,>          <plug>(wheel-dedibuf-changes)'
+exe nmap '<m-;>          <plug>(wheel-dedibuf-changes)'
 exe nmap '<m-c-t>        <plug>(wheel-dedibuf-tags)'
 " Yank
 exe nmap '<m-y>          <plug>(wheel-dedibuf-yank-list)'

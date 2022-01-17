@@ -316,7 +316,7 @@ The default mappings launching navigation buffers are :
 - `<M-w><C-o>`     : outline headers in circle files
 - `<M-w><M-'>`     : markers
 - `<M-w><M-j>`     : jumps list
-- `<M-w>,`         : changes list
+- `<M-w>;`         : changes list
 - `<M-w><M-t>`     : tags
 
 ## Menus
@@ -523,7 +523,7 @@ buffer number | line number | column number | filename | line content
 
 Go to element in changes list.
 
-The default mapping is `<M-w>,`. It is inspired by the normal commands `g;`/ `g,`.
+The default mapping is `<M-w>;`. It is inspired by the normal commands `g;`/ `g,`.
 
 ## Fields
 
