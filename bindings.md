@@ -457,6 +457,7 @@ adapt them to your taste and add them to your init file.
 | `<M-S-b>`         | All buffers, including unlisted ones          |
 | `<M-v>`           | Go to tabs & windows, prompt mode             |
 | `<M-C-v>`         | Tabs & windows in tree mode : visible buffers |
+| `<M-S-v>`         | Tabs & windows, dedicated buffer              |
 | `<M-o>`           | Occur in current file, prompting function     |
 | `<M-C-o>`         | Occur in current file, dedicated buffer       |
 | `<M-g>`           | Grep in current circle files                  |
@@ -553,6 +554,7 @@ exe nmap '<m-s-b>        <plug>(wheel-dedibuf-buffers-all)'
 " Tabs & windows : visible buffers
 exe nmap '<m-v>          <plug>(wheel-prompt-tabwin)'
 exe nmap '<m-c-v>        <plug>(wheel-dedibuf-tabwins-tree)'
+exe nmap '<m-s-v>        <plug>(wheel-dedibuf-tabwins)'
 " (neo)vim lists
 exe nmap "<m-'>          <plug>(wheel-prompt-marker)"
 exe nmap '<m-j>          <plug>(wheel-prompt-jump)'
