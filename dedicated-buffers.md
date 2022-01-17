@@ -523,7 +523,7 @@ buffer number | line number | column number | filename | line content
 
 Go to element in changes list.
 
-The default mapping is `<M-w>;`. It is inspired by the normal commands `g;`/ `g,`.
+The default mapping is `<M-w>;`. It is inspired by the normal commands `g;`.
 
 ## Fields
 
