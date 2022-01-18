@@ -651,6 +651,7 @@ nmap <silent> <d-^>       <plug>(wheel-alternate-other-torus)
 " index of locations in torus > circle > location format
 nmap <silent> <d-x>       <plug>(wheel-dedibuf-index)
 
+nmap <silent> <d-o>       <plug>(wheel-dedibuf-occur)
 nmap <silent> <d-j>       <plug>(wheel-dedibuf-jumps)
 
 " undo list
