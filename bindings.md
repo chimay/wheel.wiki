@@ -659,6 +659,10 @@ nmap <silent> <d-k>       <plug>(wheel-dedibuf-markers)
 nmap <silent> <d-j>       <plug>(wheel-dedibuf-jumps)
 nmap <silent> <d-c>       <plug>(wheel-dedibuf-changes)
 
+" narrow
+nmap <silent> <d-n>       <plug>(wheel-dedibuf-narrow-operator)
+vmap <silent> <d-n>       <plug>(wheel-dedibuf-narrow)
+
 " undo list
 nmap <silent> <d-u>       <plug>(wheel-dedibuf-undo-list)
 
