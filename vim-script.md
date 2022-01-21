@@ -452,6 +452,28 @@ eval nested[0]->add(3)
 echo nested
 ```
 
+Instead, use a combi of range & map :
+
+```vim
+let nested = range(4)->map('[1, 2]')
+echo nested
+eval nested[0]->add(3)
+echo nested
+```
+
+Nested list of empty lists, useful for initialization :
+
+```vim
+" init
+let nested = range(4)->map('[]')
+echo nested
+eval nested[0]->add(2)
+eval nested[1]->add(3)
+eval nested[2]->add(4)
+eval nested[3]->add(5)
+echo nested
+```
+
 # Constants
 
 ```vim
