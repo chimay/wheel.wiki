@@ -6,13 +6,19 @@
 + [Expression](#expression)
 + [Numbers](#numbers)
 + [Variables](#variables)
-	* [Global variable](#global-variable)
+	* [Global variables](#global-variables)
 	* [Function local variables](#function-local-variables)
-	* [Buffer local variable](#buffer-local-variable)
-	* [List](#list)
-	* [Dictionary](#dictionary)
+	* [Buffer local variables](#buffer-local-variables)
++ [Lists & dictionaries](#lists--dictionaries)
+	* [Lists](#lists)
+	* [Dictionaries](#dictionaries)
 	* [Copy](#copy)
 	* [Nested](#nested)
+	* [Add](#add)
+	* [Remove](#remove)
+	* [Map](#map)
+	* [Filter](#filter)
+	* [Repeat](#repeat)
 + [Constants](#constants)
 + [Variable containing code](#variable-containing-code)
 	* [Ex command](#ex-command)
@@ -159,7 +165,7 @@ echo str2nr(string)
 ```
 
 # Variables
-## Global variable
+## Global variables
 
 You can define and access global vars with the `g:` prefix :
 
@@ -202,7 +208,7 @@ fun! VimVars ()
 endfun
 ```
 
-## Buffer local variable
+## Buffer local variables
 
 You can define and access buffer local vars with the `b:` prefix :
 
@@ -216,7 +222,8 @@ echo b:var
 
 There are also window local `w:var` and tab local `t:var`.
 
-## List
+# Lists & dictionaries
+## Lists
 
 ```vim
 let list = [3, 4, 5, 6, 7]
@@ -229,7 +236,7 @@ echo list[:-2]
 echo list[1:3]
 ```
 
-## Dictionary
+## Dictionaries
 
 ```vim
 " empty
@@ -338,6 +345,111 @@ let deep[0][1] = 100
 " no change in original
 echo nested_list
 echo deep
+```
+
+## Add
+
+Concat :
+
+```vim
+let first = [0, 1, 2]
+let second = [3, 4, 5]
+let list = first + second
+echo list
+" extend
+let list = first
+echo list
+eval list->extend(second)
+echo list
+```
+
+Add :
+
+```vim
+let list = range(3)
+echo list
+eval list->add(10)
+echo list
+```
+
+Insert :
+
+```vim
+" first
+let list = range(3)
+echo list
+eval list->insert(-1)
+echo list
+" before index
+let index = 2
+eval list->insert(-5, index)
+echo list
+" before last
+eval list->insert(-10, -1)
+echo list
+" last (easier with add())
+let length = len(list)
+eval list->insert(-20, length)
+echo list
+```
+
+## Remove
+
+
+```vim
+let list = range(10)
+eval list->remove(5)
+echo list
+let list = range(10)
+eval list->remove(3, 5)
+echo list
+```
+
+## Map
+
+You can apply the same function on all list element with `map()` :
+
+```vim
+let list = range(1, 10)
+eval list->map({ _, val -> 2 * val })
+" or
+call map(list, { _, val -> 2 * val })
+" table of 2
+echo list
+```
+
+## Filter
+
+You can filter list elements with `filter()` :
+
+```vim
+let list = range(1, 10)
+echo list->filter({ _, val -> val % 3 == 0 })
+```
+
+## Repeat
+
+Repeat the same sequence in a list with `repeat()` :
+
+```vim
+echo [0]->repeat(4)
+echo [0, 1, 2, 3]->repeat(2)
+```
+
+Also works to build strings :
+
+```vim
+echo 0->repeat(4)
+echo 'a'->repeat(4)
+```
+
+Avoid it for nested list however, references are used internally :
+
+```vim
+let nested = [ [1, 2] ]->repeat(4)
+echo nested
+eval nested[0]->add(3)
+echo nested
 ```
 
 # Constants
