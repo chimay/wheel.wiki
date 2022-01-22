@@ -150,6 +150,10 @@ Some dedicated buffers will act on selected entries. You can hit :
 - `*` to select all visible lines
 - `|` to clear the selection of all visible lines
 
+If a line is selected, it will begin with a distinctive marker.
+
+You can open all selected files in tabs, splits or vertical splits.
+
 ## Filtering
 
 In most dedicated buffers, the first line is left almost empty, with
