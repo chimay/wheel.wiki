@@ -19,6 +19,8 @@
 	* [Map](#map)
 	* [Filter](#filter)
 	* [Repeat](#repeat)
+	* [Join](#join)
+	* [Split](#split)
 + [Constants](#constants)
 + [Variable containing code](#variable-containing-code)
 	* [Ex command](#ex-command)
@@ -472,6 +474,60 @@ eval nested[1]->add(3)
 eval nested[2]->add(4)
 eval nested[3]->add(5)
 echo nested
+```
+
+## Join
+
+Concatenate list element in a string with `join()`.
+
+Default separator is space :
+
+```vim
+let list = range(10)
+echo join(list)
+echo join(list, ' ')
+```
+
+Alternative separator :
+
+```vim
+let list = range(10)
+echo join(list, ' - ')
+```
+
+## Split
+
+Split string in list elements with `split()`.
+
+Default separator is space :
+
+```vim
+let string = 'one two three'
+echo split(string)
+echo split(string, ' ')
+```
+
+Alternative separator :
+
+```vim
+let string = 'one - two - three'
+echo split(string, ' - ')
+```
+
+Inner empty elements are kept :
+
+```vim
+let string = 'one -  - two - three'
+echo split(string, ' - ')
+```
+
+Empty element at begin or end are kept only if asked :
+
+```vim
+let string = ' - one - two - three - '
+echo split(string, ' - ')
+let keepempty = v:true
+echo split(string, ' - ', keepempty)
 ```
 
 # Constants
