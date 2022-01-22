@@ -3,10 +3,12 @@
 <!-- vim-markdown-toc GFM -->
 
 + [Introduction](#introduction)
++ [Tools](#tools)
 	* [Wrapping up things](#wrapping-up-things)
 	* [Select entries](#select-entries)
 	* [Filtering](#filtering)
-	* [Input history](#input-history)
+		- [Special keywords](#special-keywords)
+		- [Input history](#input-history)
 	* [Action](#action)
 	* [Reload](#reload)
 	* [Quit](#quit)
@@ -92,19 +94,26 @@
 
 The available actions depend on the buffer type :
 
-- Menu buffers allow you to launch a wheel function
-- Navigation buffers allow you to switch to a :
+- menu buffers allow you to launch a wheel function
+- navigation buffers allow you to go to a :
   + location, circle or torus
   + MRU file, locate file
   + grep result
   + and so on
-- Reordering buffers allow you to reorder locations, circles or toruses
-- Reorganize buffer allows you fine grain operations
-  + Move, copy or delete locations, circles and toruses, using folds
-  + Change locations settings like name, line, col
-  + Be sure you know what you’re doing
-- Reorganize tabs and windows
+- reorganizing buffers allow you to
+  + rename locations, circles or toruses
+  + rename files
+  + reorder locations, circles or toruses
+  + move, copy or delete locations, circles and toruses
+  + perform fine grain operation
+      + change locations settings like name, line, col
+  + reorganize tabs and windows
+- edit buffers allow you to
+  + edit grep results
+  + edit narrow of current file
+  + edit narrow of all circle files
 
+# Tools
 ## Wrapping up things
 
 In normal mode, the keys `j`/`k` and `<up>`/`<down>` wrap the buffer :
@@ -123,12 +132,15 @@ Some dedicated buffers will act on selected entries. You can hit :
 
 ## Filtering
 
-In most dedicated buffers, the first line is left empty : it is used as
-an input line to filter the buffer. You can go to insert mode and filter
-the elements with each pattern you enter on the input (first) line. Typing
-`<space>`, `<esc>` or `<enter>` will update the candidates. Note that `<C-c>`
-is not mapped, in case you need to go to normal mode without triggering
-the filter function.
+In most dedicated buffers, the first line is left almost empty, with
+just a prompt : it is used as an input line to filter the buffer. You
+can go to insert mode and filter the elements with each pattern you
+enter on the input (first) line. Typing `<space>`, `<esc>` or `<enter>`
+will update the candidates. Note that `<C-c>` is not mapped, in case
+you need to go to normal mode without triggering the filter function.
+
+Pressing `i` or `a` will move the cursor to the first line and go to
+insert mode.
 
 A space between two patterns is a logical and. So, `one two` will
 display lines containing both `one` and `two`.
@@ -150,14 +162,22 @@ For example, if you have the completion list `small flower`, `big flower`,
 - the patterns `all !ower` will narrow down to `small fruit`
 - the patterns `al|owe` will narrow down to `small flower`, `small fruit`, `big flower`
 
-There are also special words :
+### Special keywords
+
+Special filtering keywords are available :
 
 - `=s` or `=selection` : the filtered elements will belong to the current selection
 
-## Input history
+If `small flower` and `big fruit` are selected :
 
-An input history is available in insert mode. You can insert the
-previous/next input with `<Up>`/`<Down>` or `<M-p>`/`<M-n>`.
+- the pattern `=s` will narrow down to `small flower`, `big fruit`
+- the patterns `=s fl` will narrow down to `small flower`
+- the patterns `=s bi` will narrow down to `big fruit`
+
+### Input history
+
+An input history is available in the filter line. You can insert the
+previous/next input in insert mode with `<Up>`/`<Down>` or `<M-p>`/`<M-n>`.
 
 The keys `<PageUp>`/`PageDown` or `<M-r>`/`<M-s>` will insert the
 previous/next input matching the beginning of the inserted line, until
@@ -180,7 +200,6 @@ Available on most dedicated buffers.
 
 Press `q` to quit the dedicated buffer. It is not lost : you can reopen it
 any time with `<m-w><end>`.
-
 
 # Buffer ring
 
