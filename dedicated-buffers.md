@@ -898,7 +898,7 @@ buffer number | line number | filename | line content
 
 ## Substitution
 
-The map `<M-s>` launch a |:substitute| wrapper. There are a few advantages
+The map `<M-s>` launch a `:substitute` wrapper. There are a few advantages
 to use it instead of a plain `:s/.../.../g`.
 
 First, only the line contents are modified, the other fields remain
