@@ -14,6 +14,7 @@
 	* [Dictionaries](#dictionaries)
 	* [Copy](#copy)
 	* [Nested](#nested)
+	* [Search](#search)
 	* [Add](#add)
 	* [Remove](#remove)
 	* [Map](#map)
@@ -347,6 +348,23 @@ let deep[0][1] = 100
 " no change in original
 echo nested_list
 echo deep
+```
+
+## Search
+
+First index where element is found :
+
+```vim
+let list = [2, 3, 4, 1]
+echo list->index(3)
+```
+
+You can specify the starting index :
+
+```vim
+let list = [2, 3, 4, 1, 3, 2]
+echo list->index(3)
+echo list->index(3, 2)
 ```
 
 ## Add
