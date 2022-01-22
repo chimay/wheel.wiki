@@ -12,8 +12,8 @@
 	* [Filtering](#filtering)
 		- [Special keywords](#special-keywords)
 		- [Input history](#input-history)
-		- [Preview](#preview)
-		- [Follow mode](#follow-mode)
+	* [Preview](#preview)
+	* [Follow mode](#follow-mode)
 + [Buffer ring](#buffer-ring)
 + [Layer ring](#layer-ring)
 + [Menu](#menu)
@@ -203,14 +203,14 @@ The keys `<PageUp>`/`PageDown` or `<M-r>`/`<M-s>` will insert the
 previous/next input matching the beginning of the inserted line, until
 the cursor.
 
-### Preview
+## Preview
 
 In navigation buffers, you can preview the buffer/location matching the
 cursor line with `p`. It is displayed in the previous tab window.
 
 You can go back any time in the original buffer with `o`.
 
-### Follow mode
+## Follow mode
 
 The key `f` enable the follow mode : the preview will then follow the cursor
 each time you press `j` or `k`.
