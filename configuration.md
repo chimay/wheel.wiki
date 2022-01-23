@@ -26,6 +26,9 @@
 + [Max number of tabs](#max-number-of-tabs)
 + [Max number or horizontal splits](#max-number-or-horizontal-splits)
 + [Max number or vertical splits](#max-number-or-vertical-splits)
++ [Filter prompt in dedicated buffers](#filter-prompt-in-dedicated-buffers)
++ [Selection marker](#selection-marker)
++ [Signs](#signs)
 + [Tabline](#tabline)
 	* [Text](#text)
 	* [Gui tabs of gvim](#gui-tabs-of-gvim)
@@ -318,6 +321,46 @@ Maximum number of vertical splits in layouts :
 let g:wheel_config.maxim.vertical = 4
 ~~~
 
+# Filter prompt in dedicated buffers
+
+You can customize the filter prompt in dedicated buffers :
+
+```vim
+let g:wheel_config.display.prompt = 'wheel $ '
+```
+
+Default : '☯ '
+
+# Selection marker
+
+You can customize the selection marker in dedicated buffers : >
+
+```vim
+let g:wheel_config.display.selection = '-> '
+```
+
+Default : '☰ '
+
+# Signs
+
+By default, signs are displayed at wheel locations. You can disable it
+if you want :
+
+```vim
+let g:wheel_config.display.sign.switch = v:false
+```
+
+The sign settings for wheel location can also be modified :
+
+
+```vim
+let g:wheel_config.display.sign.settings = { 'text' : '@' }
+```
+
+Default : '☯'
+
+See also `sign.txt` and `:sign` in vim help.
+
 # Tabline
 ## Text
 
@@ -352,8 +395,10 @@ Here is an example of a complete configuration :
 
 ~~~vim
 " Init
-let g:wheel_config={}
-let g:wheel_config.maxim={}
+let g:wheel_config              = {}
+let g:wheel_config.maxim        = {}
+let g:wheel_config.display      = {}
+let g:wheel_config.display.sign = {}
 
 " The file where toruses and circles will be stored and read
 let g:wheel_config.file = '~/.local/share/wheel/auto.vim'
@@ -401,4 +446,11 @@ let g:wheel_config.maxim.tabs = 12
 let g:wheel_config.maxim.horizontal = 3
 " Maximum number of vertical splits
 let g:wheel_config.maxim.vertical = 4
+
+" Filter prompt in dedicated buffers
+let g:wheel_config.display.prompt = 'wheel $ '
+" Selection marker in dedicated buffers
+let g:wheel_config.display.selection = '-> '
+" Sign text at wheel locations
+let g:wheel_config.display.sign.settings = { 'text' : '@' }
 ~~~
