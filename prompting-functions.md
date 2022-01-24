@@ -21,7 +21,6 @@
 
 <!-- vim-markdown-toc -->
 # Add
-
 ## Add a new torus
 
 The default mapping is `<M-w><S-a>`.

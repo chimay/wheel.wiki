@@ -421,6 +421,9 @@ adapt them to your taste and add them to your init file.
 | --------------    | --------------------------------------------- |
 | `<M-=>`           | Meta menu                                     |
 | `<M-m>`           | Main menu                                     |
+| `<M-i>`           | Wheel dashboard : torus > circle > location   |
+| `<C-$>`           | Sync down : jump to current location          |
+| `<M-$>`           | Sync up : find closest wheel location         |
 | `<M-Insert>`      | Add location to the current circle            |
 | `<M-Del>`         | Delete current location                       |
 | `<C-PageUp>`      | Go to previous location                       |
@@ -503,6 +506,7 @@ exe nmap '<m-m>          <plug>(wheel-menu-main)'
 exe nmap '<m-=>          <plug>(wheel-menu-meta)'
 " Sync
 exe nmap '<m-i>          <plug>(wheel-dashboard)'
+exe nmap '<c-$>          <plug>(wheel-sync-down)'
 exe nmap '<m-$>          <plug>(wheel-sync-up)'
 " Add, Delete
 exe nmap '<m-insert>     <plug>(wheel-prompt-add-here)'
@@ -644,9 +648,6 @@ It’s also available in the help section of the main or meta menu, as
 Some bindings that you may find useful :
 
 ~~~vim
-" jump to current location in wheel
-nmap <silent> <d-$>       <plug>(wheel-sync-down)
-
 " alternate
 nmap <silent> <d-^>       <plug>(wheel-alternate-other-torus)
 

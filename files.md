@@ -22,6 +22,9 @@ after/plugin/wheel.vim :
 
 - link keys to `<plug>` maps
 
+This way, we can know the customized value of `g:wheel_config.mappings`
+level.
+
 # Autoload
 
 Here is a list of files in `autoload/wheel/`, and a brief description
