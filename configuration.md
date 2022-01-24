@@ -2,6 +2,7 @@
 
 <!-- vim-markdown-toc GFM -->
 
++ [Vim options](#vim-options)
 + [Dictionary](#dictionary)
 + [File](#file)
 + [Autoread](#autoread)
@@ -36,6 +37,12 @@
 + [Example](#example)
 
 <!-- vim-markdown-toc -->
+
+# Vim options
+
+To facilitate the navigation between buffers, the following vim options
+can be useful :
+
 ~~~vim
 set hidden
 set bufhidden=hide
@@ -52,13 +59,6 @@ set wildmode=longest,full
 ~~~
 
 See vim help on `'wildmode'` to adapt it to your taste.
-
-To spot the cursor line in other windows while browsing a dedicated
-buffer, you can either :
-
-- activate the `'cursorline'` option
-- activate the `'number'` and `'relativenumber'` options,
-  and set `hl-CursorLineNr` to a different color than `hl-LineNr`
 
 # Dictionary
 
