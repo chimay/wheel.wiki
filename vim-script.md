@@ -2,6 +2,7 @@
 
 <!-- vim-markdown-toc GFM -->
 
++ [Introduction](#introduction)
 + [Help](#help)
 + [Expression](#expression)
 + [Numbers](#numbers)
@@ -38,9 +39,10 @@
 	* [Lines](#lines)
 		- [Current buffer](#current-buffer)
 		- [Any buffer](#any-buffer)
-+ [Output](#output)
++ [Stream : Input / Output](#stream--input--output)
 	* [Ex command output into a variable](#ex-command-output-into-a-variable)
 	* [Shell command output into a variable](#shell-command-output-into-a-variable)
+	* [File content into a list](#file-content-into-a-list)
 	* [List content into a file](#list-content-into-a-file)
 + [Functions](#functions)
 	* [Name](#name)
@@ -56,7 +58,7 @@
 	* [Closure](#closure)
 	* [Dict functions](#dict-functions)
 + [Tabs & windows](#tabs--windows)
-	* [Introduction](#introduction)
+	* [Introduction](#introduction-1)
 	* [Tab number](#tab-number)
 	* [Buffer list of a tab](#buffer-list-of-a-tab)
 	* [Local window number](#local-window-number)
@@ -75,6 +77,19 @@
 	* [Let it be](#let-it-be)
 
 <!-- vim-markdown-toc -->
+
+# Introduction
+
+VimL is full of features, but sometimes it is hard to find which function
+or command will do the job you want.
+
+If you ever searched the web for `vim script ex command output in a var`,
+you surely have had results talking about `:redir`. This is ok, but
+there is a more elegant solution for this particular problem.
+
+This wiki collects vim script snippets, whose some were hard to find. You
+may already know some of them, and I hope you will gladly discover
+the others.
 
 # Help
 
@@ -762,7 +777,7 @@ echo getbufline(bufnum, 1, '$')[4]
 
 See also `setbufline()`, `appendbufline()`.
 
-# Output
+# Stream : Input / Output
 ## Ex command output into a variable
 
 With `execute()` :
@@ -794,6 +809,20 @@ let var = system('ls -l')
 echo var
 let list = systemlist('ls -l')
 echo list
+```
+
+## File content into a list
+
+With `readfile()` :
+
+```vim
+let file = expand('~/Documents/file')
+let list = readfile(file)
+echo list
+let head = readfile(file, '', 10)
+echo head
+let tail = readfile(file, '', -10)
+echo tail
 ```
 
 ## List content into a file
