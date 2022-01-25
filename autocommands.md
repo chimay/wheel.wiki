@@ -12,7 +12,7 @@
 	* [Other events](#other-events)
 + [Auto update](#auto-update)
 + [MRU files](#mru-files)
-+ [Yank wheel](#yank-wheel)
++ [Yank ring](#yank-ring)
 + [Example](#example)
 
 <!-- vim-markdown-toc -->
@@ -128,7 +128,7 @@ to the wheel :
 autocmd BufRead * call wheel#attic#record()
 ```
 
-# Yank wheel
+# Yank ring
 
 If you want to record your yanks/delete, you can add this autommand to
 your init file :
@@ -161,7 +161,7 @@ augroup wheel
 	autocmd BufLeave * call wheel#vortex#update()
 	" Add current non-wheel file to MRU files
 	autocmd BufRead * call wheel#attic#record()
-	" To record your yanks in the yank wheel
+	" To record your yanks in the yank ring
 	autocmd TextYankPost * call wheel#codex#add()
 augroup END
 ```

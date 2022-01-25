@@ -2,7 +2,6 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Introduction](#introduction)
 	* [Wrapping up things](#wrapping-up-things)
 	* [Action](#action)
 	* [Reload](#reload)
@@ -91,9 +90,6 @@
 	* [Async mode](#async-mode)
 
 <!-- vim-markdown-toc -->
-
-# Introduction
-
 The available actions depend on the buffer type :
 
 - menu buffers allow you to launch a wheel function
@@ -292,7 +288,7 @@ launch a sub-menu. Each sub-menu holds actions of the same category :
 - alternate last two elements
 - reorganize elements
 - run a command and collect its output
-- paste from yank wheel
+- paste from yank ring
 - layouts
   + in tabs
   + in windows
@@ -875,30 +871,30 @@ As usual, you can filter the elements in insert mode.
 The available local maps are :
 
  - `<enter>` : paste a yank after cursor
- - `g<enter>` : paste a yank after cursor, leave yank wheel opened
- - `p` : paste a yank after cursor, leave yank wheel opened
- - `P` : paste a yank before cursor, leave yank wheel opened
+ - `g<enter>` : paste a yank after cursor, leave yank ring opened
+ - `p` : paste a yank after cursor, leave yank ring opened
+ - `P` : paste a yank before cursor, leave yank ring opened
 
 ## List mode
 
-The yank wheel buffer in list mode is launched by `<M-w>y`.
+The yank ring buffer in list mode is launched by `<M-w>y`.
 
 Each line of the dedicated buffer is one of your yanks, represented as a
 list, one element per line.
 
 ## Plain mode
 
-The yank wheel buffer in plain mode is launched by `<M-w>p`.
+The yank ring buffer in plain mode is launched by `<M-w>p`.
 
 All your yanks are concatenated and displayed in the dedicated buffer.
 
 In normal mode, the paste is done linewise or characterwise, depending
 on the mapping used :
 
- - `p` : paste a yank linewise after cursor, leave yank wheel opened
- - `P` : paste a yank linewise before cursor, leave yank wheel opened
- - `gp` : paste a yank characterwise after cursor, leave yank wheel opened
- - `gP` : paste a yank characterwise before cursor, leave yank wheel opened
+ - `p` : paste a yank linewise after cursor, leave yank ring opened
+ - `P` : paste a yank linewise before cursor, leave yank ring opened
+ - `gp` : paste a yank characterwise after cursor, leave yank ring opened
+ - `gP` : paste a yank characterwise before cursor, leave yank ring opened
 
 ## Visual mode
 
@@ -907,7 +903,7 @@ done characterwise.
 
 ## Menus
 
-The yank wheel buffers can also be launched from the main & meta menus.
+The yank ring buffers can also be launched from the main & meta menus.
 
 # Undo list
 

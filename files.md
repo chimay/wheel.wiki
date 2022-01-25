@@ -39,7 +39,7 @@ of the modules within them.
 | chain.vim         | List helpers                               |
 | checknfix.vim     | Check & fix variables                      |
 | clipper.vim       | Yank buffers                               |
-| codex.vim         | Yank wheel                                 |
+| codex.vim         | Yank ring                                 |
 | complete.vim      | Completion functions                       |
 | crystal.vim       | Internal variables                         |
 | cuboctahedron.vim | Reshaping : reorder, reorganize            |

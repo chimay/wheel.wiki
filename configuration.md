@@ -21,8 +21,8 @@
 + [Max number of elements in history](#max-number-of-elements-in-history)
 + [Max number of elements in input history](#max-number-of-elements-in-input-history)
 + [Max number of elements in mru](#max-number-of-elements-in-mru)
-+ [Max number of elements in yank wheel](#max-number-of-elements-in-yank-wheel)
-+ [Max size of a yank in yank wheel](#max-size-of-a-yank-in-yank-wheel)
++ [Max number of elements in yank ring](#max-number-of-elements-in-yank-ring)
++ [Max size of a yank in yank ring](#max-size-of-a-yank-in-yank-ring)
 + [Max layers in dedicated buffers](#max-layers-in-dedicated-buffers)
 + [Max number of tabs](#max-number-of-tabs)
 + [Max number or horizontal splits](#max-number-or-horizontal-splits)
@@ -273,17 +273,17 @@ Maximum number of elements in mru :
 let g:wheel_config.maxim.mru = 120
 ~~~
 
-# Max number of elements in yank wheel
+# Max number of elements in yank ring
 
-Maximum number of elements in the yank wheel :
+Maximum number of elements in the yank ring :
 
 ~~~vim
 let g:wheel_config.maxim.yanks = 300
 ~~~
 
-# Max size of a yank in yank wheel
+# Max size of a yank in yank ring
 
-Maximum size of elements in the yank wheel :
+Maximum size of elements in the yank ring :
 
 ~~~vim
 let g:wheel_config.maxim.yank_size = 3000
@@ -433,9 +433,9 @@ let g:wheel_config.maxim.input = 100
 " Maximum number of elements in mru
 let g:wheel_config.maxim.mru = 120
 
-" Maximum number of elements in yank wheel
+" Maximum number of elements in yank ring
 let g:wheel_config.maxim.yanks = 300
-" Maximum size of elements in yank wheel
+" Maximum size of elements in yank ring
 let g:wheel_config.maxim.yank_size = 3000
 
 " Maximum number of tabs
