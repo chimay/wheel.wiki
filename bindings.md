@@ -422,8 +422,8 @@ The level 10 offers mappings without prefix for the most used wheel
 functions. You can set the mapping level to 10 to activate them, or
 adapt them to your taste and add them to your init file.
 
-| Mapping         | Action                                        |
-| --------------  | --------------------------------------------- |
+| Mapping           | Action                                        |
+| ----------------  | --------------------------------------------- |
 | `<M-=>`           | Meta menu                                     |
 | `<M-m>`           | Main menu                                     |
 | `<M-i>`           | Wheel dashboard : torus > circle > location   |
