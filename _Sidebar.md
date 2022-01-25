@@ -2,7 +2,7 @@
 
 [[step-by-step]]
 
-[[elements]]
+[[straightforward]]
 
 [[completion]]
 

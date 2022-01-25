@@ -2,14 +2,6 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Add](#add)
-	* [Add a new torus](#add-a-new-torus)
-	* [Add a circle to the current torus](#add-a-circle-to-the-current-torus)
-	* [Add a location to the current circle](#add-a-location-to-the-current-circle)
-+ [Rename](#rename)
-	* [Rename the current torus](#rename-the-current-torus)
-	* [Rename the current circle](#rename-the-current-circle)
-	* [Rename the current location](#rename-the-current-location)
 + [Switch](#switch)
 	* [Switch element in the wheel](#switch-element-in-the-wheel)
 	* [Switch file](#switch-file)
@@ -18,62 +10,21 @@
 	* [Switch in (neo)vim lists](#switch-in-neovim-lists)
 	* [Switch dedicated buffer](#switch-dedicated-buffer)
 	* [Switch layer in ring](#switch-layer-in-ring)
++ [Add](#add)
+	* [Add a new torus](#add-a-new-torus)
+	* [Add a circle to the current torus](#add-a-circle-to-the-current-torus)
+	* [Add a location to the current circle](#add-a-location-to-the-current-circle)
++ [Delete](#delete)
++ [Rename](#rename)
+	* [Rename the current torus](#rename-the-current-torus)
+	* [Rename the current circle](#rename-the-current-circle)
+	* [Rename the current location](#rename-the-current-location)
+	* [Rename current location & file](#rename-current-location--file)
++ [Rename](#rename-1)
++ [Copy](#copy)
++ [Move](#move)
 
 <!-- vim-markdown-toc -->
-# Add
-## Add a new torus
-
-The default mapping is `<M-w><S-a>`.
-
-## Add a circle to the current torus
-
-The default mapping is `<M-w><C-a>`.
-
-When you add a circle, you are prompted for a name. The completion is
-based on the current file directory. Different flavours are available :
-
-- simple : just the directory of the current file
-- path relative to the current local directory
-- absolute path
-
-You can of course adapt the completed name before confirming with
-`<enter>`. In fact, the name you choose can be anything you want, as
-long as it is not already in the current torus.
-
-## Add a location to the current circle
-
-The default mapping is `<M-w>a`.
-
-When you add a location, you are prompted for a name. The completion is
-based on the current file name. Different flavours are available :
-
-- file name without extension
-- file name with extension
-- file name with relative path
-- file name with absolute path
-
-You can of course adapt the completed name before confirming with
-`<enter>`. In fact, the name you choose can be anything you want, as
-long as it is not already in the current circle.
-
-# Rename
-
-## Rename the current torus
-
-The default mapping is `<M-w><S-n>`.
-
-## Rename the current circle
-
-The default mapping is `<M-w><C-n>`.
-
-The completion is the same as for adding a circle.
-
-## Rename the current location
-
-The default mapping is `<M-w>n`.
-
-The completion is the same as for adding a location.
-
 # Switch
 ## Switch element in the wheel
 
@@ -146,3 +97,96 @@ Example of layer type :
 - buffers
 - yank/plain
 - ...
+
+# Add
+## Add a new torus
+
+The default mapping is `<M-w><S-a>`.
+
+## Add a circle to the current torus
+
+The default mapping is `<M-w><C-a>`.
+
+When you add a circle, you are prompted for a name. The completion is
+based on the current file directory. Different flavours are available :
+
+- simple : just the directory of the current file
+- path relative to the current local directory
+- absolute path
+
+You can of course adapt the completed name before confirming with
+`<enter>`. In fact, the name you choose can be anything you want, as
+long as it is not already in the current torus.
+
+## Add a location to the current circle
+
+The default mapping is `<M-w>a`.
+
+When you add a location, you are prompted for a name. The completion is
+based on the current file name. Different flavours are available :
+
+- file name without extension
+- file name with extension
+- file name with relative path
+- file name with absolute path
+
+You can of course adapt the completed name before confirming with
+`<enter>`. In fact, the name you choose can be anything you want, as
+long as it is not already in the current circle.
+
+You can also add :
+
+- a file with `<M-w>+f`
+- a buffer with `<M-w>+b`
+- all files matching a glob with `<M-w>*`
+
+# Delete
+
+Default mappings :
+
+- `<M-w>d`     : delete location
+- `<M-w><C-d>` : delete circle
+- `<M-w>D`     : delete torus
+
+# Rename
+## Rename the current torus
+
+The default mapping is `<M-w><S-n>`.
+
+## Rename the current circle
+
+The default mapping is `<M-w><C-n>`.
+
+The completion is the same as for adding a circle.
+
+## Rename the current location
+
+The default mapping is `<M-w>n`.
+
+The completion is the same as for adding a location.
+
+## Rename current location & file
+
+The default mapping is `<M-w><M-n>`.
+
+Before renaming files, it's always a good thing to do a backup of your
+files first, or even better, to work within a VCS repository, like git.
+
+# Rename
+
+- `<M-w>n`     : rename location
+- `<M-w><C-n>` : rename circle
+- `<M-w>N`     : rename torus
+- `<M-w>n`     : rename location & file
+
+# Copy
+
+- `<M-w>c`     : copy location to another circle
+- `<M-w><M-c>` : copy circle to another torus
+- `<M-w>C`     : copy torus
+
+# Move
+
+- `<M-w>m`     : copy location to another circle
+- `<M-w>M`   : copy circle to another torus
+
