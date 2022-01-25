@@ -328,8 +328,8 @@ Dedicated buffers :
 
 | Prefix + | With default prefix | Action                    |
 | -------- | ------------------- | ------------------------- |
-| `y`        | `<M-w>y`              | Yank ring in list mode   |
-| `p`        | `<M-w>p`              | Yank ring in plain mode  |
+| `y`      | `<M-w>y`            | Yank ring in list mode    |
+| `p`      | `<M-w>p`            | Yank ring in plain mode   |
 
 ## Reorganizing buffers
 
@@ -485,8 +485,8 @@ adapt them to your taste and add them to your init file.
 | `<M-C-o>`         | Occur in current file, dedicated buffer       |
 | `<M-g>`           | Grep in current circle files                  |
 | `<M-S-o>`         | Outline in current circle files               |
-| `<M-y>`           | Paste yank ring element in list mode         |
-| `<M-p>`           | Paste yank ring element in plain mode        |
+| `<M-y>`           | Paste yank ring element in list mode          |
+| `<M-p>`           | Paste yank ring element in plain mode         |
 | `<M-S-u>`         | Undo list                                     |
 | `<M-!>`           | Buffer with output of ex or shell command     |
 | `<M-&>`           | Async shell command in dedicated buffer       |
