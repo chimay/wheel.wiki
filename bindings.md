@@ -422,82 +422,82 @@ The level 10 offers mappings without prefix for the most used wheel
 functions. You can set the mapping level to 10 to activate them, or
 adapt them to your taste and add them to your init file.
 
-| Mapping        | Action                                        |
-| -------------- | --------------------------------------------- |
-| <M-=>          | Meta menu                                     |
-| <M-m>          | Main menu                                     |
-| <M-i>          | Wheel dashboard : torus > circle > location   |
-| <C-$>          | Sync down : jump to current location          |
-| <M-$>          | Sync up : find closest wheel location         |
-| <C-PageUp>     | Go to previous location                       |
-| <C-PageDown>   | Go to next location                           |
-| <C-Home>       | Go to previous circle                         |
-| <C-End>        | Go to next circle                             |
-| <S-Home>       | Go to previous torus                          |
-| <S-End>        | Go to next torus                              |
-| <M-Enter>      | Prompt for a location to switch to            |
-| <C-Enter>      | Prompt for a circle to switch to              |
-| <S-Enter>      | Prompt for a torus to switch to               |
-| <Space>        | Choose location in dedicated buffer           |
-| <C-Space>      | Choose circle in dedicated buffer             |
-| <S-Space>      | Choose torus in dedicated buffer              |
-| <M-x>          | Prompt for a location in index to switch to   |
-| <M-S-x>        | Index of toruses > circles > locations        |
-| <M-C-x>        | Choose element in wheel folding tree          |
-| <M-PageUp>     | Go to newer location in history               |
-| <M-PageDown>   | Go to older location in history               |
-| <M-C-PageUp>   | Go to newer location in same circle           |
-| <M-C-PageDown> | Go to older location in same circle           |
-| <M-S-PageUp>   | Go to newer location in same torus            |
-| <M-S-PageDown> | Go to older location in same torus            |
-| <M-h>          | History index in prompt                       |
-| <M-C-h>        | History index in dedicated buffer             |
-| <C-^>          | Alternate last two locations                  |
-| <M-^>          | Alternate in the same circle                  |
-| <M-C-^>        | Alternate in another circle of the same torus |
-| <M-b>          | Buffers, prompting function                   |
-| <M-C-b>        | Buffers, dedicated buffer                     |
-| <M-S-b>        | All buffers, including unlisted ones          |
-| <M-v>          | Go to tab & window, prompt mode               |
-| <M-C-v>        | Tabs & windows in tree mode, dedicated buffer |
-| <M-S-v>        | Tabs & windows, dedicated buffer              |
-| <M-'>          | Markers, prompting function                   |
-| <M-k>          | Markers, prompting function                   |
-| <M-j>          | Jumps, prompting function                     |
-| <M-,>          | Changes, prompting function                   |
-| <M-t>          | Tags, prompting function                      |
-| <M-C-k>        | Markers, dedicated buffer                     |
-| <M-C-j>        | Jumps, dedicated buffer                       |
-| <M-;>          | Changes, dedicated buffer                     |
-| <M-C-t>        | Tags, dedicated buffer                        |
-| <M-Insert>     | Add location to the current circle            |
-| <M-Del>        | Delete current location                       |
-| <M-r>          | Reorganize wheel elements                     |
-| <M-C-r>        | Reorganize tabs and windows                   |
-| <M-C-g>        | Grep in edit mode                             |
-| <M-n>          | Narrow current file                           |
-| <M-C-n>        | Narrow all circle files                       |
-| <M-l>          | Locate                                        |
-| <M-f>          | Find                                          |
-| <M-C-f>        | Async find                                    |
-| <M-u>          | Most Recently Used files not found in wheel   |
-| <M-o>          | Occur in current file, prompting function     |
-| <M-C-o>        | Occur in current file, dedicated buffer       |
-| <M-g>          | Grep in current circle files                  |
-| <M-S-o>        | Outline in current circle files               |
-| <M-y>          | Paste yank wheel element in list mode         |
-| <M-p>          | Paste yank wheel element in plain mode        |
-| <M-S-u>        | Undo list                                     |
-| <M-!>          | Buffer with output of ex or shell command     |
-| <M-&>          | Async shell command in dedicated buffer       |
-| <M-Tab>        | Save (push) dedicated buffer                  |
-| <M-Backspace>  | Remove (pop) dedicated buffer                 |
-| <M-Home>       | Cycle dedicated buffers, leftward             |
-| <M-End>        | Cycle dedicated buffers, rightward            |
-| <M-Space>      | Switch dedicated buffer                       |
-| <M-z>          | Zoom : one tab, one window                    |
-| <S-PageUp>     | Rotate windows counter clockwise              |
-| <S-PageDown>   | Rotate windows clockwise                      |
+| Mapping         | Action                                        |
+| --------------  | --------------------------------------------- |
+| `<M-=>`           | Meta menu                                     |
+| `<M-m>`           | Main menu                                     |
+| `<M-i>`           | Wheel dashboard : torus > circle > location   |
+| `<C-$>`           | Sync down : jump to current location          |
+| `<M-$>`           | Sync up : find closest wheel location         |
+| `<C-PageUp>`      | Go to previous location                       |
+| `<C-PageDown>`    | Go to next location                           |
+| `<C-Home>`        | Go to previous circle                         |
+| `<C-End>`         | Go to next circle                             |
+| `<S-Home>`        | Go to previous torus                          |
+| `<S-End>`         | Go to next torus                              |
+| `<M-Enter>`       | Prompt for a location to switch to            |
+| `<C-Enter>`       | Prompt for a circle to switch to              |
+| `<S-Enter>`       | Prompt for a torus to switch to               |
+| `<Space>`         | Choose location in dedicated buffer           |
+| `<C-Space>`       | Choose circle in dedicated buffer             |
+| `<S-Space>`       | Choose torus in dedicated buffer              |
+| `<M-x>`           | Prompt for a location in index to switch to   |
+| `<M-S-x>`         | Index of toruses > circles > locations        |
+| `<M-C-x>`         | Choose element in wheel folding tree          |
+| `<M-PageUp>`      | Go to newer location in history               |
+| `<M-PageDown>`    | Go to older location in history               |
+| `<M-C-PageUp>`    | Go to newer location in same circle           |
+| `<M-C-PageDown>`  | Go to older location in same circle           |
+| `<M-S-PageUp>`    | Go to newer location in same torus            |
+| `<M-S-PageDown>`  | Go to older location in same torus            |
+| `<M-h>`           | History index in prompt                       |
+| `<M-C-h>`         | History index in dedicated buffer             |
+| `<C-^>`           | Alternate last two locations                  |
+| `<M-^>`           | Alternate in the same circle                  |
+| `<M-C-^>`         | Alternate in another circle of the same torus |
+| `<M-b>`           | Buffers, prompting function                   |
+| `<M-C-b>`         | Buffers, dedicated buffer                     |
+| `<M-S-b>`         | All buffers, including unlisted ones          |
+| `<M-v>`           | Go to tab & window, prompt mode               |
+| `<M-C-v>`         | Tabs & windows in tree mode, dedicated buffer |
+| `<M-S-v>`         | Tabs & windows, dedicated buffer              |
+| `<M-singlequote>` | Markers, prompting function                   |
+| `<M-k>`           | Markers, prompting function                   |
+| `<M-j>`           | Jumps, prompting function                     |
+| `<M-,>`           | Changes, prompting function                   |
+| `<M-t>`           | Tags, prompting function                      |
+| `<M-C-k>`         | Markers, dedicated buffer                     |
+| `<M-C-j>`         | Jumps, dedicated buffer                       |
+| `<M-;>`           | Changes, dedicated buffer                     |
+| `<M-C-t>`         | Tags, dedicated buffer                        |
+| `<M-Insert>`      | Add location to the current circle            |
+| `<M-Del>`         | Delete current location                       |
+| `<M-r>`           | Reorganize wheel elements                     |
+| `<M-C-r>`         | Reorganize tabs and windows                   |
+| `<M-C-g>`         | Grep in edit mode                             |
+| `<M-n>`           | Narrow current file                           |
+| `<M-C-n>`         | Narrow all circle files                       |
+| `<M-l>`           | Locate                                        |
+| `<M-f>`           | Find                                          |
+| `<M-C-f>`         | Async find                                    |
+| `<M-u>`           | Most Recently Used files not found in wheel   |
+| `<M-o>`           | Occur in current file, prompting function     |
+| `<M-C-o>`         | Occur in current file, dedicated buffer       |
+| `<M-g>`           | Grep in current circle files                  |
+| `<M-S-o>`         | Outline in current circle files               |
+| `<M-y>`           | Paste yank wheel element in list mode         |
+| `<M-p>`           | Paste yank wheel element in plain mode        |
+| `<M-S-u>`         | Undo list                                     |
+| `<M-!>`           | Buffer with output of ex or shell command     |
+| `<M-&>`           | Async shell command in dedicated buffer       |
+| `<M-Tab>`         | Save (push) dedicated buffer                  |
+| `<M-Backspace>`   | Remove (pop) dedicated buffer                 |
+| `<M-Home>`        | Cycle dedicated buffers, leftward             |
+| `<M-End>`         | Cycle dedicated buffers, rightward            |
+| `<M-Space>`       | Switch dedicated buffer                       |
+| `<M-z>`           | Zoom : one tab, one window                    |
+| `<S-PageUp>`      | Rotate windows counter clockwise              |
+| `<S-PageDown>`    | Rotate windows clockwise                      |
 
 Below is the default level 10. To customize it, first set your
 mapping level to less than 10, then copy and adapt the following lines :
