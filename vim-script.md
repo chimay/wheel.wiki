@@ -757,6 +757,8 @@ echo getline('.', '$')
 
 With `setline(line, text)`, you can change a line.
 
+With `append(line, text)`, you can append content below a line.
+
 With `:put =var`, you can add `var` content below the cursor.
 
 With `:put =list`, you add an element of `list` per line.
