@@ -52,29 +52,24 @@
 	* [Fields](#fields-8)
 + [Tags](#tags)
 	* [Fields](#fields-9)
-+ [Yank](#yank)
-	* [List mode](#list-mode)
-	* [Plain mode](#plain-mode)
-	* [Visual mode](#visual-mode)
-	* [Menus](#menus-1)
 + [Reordering](#reordering)
 	* [Mappings](#mappings-1)
-	* [Menus](#menus-2)
+	* [Menus](#menus-1)
 	* [Pressed the wrong button ?](#pressed-the-wrong-button-)
 + [Renaming](#renaming)
 	* [Rename locations & files](#rename-locations--files)
 	* [Mappings](#mappings-2)
-	* [Menus](#menus-3)
+	* [Menus](#menus-2)
 + [Copy & move](#copy--move)
 	* [Mappings](#mappings-3)
-	* [Menus](#menus-4)
+	* [Menus](#menus-3)
 + [Reorganizing](#reorganizing)
 	* [Mappings](#mappings-4)
-	* [Menus](#menus-5)
+	* [Menus](#menus-4)
 	* [Pressed the wrong button ?](#pressed-the-wrong-button--1)
 + [Reorganize tabs and windows](#reorganize-tabs-and-windows)
 	* [Mappings](#mappings-5)
-	* [Menus](#menus-6)
+	* [Menus](#menus-5)
 	* [From context menu](#from-context-menu)
 + [Grep edit mode](#grep-edit-mode)
 	* [Fields](#fields-10)
@@ -84,6 +79,11 @@
 + [Narrow all circle files](#narrow-all-circle-files)
 	* [Fields](#fields-12)
 	* [Substitution](#substitution-1)
++ [Yank](#yank)
+	* [List mode](#list-mode)
+	* [Plain mode](#plain-mode)
+	* [Visual mode](#visual-mode)
+	* [Menus](#menus-6)
 + [Undo list](#undo-list)
 	* [Diff mode](#diff-mode)
 	* [Fields](#fields-13)
@@ -587,46 +587,6 @@ This buffer displays the following columns :
 
 tag type | tag iden | filename | search string
 
-# Yank
-
-As usual, you can filter the elements in insert mode.
-The available local maps are :
-
- - `<enter>` : paste a yank after cursor
- - `g<enter>` : paste a yank after cursor, leave yank wheel opened
- - `p` : paste a yank after cursor, leave yank wheel opened
- - `P` : paste a yank before cursor, leave yank wheel opened
-
-## List mode
-
-The yank wheel buffer in list mode is launched by `<M-w>y`.
-
-Each line of the dedicated buffer is one of your yanks, represented as a
-list, one element per line.
-
-## Plain mode
-
-The yank wheel buffer in plain mode is launched by `<M-w>p`.
-
-All your yanks are concatenated and displayed in the dedicated buffer.
-
-In normal mode, the paste is done linewise or characterwise, depending
-on the mapping used :
-
- - `p` : paste a yank linewise after cursor, leave yank wheel opened
- - `P` : paste a yank linewise before cursor, leave yank wheel opened
- - `gp` : paste a yank characterwise after cursor, leave yank wheel opened
- - `gP` : paste a yank characterwise before cursor, leave yank wheel opened
-
-## Visual mode
-
-You can also go to visual mode and paste your selection. The paste is
-done characterwise.
-
-## Menus
-
-The yank wheel buffers can also be launched from the main & meta menus.
-
 # Reordering
 
 The reordering buffers allow you to quickly reorder Wheel elements by
@@ -908,6 +868,46 @@ vim help.
 Second, if the replacing word is already present in the buffer, it will
 ask you confirmation before running the substitution. So, you can avoid
 confusion in variable names, for instance.
+
+# Yank
+
+As usual, you can filter the elements in insert mode.
+The available local maps are :
+
+ - `<enter>` : paste a yank after cursor
+ - `g<enter>` : paste a yank after cursor, leave yank wheel opened
+ - `p` : paste a yank after cursor, leave yank wheel opened
+ - `P` : paste a yank before cursor, leave yank wheel opened
+
+## List mode
+
+The yank wheel buffer in list mode is launched by `<M-w>y`.
+
+Each line of the dedicated buffer is one of your yanks, represented as a
+list, one element per line.
+
+## Plain mode
+
+The yank wheel buffer in plain mode is launched by `<M-w>p`.
+
+All your yanks are concatenated and displayed in the dedicated buffer.
+
+In normal mode, the paste is done linewise or characterwise, depending
+on the mapping used :
+
+ - `p` : paste a yank linewise after cursor, leave yank wheel opened
+ - `P` : paste a yank linewise before cursor, leave yank wheel opened
+ - `gp` : paste a yank characterwise after cursor, leave yank wheel opened
+ - `gP` : paste a yank characterwise before cursor, leave yank wheel opened
+
+## Visual mode
+
+You can also go to visual mode and paste your selection. The paste is
+done characterwise.
+
+## Menus
+
+The yank wheel buffers can also be launched from the main & meta menus.
 
 # Undo list
 
