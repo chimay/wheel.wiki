@@ -573,7 +573,8 @@ exe nmap '<m-r>          <plug>(wheel-dedibuf-reorganize)'
 exe nmap '<m-c-r>        <plug>(wheel-dedibuf-reorg-tabwins)'
 " ---- refactor
 exe nmap '<m-c-g>        <plug>(wheel-dedibuf-grep-edit)'
-exe nmap_expr '<m-n>     wheel#polyphony#operator()'
+exe nmap '<m-n>          <plug>(wheel-dedibuf-narrow-operator)'
+exe vmap '<m-n>          <plug>(wheel-dedibuf-narrow)'
 exe nmap '<m-c-n>        <plug>(wheel-dedibuf-narrow-circle)'
 " ---- search
 " -- files
