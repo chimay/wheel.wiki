@@ -256,7 +256,7 @@ option to a minimum of 3 :
 Maximum number of elements in the wheel history :
 
 ~~~vim
-let g:wheel_config.maxim.history = 50
+let g:wheel_config.maxim.history = 400
 ~~~
 
 # Max number of elements in input history
@@ -264,7 +264,7 @@ let g:wheel_config.maxim.history = 50
 Maximum number of elements in the input history :
 
 ~~~vim
-let g:wheel_config.maxim.input = 100
+let g:wheel_config.maxim.input = 200
 ~~~
 
 # Max number of elements in mru
@@ -272,7 +272,7 @@ let g:wheel_config.maxim.input = 100
 Maximum number of elements in mru :
 
 ~~~vim
-let g:wheel_config.maxim.mru = 120
+let g:wheel_config.maxim.mru = 300
 ~~~
 
 # Max number of elements in yank ring
@@ -280,7 +280,7 @@ let g:wheel_config.maxim.mru = 120
 Maximum number of elements in the yank ring :
 
 ~~~vim
-let g:wheel_config.maxim.yanks = 300
+let g:wheel_config.maxim.yanks = 500
 ~~~
 
 # Max size of a yank in yank ring
@@ -437,15 +437,15 @@ let g:wheel_config.locate_db = '~/index/locate/home.db'
 let g:wheel_config.grep = 'grep'
 
 " Maximum number of elements in history
-let g:wheel_config.maxim.history = 50
+let g:wheel_config.maxim.history = 400
 " Maximum number of elements in input history
-let g:wheel_config.maxim.input = 100
+let g:wheel_config.maxim.input = 200
 
 " Maximum number of elements in mru
-let g:wheel_config.maxim.mru = 120
+let g:wheel_config.maxim.mru = 300
 
 " Maximum number of elements in yank ring
-let g:wheel_config.maxim.yanks = 300
+let g:wheel_config.maxim.yanks = 500
 " Maximum size of elements in yank ring
 let g:wheel_config.maxim.yank_size = 3000
 
