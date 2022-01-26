@@ -285,7 +285,7 @@ let g:wheel_config.maxim.yanks = 500
 
 # Max size of a yank in yank ring
 
-Maximum size of elements in the yank ring :
+Maximum size of each element in the yank ring, in bytes :
 
 ~~~vim
 let g:wheel_config.maxim.yank_size = 3000
