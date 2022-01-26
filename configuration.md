@@ -392,6 +392,13 @@ set guitablabel=%{wheel#status#guitablabel()}
 If you find a way to customize gui tabs labels for nvim-qt, feel free
 to describe it in a github issue.
 
+If you prefer using text tabs even in nvim-qt, simply put : >
+
+    GuiTabline 0
+<
+
+in your ginit.vim.
+
 # Example
 
 Here is an example of a complete configuration :
