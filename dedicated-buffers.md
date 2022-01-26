@@ -133,8 +133,9 @@ Available on most dedicated buffers.
 
 ## Quit
 
-Press `q` to quit the dedicated buffer. It is not lost : you can reopen it
-any time with `<m-w><end>`.
+Press `q` to quit the dedicated buffer.
+
+It is not lost : you can reopen it any time with `<m-w><end>`.
 
 # Tools
 ## Select entries

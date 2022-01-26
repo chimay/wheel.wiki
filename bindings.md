@@ -144,12 +144,12 @@ trigger all sort of actions on the Wheel. See the
 
 | Prefix +    | With default prefix | Action                                        |
 | ----------- | ------------------- | --------------------------------------------- |
-| `<Up>`      | `<M-w><PageUp>`     | Go to newer location in history               |
-| `<Down>`    | `<M-w><PageDown>`   | Go to older location in history               |
-| `<C-Up>`    | `<M-w><C-PageUp>`   | Go to newer location in circle                |
-| `<C-Down>`  | `<M-w><C-PageDown>` | Go to older location in circle                |
-| `<S-Up>`    | `<M-w><S-PageUp>`   | Go to newer location in torus                 |
-| `<S-Down>`  | `<M-w><S-PageDown>` | Go to older location in torus                 |
+| `<Up>`      | `<M-w><Up>`         | Go to newer location in history               |
+| `<Down>`    | `<M-w><Down>`       | Go to older location in history               |
+| `<C-Up>`    | `<M-w><C-Up>`       | Go to newer location in circle                |
+| `<C-Down>`  | `<M-w><C-Down>`     | Go to older location in circle                |
+| `<S-Up>`    | `<M-w><S-Up>`       | Go to newer location in torus                 |
+| `<S-Down>`  | `<M-w><S-Down>`     | Go to older location in torus                 |
 | `^`         | `<M-w>`^            | Alternate menu                                |
 | `<C-^>`     | `<M-w><C-^>`        | Alternate anywhere                            |
 | `<M-^>`     | `<M-w><M-^>`        | Alternate in the same circle                  |
@@ -429,12 +429,12 @@ adapt them to your taste and add them to your init file.
 | `<M-i>`           | Wheel dashboard : torus > circle > location   |
 | `<C-$>`           | Sync down : jump to current location          |
 | `<M-$>`           | Sync up : find closest wheel location         |
-| `<C-PageUp>`      | Go to previous location                       |
-| `<C-PageDown>`    | Go to next location                           |
-| `<C-Home>`        | Go to previous circle                         |
-| `<C-End>`         | Go to next circle                             |
-| `<S-Home>`        | Go to previous torus                          |
-| `<S-End>`         | Go to next torus                              |
+| `<M-PageUp>`      | Go to previous location                       |
+| `<M-PageDown>`    | Go to next location                           |
+| `<C-PageUp>`      | Go to previous circle                         |
+| `<C-PageDown>`    | Go to next circle                             |
+| `<S-PageUp>`      | Go to previous torus                          |
+| `<S-PageDown>`    | Go to next torus                              |
 | `<M-Enter>`       | Prompt for a location to switch to            |
 | `<C-Enter>`       | Prompt for a circle to switch to              |
 | `<S-Enter>`       | Prompt for a torus to switch to               |
@@ -444,12 +444,12 @@ adapt them to your taste and add them to your init file.
 | `<M-x>`           | Prompt for a location in index to switch to   |
 | `<M-S-x>`         | Index of toruses > circles > locations        |
 | `<M-C-x>`         | Choose element in wheel folding tree          |
-| `<M-PageUp>`      | Go to newer location in history               |
-| `<M-PageDown>`    | Go to older location in history               |
-| `<M-C-PageUp>`    | Go to newer location in same circle           |
-| `<M-C-PageDown>`  | Go to older location in same circle           |
-| `<M-S-PageUp>`    | Go to newer location in same torus            |
-| `<M-S-PageDown>`  | Go to older location in same torus            |
+| `<M-Home>`        | Go to newer location in history               |
+| `<M-End>`         | Go to older location in history               |
+| `<C-Home>`        | Go to newer location in same circle           |
+| `<C-End>`         | Go to older location in same circle           |
+| `<S-Home>`        | Go to newer location in same torus            |
+| `<S-End>`         | Go to older location in same torus            |
 | `<M-h>`           | History index in prompt                       |
 | `<M-C-h>`         | History index in dedicated buffer             |
 | `<C-^>`           | Alternate last two locations                  |
