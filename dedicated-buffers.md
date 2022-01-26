@@ -2,6 +2,8 @@
 
 <!-- vim-markdown-toc GFM -->
 
++ [Dummy](#dummy)
++ [Introduction](#introduction)
 	* [Wrapping up things](#wrapping-up-things)
 	* [Action](#action)
 	* [Reload](#reload)
@@ -90,6 +92,16 @@
 	* [Async mode](#async-mode)
 
 <!-- vim-markdown-toc -->
+
+# Dummy
+
+Avoid losing data with auto toc.
+
+# Introduction
+
+Dedicated buffers allow you to perform Wheel operations intuitively, using
+full power of your editor : search, yank, paste, completion, and so on.
+
 The available actions depend on the buffer type :
 
 - menu buffers allow you to launch a wheel function
@@ -135,7 +147,7 @@ Available on most dedicated buffers.
 
 Press `q` to quit the dedicated buffer.
 
-It is not lost : you can reopen it any time with `<m-w><end>`.
+It is not lost : you can reopen it any time with `<m-w><right>`.
 
 # Tools
 ## Select entries

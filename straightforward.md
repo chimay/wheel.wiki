@@ -2,6 +2,7 @@
 
 <!-- vim-markdown-toc GFM -->
 
++ [Dummy](#dummy)
 + [Navigation](#navigation)
 	* [Next](#next)
 	* [Previous](#previous)
@@ -12,33 +13,32 @@
 	* [Sync up : current file & position -> wheel](#sync-up--current-file--position---wheel)
 
 <!-- vim-markdown-toc -->
+
+# Dummy
+
+Avoid losing data with auto toc.
+
 # Navigation
 ## Next
 
-- location : `<M-w><Right>`
-- circle : `<M-w><C-Right>`
-- torus : `<M-w><S-Right>`
-- older location in history : `<M-w><Down>`
-- older location in same circle : `<M-w><C-Down>`
-- older location in same torus : `<M-w><S-Down>`
+- location : `<M-w><PageDown>`
+- circle : `<M-w><C-PageDown>`
+- torus : `<M-w><S-PageDown>`
 
 ## Previous
 
-- location : `<M-w><Left>`
-- circle : `<M-w><C-Left>`
-- torus : `<M-w><S-Left>`
-- newer location in history : `<M-w><Up>`
-- newer location in same circle : `<M-w><C-Up>`
-- newer location in same torus : `<M-w><S-Up>`
+- location : `<M-w><PageUp>`
+- circle : `<M-w><C-PageUp>`
+- torus : `<M-w><S-PageUp>`
 
 ## Switch
 
-- location : `<M-w><Space>`
-- circle : `<M-w><C-Space>`
-- torus : `<M-w><S-Space>`
-- location in index : `<M-w>x`
-- circle in index : `<M-w><C-x>`
-- location in history : `<M-w>h`
+- older location in history : `<M-w><Home>`
+- newer location in history : `<M-w><End>`
+- older location in same circle : `<M-w><C-Home>`
+- newer location in same circle : `<M-w><C-End>`
+- older location in same torus : `<M-w><S-Home>`
+- newer location in same torus : `<M-w><S-End>`
 
 # Info
 
