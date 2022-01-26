@@ -66,8 +66,10 @@ Customization is done using the `g:wheel_config` dictionary. You must
 first initialize it :
 
 ~~~vim
-let g:wheel_config       = {}
-let g:wheel_config.maxim = {}
+let g:wheel_config              = {}
+let g:wheel_config.maxim        = {}
+let g:wheel_config.display      = {}
+let g:wheel_config.display.sign = {}
 ~~~
 
 # File
