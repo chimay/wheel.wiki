@@ -496,16 +496,13 @@ adapt them to your taste and add them to your init file.
 | `<M-End>`         | Cycle dedicated buffers, rightward            |
 | `<M-Space>`       | Switch dedicated buffer                       |
 | `<M-z>`           | Zoom : one tab, one window                    |
-| `<S-PageUp>`      | Rotate windows counter clockwise              |
-| `<S-PageDown>`    | Rotate windows clockwise                      |
+| `<M-Up>`          | Rotate windows counter clockwise              |
+| `<M-Down>`        | Rotate windows clockwise                      |
 
 Below is the default level 10. To customize it, first set your
 mapping level to less than 10, then copy and adapt the following lines :
 
 ~~~vim
-let nmap = 'nmap <silent>'
-let vmap = 'vmap <silent>'
-let nmap_expr = 'nnoremap <expr>'
 " Menus
 exe nmap '<m-m>          <plug>(wheel-menu-main)'
 exe nmap '<m-=>          <plug>(wheel-menu-meta)'
@@ -515,12 +512,12 @@ exe nmap '<c-$>          <plug>(wheel-sync-down)'
 exe nmap '<m-$>          <plug>(wheel-sync-up)'
 " ---- navigate in the wheel
 " --  next / previous
-exe nmap '<c-pageup>     <plug>(wheel-previous-location)'
-exe nmap '<c-pagedown>   <plug>(wheel-next-location)'
-exe nmap '<c-home>       <plug>(wheel-previous-circle)'
-exe nmap '<c-end>        <plug>(wheel-next-circle)'
-exe nmap '<s-home>       <plug>(wheel-previous-torus)'
-exe nmap '<s-end>        <plug>(wheel-next-torus)'
+exe nmap '<m-pageup>   <plug>(wheel-previous-location)'
+exe nmap '<m-pagedown> <plug>(wheel-next-location)'
+exe nmap '<c-pageup>   <plug>(wheel-previous-circle)'
+exe nmap '<c-pagedown> <plug>(wheel-next-circle)'
+exe nmap '<s-pageup>   <plug>(wheel-previous-torus)'
+exe nmap '<s-pagedown> <plug>(wheel-next-torus)'
 " -- switch
 exe nmap '<m-cr>        <plug>(wheel-prompt-location)'
 exe nmap '<c-cr>        <plug>(wheel-prompt-circle)'
@@ -533,12 +530,12 @@ exe nmap '<m-x>         <plug>(wheel-prompt-index)'
 exe nmap '<m-s-x>       <plug>(wheel-dedibuf-index)'
 exe nmap '<m-c-x>       <plug>(wheel-dedibuf-tree)'
 " -- history
-exe nmap '<m-pageup>     <plug>(wheel-history-newer)'
-exe nmap '<m-pagedown>   <plug>(wheel-history-older)'
-exe nmap '<m-c-pageup>     <plug>(wheel-history-newer-in-circle)'
-exe nmap '<m-c-pagedown>   <plug>(wheel-history-older-in-circle)'
-exe nmap '<m-s-pageup>     <plug>(wheel-history-newer-in-torus)'
-exe nmap '<m-s-pagedown>   <plug>(wheel-history-older-in-torus)'
+exe nmap '<m-home>      <plug>(wheel-history-newer)'
+exe nmap '<m-end>       <plug>(wheel-history-older)'
+exe nmap '<c-home>      <plug>(wheel-history-newer-in-circle)'
+exe nmap '<c-end>       <plug>(wheel-history-older-in-circle)'
+exe nmap '<s-home>      <plug>(wheel-history-newer-in-torus)'
+exe nmap '<s-end>       <plug>(wheel-history-older-in-torus)'
 exe nmap '<m-h>         <plug>(wheel-prompt-history)'
 exe nmap '<m-c-h>       <plug>(wheel-dedibuf-history)'
 " -- alternate
@@ -571,7 +568,7 @@ exe nmap '<m-del>        <plug>(wheel-prompt-delete-location)'
 exe nmap '<m-r>          <plug>(wheel-dedibuf-reorganize)'
 " ---- organize other things
 exe nmap '<m-c-r>        <plug>(wheel-dedibuf-reorg-tabwins)'
-" ---- refactor
+" ---- refactoring
 exe nmap '<m-c-g>        <plug>(wheel-dedibuf-grep-edit)'
 exe nmap '<m-n>          <plug>(wheel-dedibuf-narrow-operator)'
 exe vmap '<m-n>          <plug>(wheel-dedibuf-narrow)'
@@ -589,8 +586,10 @@ exe nmap '<m-c-o>        <plug>(wheel-dedibuf-occur)'
 exe nmap '<m-g>          <plug>(wheel-dedibuf-grep)'
 exe nmap '<m-s-o>        <plug>(wheel-dedibuf-outline)'
 " ---- yank ring
-exe nmap '<m-y>          <plug>(wheel-dedibuf-yank-list)'
-exe nmap '<m-p>          <plug>(wheel-dedibuf-yank-plain)'
+exe nmap '<m-y>          <plug>(wheel-prompt-yank-list)'
+exe nmap '<m-p>          <plug>(wheel-prompt-yank-plain)'
+exe nmap '<m-c-y>        <plug>(wheel-dedibuf-yank-list)'
+exe nmap '<m-c-p>        <plug>(wheel-dedibuf-yank-plain)'
 " ---- undo list
 exe nmap '<m-s-u>        <plug>(wheel-dedibuf-undo-list)'
 " ---- ex or shell command output
@@ -599,13 +598,13 @@ exe nmap '<m-&>          <plug>(wheel-dedibuf-async)'
 " ---- dedicated buffers
 exe nmap '<m-tab>        <plug>(wheel-mandala-add)'
 exe nmap '<m-backspace>  <plug>(wheel-mandala-delete)'
-exe nmap '<m-home>        <plug>(wheel-mandala-backward)'
-exe nmap '<m-end>         <plug>(wheel-mandala-forward)'
+exe nmap '<m-left>       <plug>(wheel-mandala-backward)'
+exe nmap '<m-right>      <plug>(wheel-mandala-forward)'
 exe nmap '<m-space>      <plug>(wheel-mandala-switch)'
 " ---- layouts
 exe nmap '<m-z>          <plug>(wheel-zoom)'
-exe nmap '<s-pageup>     <plug>(wheel-rotate-counter-clockwise)'
-exe nmap '<s-pagedown>   <plug>(wheel-rotate-clockwise)'
+exe nmap '<m-up>         <plug>(wheel-rotate-counter-clockwise)'
+exe nmap '<m-down>       <plug>(wheel-rotate-clockwise)'
 ~~~
 
 # Level 20
