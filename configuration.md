@@ -389,7 +389,8 @@ set guitablabel=%{wheel#status#guitablabel()}
 
 ## Gui tabs of nvim-qt
 
-TODO
+If you find a way to customize gui tabs labels for nvim-qt, feel free
+to describe it in a github issue.
 
 # Example
 
