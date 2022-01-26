@@ -374,7 +374,7 @@ Visual mode :
 | `<Backspace>` | `<M-w><Backspace>`  | Delete dedicated buffer            |
 | `<M-Home>`    | `<M-w><M-Home>`     | Cycle dedicated buffers, leftward  |
 | `<End>`       | `<M-w><End>`        | Cycle dedicated buffers, rightward |
-| `<M-Space>`   | `<M-w><M-Space>`    | Switch to another dedicated buffer |
+| `<Up>`        | `<M-w><Up>`         | Switch to another dedicated buffer |
 
 ## Layouts
 
@@ -528,7 +528,7 @@ exe nmap '<s-space>     <plug>(wheel-dedibuf-torus)'
 " -- index
 exe nmap '<m-x>         <plug>(wheel-prompt-index)'
 exe nmap '<m-s-x>       <plug>(wheel-dedibuf-index)'
-exe nmap '<m-c-x>       <plug>(wheel-dedibuf-tree)'
+exe nmap '<m-c-x>       <plug>(wheel-dedibuf-index-tree)'
 " -- history
 exe nmap '<m-home>      <plug>(wheel-history-newer)'
 exe nmap '<m-end>       <plug>(wheel-history-older)'
