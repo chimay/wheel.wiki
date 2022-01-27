@@ -167,6 +167,8 @@ let g:wheel_config.backups = 3
 Assuming your wheel file is `auto.vim`, the backups will be named
 `auto.vim.1`, `auto.vim.2`, `auto.vim.3`, and so on.
 
+Also used for the session file.
+
 It is recommended to use backups, in case things get messed up
 accidentally.
 
