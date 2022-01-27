@@ -57,6 +57,7 @@
 	* [Fields](#fields-9)
 + [Reordering](#reordering)
 	* [Mappings](#mappings-1)
+	* [Additional local maps](#additional-local-maps)
 	* [Menus](#menus-1)
 + [Renaming](#renaming)
 	* [Rename locations & files](#rename-locations--files)
@@ -663,6 +664,10 @@ The default mappings launching reordering buffers are :
 - `<M-w>@o`     : reorder locations
 - `<M-w>@<C-o>` : reorder circles
 - `<M-w>@O`     : reorder toruses
+
+## Additional local maps
+
+- `<M-s>` : sort the visible lines, except the filter : `2,$sort`
 
 ## Menus
 
