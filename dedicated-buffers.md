@@ -26,7 +26,9 @@
 	* [Mappings](#mappings)
 	* [Menus](#menus)
 	* [Folding](#folding)
-	* [Selection](#selection)
++ [Writable](#writable)
+	* [Filter](#filter)
+	* [Pressed the wrong button ?](#pressed-the-wrong-button-)
 + [Within the wheel](#within-the-wheel)
 + [Locate](#locate)
 + [Find](#find)
@@ -56,7 +58,6 @@
 + [Reordering](#reordering)
 	* [Mappings](#mappings-1)
 	* [Menus](#menus-1)
-	* [Pressed the wrong button ?](#pressed-the-wrong-button-)
 + [Renaming](#renaming)
 	* [Rename locations & files](#rename-locations--files)
 	* [Mappings](#mappings-2)
@@ -64,10 +65,9 @@
 + [Copy & move](#copy--move)
 	* [Mappings](#mappings-3)
 	* [Menus](#menus-3)
-+ [Reorganizing](#reorganizing)
++ [Reorganize the wheel](#reorganize-the-wheel)
 	* [Mappings](#mappings-4)
 	* [Menus](#menus-4)
-	* [Pressed the wrong button ?](#pressed-the-wrong-button--1)
 + [Reorganize tabs and windows](#reorganize-tabs-and-windows)
 	* [Mappings](#mappings-5)
 	* [Menus](#menus-5)
@@ -294,16 +294,18 @@ Press `<M-w>=` to open the meta menu : each line in this buffer will
 launch a sub-menu. Each sub-menu holds actions of the same category :
 
 - wheel help
-- add a new element to the wheel
-- rename an element
-- delete an element
-- copy an element
-- move an element
-- navigation
-- alternate last two elements
-- reorganize elements
-- run a command and collect its output
+- wheel status
+- save & load wheel file, session file
+- wheel navigation
+- native navigation
+- organize wheel
+- organize native elements
+- refactoring
+- search file
+- search inside file
 - paste from yank ring
+- undo list
+- run a command and collect its output
 - layouts
   + in tabs
   + in windows
@@ -386,11 +388,54 @@ reflect the tree structure of the Wheel : toruses, circles and locations.
 Filtering in that buffer will keep surrounding folds ; only non mathing
 empty folds will be removed.
 
-## Selection
+# Writable
 
-Pressing `<Space>` will toggle the selection of the current line. If a
-line is selected, it will begin with an asterisk. You can then open all
-selected files in tabs, splits or vertical splits.
+Some dedicated buffers are writable, i.e. they have a `BufWriteCmd`
+autocommand, triggered when you `:write` the buffer.
+
+Saving such a buffer will reflect the changes on the objects represented by
+the buffer lines.
+
+For instance, saving a rename/location buffer will rename the involved
+locations in the wheel.
+
+## Filter
+
+On most writable buffers, the filter line is available. In that case, some
+adjustement are made to the local maps, so that you can edit the buffer with
+the usual vim keys.
+
+Some keys are not mapped :
+
+- `i` and `a` are not mapped in normal mode : press `<M-i>` or `<Ins>` instead
+
+Some keys have a distinct meaning if the cursor is on the first line or in
+another one.
+
+On the first line :
+
+- `<Enter>`, `<Esc>`, `<Space>`, `<C-w>` and `<C-u>` update the filter
+- `<C-u>` does not delete the prompt
+
+On the other lines :
+
+- `<Enter>`, `<Esc>`, `<Space>` and `<C-w>` have their usual vim meaning
+- `<C-u>` does nothing, to avoid erasing a complete line by accident
+
+## Pressed the wrong button ?
+
+If something goes wrong, you can quit the dedicated buffer and :
+
+- re-read the wheel variables with `<M-w>r`, if your changes implied the wheel
+- undo your changes in the buffers, or quit (neo)vim without saving your files
+  with `:qa!` if your changes implied files content
+
+Anyway, it's always a good thing to do a backup :
+
+- of the wheel, with `<M-w>w`
+- of your files
+
+first, or even better, to work within a VCS repository, like git.
 
 # Within the wheel
 
@@ -623,11 +668,6 @@ The default mappings launching reordering buffers are :
 
 The reordering buffers can also be launched from the main & meta menus.
 
-## Pressed the wrong button ?
-
-If something goes wrong, you can quit the buffer and re-read the wheel
-variables with `<M-w>r`.
-
 # Renaming
 
 The renaming buffers allow you to batch rename Wheel elements by editing
@@ -681,7 +721,7 @@ The default mappings launching renaming buffers are :
 
 The copy/move buffers can also be launched from the main & meta menus.
 
-# Reorganizing
+# Reorganize the wheel
 
 The reorganizing buffer allows you to quickly reorganize the Wheel
 elements. All elements of the wheel are represented, and folds are used
@@ -713,11 +753,6 @@ The default mapping is `<M-w><M-r>`.
 ## Menus
 
 The reorganizing buffer can also be launched from the main & meta menus.
-
-## Pressed the wrong button ?
-
-If something goes wrong, you can quit the buffer and re-read the wheel
-variables with `<M-w>r`.
 
 # Reorganize tabs and windows
 
@@ -778,18 +813,12 @@ error number | line number | column number | filename | line content
 This function narrow the current file lines. In the dedicated buffer, you can :
 
 - navigate to the selected line(s)
-- modify filtered lines
+- filter the lines
+- edit visible lines
 
-You can narrow down the lines as much as you want before editing them.
-
-To let you edit the buffer as usual :
-
-- `i` and `a` are not mapped in normal mode : press `<M-i>` or `<Ins>` instead
-- `<esc>` are `<space>` are not mapped in insert mode
-  + press `<enter>` instead of `<esc>`
-
-You can modify the existing lines as much as you want. There is also a
-limited support to add line with buffer local maps :
+You can edit the existing lines as much as you want, but not the line
+number field. There is also a limited support to add line with buffer
+local maps :
 
 - `o` : add line below current one
 - `O` : add line above current one
@@ -837,25 +866,19 @@ This function narrow the lines of all circle files. In the dedicated
 buffer, you can :
 
 - navigate to the selected line(s)
-- modify filtered lines
+- filter the lines
+- edit visible lines
 
 This is similar as `wheel-dedicated-buffers-grep-edit`, but it provides
-a powerful filter in the first line. You can narrow down the lines as
-much as you want before editing them.
+a powerful filter in the first line.
 
-To let you edit the buffer as usual :
+You can edit the lines content as much as you want, but not the other
+fields. Adding or removing lines is currently not supported.
 
-- `i` and `a` are not mapped in normal mode : press `<M-i>` or `<Ins>` instead
-- `<esc>` are `<space>` are not mapped in insert mode
-  + press `<enter>` instead of `<esc>`
+Just `:write` the buffer to propagate your changes to the original file.
 
-You can modify the existing lines as much as you want, but adding or
-removing lines is currently not supported.
-
-Just |:write| the buffer to propagate your changes to the original file.
-
-Be aware that only the visible lines will be reflected to the original
-file : this is intended.
+Be aware that only the visible lines will be reflected back to the
+original files : this is intended.
 
 It uses and fill the vim quickfix list under the hood.
 
