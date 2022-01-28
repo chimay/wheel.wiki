@@ -58,10 +58,10 @@
 + [Reorder](#reorder)
 	* [Mappings](#mappings-1)
 	* [Additional local maps](#additional-local-maps)
++ [Delete](#delete)
 + [Rename](#rename)
 	* [Rename locations & files](#rename-locations--files)
 	* [Mappings](#mappings-2)
-+ [Delete](#delete)
 + [Copy & move](#copy--move)
 	* [Mappings](#mappings-3)
 + [Reorganize the wheel](#reorganize-the-wheel)
@@ -669,6 +669,21 @@ The default mappings launching reordering buffers are :
 - `<M-s>` : sort the visible lines, except the filter : `2,$sort`
 - `<M-r>` : reversed sort of the visible lines, except the filter : `2,$sort!`
 
+# Delete
+
+The deleting buffers allow you to batch delete Wheel elements by selecting
+the buffer lines.
+
+When you're sure about it, just write the buffer.
+
+Mappings~
+
+The default mappings launching deleting buffers are :
+
+- `<M-w>@d`     : delete locations
+- `<M-w>@<C-d>` : delete circles
+- `<M-w>@D`     : delete toruses
+
 # Rename
 
 The renaming buffers allow you to batch rename Wheel elements by editing
@@ -699,21 +714,6 @@ The default mappings launching renaming buffers are :
 - `<M-w>@<C-n>` : rename circles
 - `<M-w>@N`     : rename toruses
 - `<M-w>@<M-n>` : rename locations & files
-
-# Delete
-
-The deleting buffers allow you to batch delete Wheel elements by selecting
-the buffer lines.
-
-When you're sure about it, just write the buffer.
-
-Mappings~
-
-The default mappings launching deleting buffers are :
-
-- `<M-w>@d`     : delete locations
-- `<M-w>@<C-d>` : delete circles
-- `<M-w>@D`     : delete toruses
 
 # Copy & move
 
