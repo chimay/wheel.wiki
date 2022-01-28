@@ -18,7 +18,7 @@
 	* [Switch](#switch)
 	* [Delete](#delete)
 	* [Rename](#rename)
-	* [Copy](#copy)
+	* [Copy & Move](#copy--move)
 	* [Reorder](#reorder)
 + [Level 2](#level-2)
 	* [Search for files](#search-for-files)
@@ -228,7 +228,7 @@ Dedicated buffers :
 | `@<C-n>`   | `<M-w>@<C-n>`         | Rename circles in current torus          |
 | `@N`       | `<M-w>@N`             | Rename toruses in wheel                  |
 
-## Copy
+## Copy & Move
 
 Prompting functions :
 
