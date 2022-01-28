@@ -16,8 +16,8 @@
 	* [Add](#add)
 + [Level 1](#level-1)
 	* [Switch](#switch)
-	* [Rename](#rename)
 	* [Delete](#delete)
+	* [Rename](#rename)
 	* [Copy](#copy)
 	* [Move](#move)
 	* [Reorder](#reorder)
@@ -193,24 +193,6 @@ Dedicated buffers :
 | `<M-S-x>`   | `<M-w><M-S-x>`      | Index of toruses > circles               |
 | `<M-h>`     | `<M-w><M-h>`        | Go to location in history                |
 
-## Rename
-
-Prompting functions :
-
-| Prefix + | With default prefix | Action                  |
-| -------- | ------------------- | ----------------------- |
-| `n`      | `<M-w>n`            | Rename current location |
-| `<C-n>`  | `<M-w><C-n>`        | Rename current circle   |
-| `N`      | `<M-w>N`            | Rename current torus    |
-
-Dedicated buffers :
-
-| Prefix +   | With default prefix   | Action                                   |
-| ---------- | --------------------- | ---------------------------------------- |
-| `@n`       | `<M-w>@n`             | Rename locations in current circle       |
-| `@<C-n>`   | `<M-w>@<C-n>`         | Rename circles in current torus          |
-| `@N`       | `<M-w>@N`             | Rename toruses in wheel                  |
-
 ## Delete
 
 Prompting functions :
@@ -228,6 +210,24 @@ Dedicated buffers :
 | `@d`     | `<M-w>@d`           | Delete current location |
 | `@<C-d>` | `<M-w>@<C-d>`       | Delete current circle   |
 | `@D`     | `<M-w>@D`           | Delete current torus    |
+
+## Rename
+
+Prompting functions :
+
+| Prefix + | With default prefix | Action                  |
+| -------- | ------------------- | ----------------------- |
+| `n`      | `<M-w>n`            | Rename current location |
+| `<C-n>`  | `<M-w><C-n>`        | Rename current circle   |
+| `N`      | `<M-w>N`            | Rename current torus    |
+
+Dedicated buffers :
+
+| Prefix +   | With default prefix   | Action                                   |
+| ---------- | --------------------- | ---------------------------------------- |
+| `@n`       | `<M-w>@n`             | Rename locations in current circle       |
+| `@<C-n>`   | `<M-w>@<C-n>`         | Rename circles in current torus          |
+| `@N`       | `<M-w>@N`             | Rename toruses in wheel                  |
 
 ## Copy
 
