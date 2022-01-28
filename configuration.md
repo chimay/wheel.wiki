@@ -329,11 +329,21 @@ let g:wheel_config.maxim.vertical = 4
 
 You can customize the filter prompt in dedicated buffers :
 
+For regular dedicated buffer, _without_ `BufWriteCmd` autocommand :
+
 ```vim
 let g:wheel_config.display.prompt = 'wheel $ '
 ```
 
 Default : '☯ '
+
+For writable dedicated buffer, _with_ `BufWriteCmd` autocommand :
+
+```vim
+let g:wheel_config.display.prompt = 'wheel # '
+```
+
+Default : '☈ '
 
 # Selection marker
 
