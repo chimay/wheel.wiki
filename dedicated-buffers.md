@@ -59,15 +59,16 @@
 	* [Mappings](#mappings-1)
 	* [Additional local maps](#additional-local-maps)
 + [Delete](#delete)
+	* [Mappings](#mappings-2)
 + [Rename](#rename)
 	* [Rename locations & files](#rename-locations--files)
-	* [Mappings](#mappings-2)
-+ [Copy & move](#copy--move)
 	* [Mappings](#mappings-3)
-+ [Reorganize the wheel](#reorganize-the-wheel)
++ [Copy & move](#copy--move)
 	* [Mappings](#mappings-4)
-+ [Reorganize tabs and windows](#reorganize-tabs-and-windows)
++ [Reorganize the wheel](#reorganize-the-wheel)
 	* [Mappings](#mappings-5)
++ [Reorganize tabs and windows](#reorganize-tabs-and-windows)
+	* [Mappings](#mappings-6)
 	* [From context menu](#from-context-menu)
 + [Grep edit mode](#grep-edit-mode)
 	* [Fields](#fields-10)
@@ -676,7 +677,7 @@ the buffer lines.
 
 When you're sure about it, just write the buffer.
 
-Mappings~
+## Mappings
 
 The default mappings launching deleting buffers are :
 
