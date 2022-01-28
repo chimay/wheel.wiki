@@ -179,7 +179,7 @@ Prompting functions :
 | `<M-CR>`  | `<M-w><M-Enter>`    | Switch to torus, circle & location       |
 | `x`       | `<M-w>x`            | Switch location in index                 |
 | `<C-x>`   | `<M-w><C-x>`        | Switch circle in index                   |
-| `h`       | `<M-w>h`            | History index                            |
+| `h`       | `<M-w>h`            | Switch location in history               |
 
 Dedicated buffers :
 
@@ -191,7 +191,7 @@ Dedicated buffers :
 | `X`         | `<M-w>X`            | Index of toruses > circles > locations   |
 | `<M-x>`     | `<M-w><M-x>`        | Treeish index with folds                 |
 | `<M-S-x>`   | `<M-w><M-S-x>`      | Index of toruses > circles               |
-| `<M-h>`     | `<M-w><M-h>`        | History index                            |
+| `<M-h>`     | `<M-w><M-h>`        | Go to location in history                |
 
 ## Rename
 
@@ -450,8 +450,8 @@ adapt them to your taste and add them to your init file.
 | `<C-End>`         | Go to older location in same circle           |
 | `<S-Home>`        | Go to newer location in same torus            |
 | `<S-End>`         | Go to older location in same torus            |
-| `<M-h>`           | History index in prompt                       |
-| `<M-C-h>`         | History index in dedicated buffer             |
+| `<M-h>`           | History in prompt                             |
+| `<M-C-h>`         | History in dedicated buffer                   |
 | `<C-^>`           | Alternate last two locations                  |
 | `<M-^>`           | Alternate in the same circle                  |
 | `<M-C-^>`         | Alternate in another circle of the same torus |
