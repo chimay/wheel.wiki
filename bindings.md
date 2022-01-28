@@ -213,11 +213,21 @@ Dedicated buffers :
 
 ## Delete
 
+Prompting functions :
+
 | Prefix + | With default prefix | Action                  |
 | -------- | ------------------- | ----------------------- |
 | `d`      | `<M-w>d`            | Delete current location |
 | `<C-d>`  | `<M-w><C-d>`        | Delete current circle   |
 | `D`      | `<M-w>D`            | Delete current torus    |
+
+Dedicated buffers :
+
+| Prefix + | With default prefix | Action                  |
+| -------- | ------------------- | ----------------------- |
+| `@d`     | `<M-w>@d`           | Delete current location |
+| `@<C-d>` | `<M-w>@<C-d>`       | Delete current circle   |
+| `@D`     | `<M-w>@D`           | Delete current torus    |
 
 ## Copy
 
