@@ -16,8 +16,8 @@
 	* [Add](#add)
 + [Level 1](#level-1)
 	* [Switch](#switch)
-	* [Delete](#delete)
 	* [Rename](#rename)
+	* [Delete](#delete)
 	* [Copy & Move](#copy--move)
 	* [Reorder](#reorder)
 + [Level 2](#level-2)
@@ -192,24 +192,6 @@ Dedicated buffers :
 | `<M-S-x>`   | `<M-w><M-S-x>`      | Index of toruses > circles               |
 | `<M-h>`     | `<M-w><M-h>`        | Go to location in history                |
 
-## Delete
-
-Prompting functions :
-
-| Prefix + | With default prefix | Action                  |
-| -------- | ------------------- | ----------------------- |
-| `d`      | `<M-w>d`            | Delete current location |
-| `<C-d>`  | `<M-w><C-d>`        | Delete current circle   |
-| `D`      | `<M-w>D`            | Delete current torus    |
-
-Dedicated buffers :
-
-| Prefix + | With default prefix | Action                  |
-| -------- | ------------------- | ----------------------- |
-| `@d`     | `<M-w>@d`           | Delete current location |
-| `@<C-d>` | `<M-w>@<C-d>`       | Delete current circle   |
-| `@D`     | `<M-w>@D`           | Delete current torus    |
-
 ## Rename
 
 Prompting functions :
@@ -227,6 +209,24 @@ Dedicated buffers :
 | `@n`       | `<M-w>@n`             | Rename locations in current circle       |
 | `@<C-n>`   | `<M-w>@<C-n>`         | Rename circles in current torus          |
 | `@N`       | `<M-w>@N`             | Rename toruses in wheel                  |
+
+## Delete
+
+Prompting functions :
+
+| Prefix + | With default prefix | Action                  |
+| -------- | ------------------- | ----------------------- |
+| `d`      | `<M-w>d`            | Delete current location |
+| `<C-d>`  | `<M-w><C-d>`        | Delete current circle   |
+| `D`      | `<M-w>D`            | Delete current torus    |
+
+Dedicated buffers :
+
+| Prefix + | With default prefix | Action                  |
+| -------- | ------------------- | ----------------------- |
+| `@d`     | `<M-w>@d`           | Delete current location |
+| `@<C-d>` | `<M-w>@<C-d>`       | Delete current circle   |
+| `@D`     | `<M-w>@D`           | Delete current torus    |
 
 ## Copy & Move
 
