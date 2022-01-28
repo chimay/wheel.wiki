@@ -19,7 +19,6 @@
 	* [Delete](#delete)
 	* [Rename](#rename)
 	* [Copy](#copy)
-	* [Move](#move)
 	* [Reorder](#reorder)
 + [Level 2](#level-2)
 	* [Search for files](#search-for-files)
@@ -238,6 +237,8 @@ Prompting functions :
 | `c`      | `<M-w>c`            | Copy current location   |
 | `<M-c>`  | `<M-w><M-c>`        | Copy current circle     |
 | `C`      | `<M-w>C`            | Copy current torus      |
+| `m`        | `<M-w>m`              | Move current location   |
+| `M`        | `<M-w>M`              | Move current circle     |
 
 Dedicated buffers :
 
@@ -247,13 +248,6 @@ Dedicated buffers :
 | `@<M-c>`   | `<M-w>@<M-c>`         | Copy or move circles in current torus    |
 | `@C`       | `<M-w>@C`             | Copy or move toruses in wheel            |
 
-
-## Move
-
-| Prefix + | With default prefix | Action                  |
-| -------- | ------------------- | ----------------------- |
-| `m`        | `<M-w>m`              | Move current location   |
-| `M`        | `<M-w>M`              | Move current circle     |
 
 ## Reorder
 
