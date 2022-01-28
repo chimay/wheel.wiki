@@ -445,9 +445,7 @@ If something goes wrong, you can quit the dedicated buffer and :
 Anyway, it's always a good thing to do a backup :
 
 - of the wheel, with `<M-w>w`
-- of your files
-
-first, or even better, to work within a VCS repository, like git.
+- of your files, or even better, to work within a VCS repository, like git
 
 # Within the wheel
 
@@ -937,12 +935,6 @@ The yank ring buffer in list mode is launched by `<M-w>y`.
 Each line of the dedicated buffer is one of your yanks, represented as a
 list, one element per line.
 
-## Plain mode
-
-The yank ring buffer in plain mode is launched by `<M-w>p`.
-
-All your yanks are concatenated and displayed in the dedicated buffer.
-
 In normal mode, the paste is done linewise or characterwise, depending
 on the mapping used :
 
@@ -950,6 +942,14 @@ on the mapping used :
  - `P` : paste a yank linewise before cursor, leave yank ring opened
  - `gp` : paste a yank characterwise after cursor, leave yank ring opened
  - `gP` : paste a yank characterwise before cursor, leave yank ring opened
+
+## Plain mode
+
+The yank ring buffer in plain mode is launched by `<M-w>p`.
+
+All your yanks are concatenated and displayed in the dedicated buffer.
+
+The mappings are the same as those of the yank ring buffer in list mode.
 
 ## Visual mode
 
