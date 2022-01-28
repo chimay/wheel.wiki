@@ -24,7 +24,6 @@
 + [Context menus](#context-menus)
 + [Navigation](#navigation)
 	* [Mappings](#mappings)
-	* [Menus](#menus)
 	* [Folding](#folding)
 + [Writable](#writable)
 	* [Filter](#filter)
@@ -59,20 +58,15 @@
 + [Reordering](#reordering)
 	* [Mappings](#mappings-1)
 	* [Additional local maps](#additional-local-maps)
-	* [Menus](#menus-1)
 + [Renaming](#renaming)
 	* [Rename locations & files](#rename-locations--files)
 	* [Mappings](#mappings-2)
-	* [Menus](#menus-2)
 + [Copy & move](#copy--move)
 	* [Mappings](#mappings-3)
-	* [Menus](#menus-3)
 + [Reorganize the wheel](#reorganize-the-wheel)
 	* [Mappings](#mappings-4)
-	* [Menus](#menus-4)
 + [Reorganize tabs and windows](#reorganize-tabs-and-windows)
 	* [Mappings](#mappings-5)
-	* [Menus](#menus-5)
 	* [From context menu](#from-context-menu)
 + [Grep edit mode](#grep-edit-mode)
 	* [Fields](#fields-10)
@@ -86,7 +80,6 @@
 	* [List mode](#list-mode)
 	* [Plain mode](#plain-mode)
 	* [Visual mode](#visual-mode)
-	* [Menus](#menus-6)
 + [Undo list](#undo-list)
 	* [Diff mode](#diff-mode)
 	* [Fields](#fields-13)
@@ -377,10 +370,6 @@ The default mappings launching navigation buffers are :
 - `<M-w><M-j>`     : jumps list
 - `<M-w>;`         : changes list
 - `<M-w><M-t>`     : tags
-
-## Menus
-
-The navigation buffers can also be launched from the main & meta menus.
 
 ## Folding
 
@@ -679,10 +668,6 @@ The default mappings launching reordering buffers are :
 - `<M-s>` : sort the visible lines, except the filter : `2,$sort`
 - `<M-r>` : reversed sort of the visible lines, except the filter : `2,$sort!`
 
-## Menus
-
-The reordering buffers can also be launched from the main & meta menus.
-
 # Renaming
 
 The renaming buffers allow you to batch rename Wheel elements by editing
@@ -714,10 +699,6 @@ The default mappings launching renaming buffers are :
 - `<M-w>@N`     : rename toruses
 - `<M-w>@<M-n>` : rename locations & files
 
-## Menus
-
-The renaming buffers can also be launched from the main & meta menus.
-
 # Copy & move
 
 The copy/move buffers allow you to batch copy or move Wheel elements by
@@ -731,10 +712,6 @@ The default mappings launching renaming buffers are :
 - `<M-w>@c`     : copy/move locations
 - `<M-w>@<M-c>` : copy/move circles
 - `<M-w>@C`     : copy/move toruses
-
-## Menus
-
-The copy/move buffers can also be launched from the main & meta menus.
 
 # Reorganize the wheel
 
@@ -765,10 +742,6 @@ To validate your change, simply |:write| the buffer.
 
 The default mapping is `<M-w><M-r>`.
 
-## Menus
-
-The reorganizing buffer can also be launched from the main & meta menus.
-
 # Reorganize tabs and windows
 
 In this buffer, you can :
@@ -785,10 +758,6 @@ To validate your change, simply |:write| the buffer.
 ## Mappings
 
 The default mapping is `<M-w><C-r>`.
-
-## Menus
-
-This buffer can also be launched from the main & meta menus.
 
 ## From context menu
 
@@ -955,10 +924,6 @@ The mappings are the same as those of the yank ring buffer in list mode.
 
 You can also go to visual mode and paste your selection. The paste is
 done characterwise.
-
-## Menus
-
-The yank ring buffers can also be launched from the main & meta menus.
 
 # Undo list
 
