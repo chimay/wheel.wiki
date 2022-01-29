@@ -13,7 +13,8 @@
 + [Backups](#backups)
 + [Mappings](#mappings)
 + [Prefix](#prefix)
-+ [Cd project](#cd-project)
++ [Auto chdir project](#auto-chdir-project)
+	* [Deprecated](#deprecated)
 + [Project markers](#project-markers)
 + [Locate database](#locate-database)
 + [Grep ex command](#grep-ex-command)
@@ -193,16 +194,26 @@ let g:wheel_config.prefix = '<my-wonderful-prefix>'
 It's `<M-w>` by default.  See the [mapping prefix](bindings#prefix)
 for more information.
 
-# Cd project
+# Auto chdir project
 
 Try to change directory to project root if > 0 :
 
-~~~vim
-let g:wheel_config.cd_project = 1
-~~~
+```vim
+let g:wheel_config.auto_chdir_project = 1
+```
 
 To find the right folder, the plugin looks at files or dirs listed in
 `g:wheel_config.project_markers`, see below.
+
+## Deprecated
+
+This variable replace the deprecated one :
+
+```vim
+g:wheel_config.cd_project
+```
+
+Automatic conversion is made if dedected at (neo)vim start.
 
 # Project markers
 
@@ -436,7 +447,7 @@ let g:wheel_config.mappings = 10
 " Prefix for mappings
 let g:wheel_config.prefix = '<M-w>'
 " Auto cd to project root if > 0
-let g:wheel_config.cd_project = 1
+let g:wheel_config.auto_chdir_project = 1
 " Marker of project root
 "let g:wheel_config.project_markers = '.git'
 "let g:wheel_config.project_markers = '.project-root'
