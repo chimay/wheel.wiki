@@ -2,12 +2,13 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Vim options](#vim-options)
 + [Dictionary](#dictionary)
 + [File](#file)
+	* [Default](#default)
 + [Autoread](#autoread)
 + [Autowrite](#autowrite)
 + [Session file](#session-file)
+	* [Default](#default-1)
 + [Autoread session](#autoread-session)
 + [Autowrite session](#autowrite-session)
 + [Backups](#backups)
@@ -38,10 +39,6 @@
 + [Example](#example)
 
 <!-- vim-markdown-toc -->
-
-# Vim options
-
-To facilitate the navigation between buffers, the following vim options
 can be useful :
 
 ~~~vim
@@ -86,6 +83,11 @@ Note that the directory `~/.local/share/wheel` must exist.
 It is highly recommended to define this file and regularly save it,
 either manually or automatically, using the autowrite config.
 
+## Default
+
+- vim : '~/.vim/wheel/wheel.vim'
+- nvim : '~/.local/share/nvim/wheel/wheel.vim'
+
 # Autoread
 
 Auto read torus file on startup if non null :
@@ -100,6 +102,8 @@ To enable it, you need to add an autocommand on vim enter :
 autocmd VimEnter * call wheel#void#init()
 ~~~
 
+Default : 0
+
 # Autowrite
 
 Auto write torus file on exit if non null :
@@ -113,6 +117,8 @@ To enable it, you need to add an autocommand on vim leave :
 ~~~vim
 autocmd VimLeave * call wheel#void#exit()
 ~~~
+
+Default : 0
 
 # Session file
 
@@ -129,6 +135,11 @@ Note that the directory `~/.local/share/wheel` must exist.
 You can define this file and regularly save it, either manually or
 automatically, using the autowrite_session config.
 
+## Default
+
+- vim : '~/.vim/wheel/session.vim'
+- nvim : '~/.local/share/nvim/wheel/session.vim'
+
 # Autoread session
 
 Auto read session file on startup if non null :
@@ -143,6 +154,8 @@ To enable it, you need to add an autocommand on vim enter :
 autocmd VimEnter * call wheel#void#init()
 ~~~
 
+Default : 0
+
 # Autowrite session
 
 Auto write session file on exit if non null :
@@ -156,6 +169,8 @@ To enable it, you need to add an autocommand on vim leave :
 ~~~vim
     autocmd VimLeave * call wheel#void#exit()
 ~~~
+
+Default : 0
 
 # Backups
 
@@ -173,6 +188,8 @@ Also used for the session file.
 It is recommended to use backups, in case things get messed up
 accidentally.
 
+Default : 3
+
 # Mappings
 
 Determine how many default mappings are available :
@@ -182,6 +199,8 @@ let g:wheel_config.mappings = 10
 ~~~
 
 See the [mapping levels](bindings#levels) for more information.
+
+Default : 0
 
 # Prefix
 
@@ -194,6 +213,8 @@ let g:wheel_config.prefix = '<my-wonderful-prefix>'
 It's `<M-w>` by default.  See the [mapping prefix](bindings#prefix)
 for more information.
 
+Default : `<M-w>`
+
 # Auto chdir project
 
 Try to change directory to project root if > 0 :
@@ -204,6 +225,8 @@ let g:wheel_config.auto_chdir_project = 1
 
 To find the right folder, the plugin looks at files or dirs listed in
 `g:wheel_config.project_markers`, see below.
+
+Default : 0
 
 ## Deprecated
 
@@ -225,6 +248,8 @@ let g:wheel_config.project_markers = '.git'
 let g:wheel_config.project_markers = ['.git', '.my-project-root']
 ~~~
 
+Default : `'.git'`
+
 # Locate database
 
 If you want to use a custom database when using `locate` :
@@ -232,6 +257,8 @@ If you want to use a custom database when using `locate` :
 ~~~vim
 let g:wheel_config.locate_db = '~/my_locate.db'
 ~~~
+
+Default : empty
 
 # Grep ex command
 
@@ -243,7 +270,7 @@ let g:wheel_config.grep = 'vimgrep'
 let g:wheel_config.grep = 'grep'
 ~~~
 
-Defaults to internal vimgrep, in case external grep is not available.
+Default : internal vimgrep, in case external grep is not available.
 
 # Messages
 
@@ -255,7 +282,7 @@ let g:wheel_config.message = 'one-line'
 let g:wheel_config.message = 'multi-line'
 ```
 
-Defaults to `one-line`.
+Default : `one-line`
 
 if you set this option to multi-line, I recommend you set `'cmdheight'`
 option to a minimum of 3 :
@@ -272,6 +299,8 @@ Maximum number of elements in the wheel history :
 let g:wheel_config.maxim.history = 400
 ~~~
 
+Default : 500
+
 # Max number of elements in input history
 
 Maximum number of elements in the input history :
@@ -279,6 +308,8 @@ Maximum number of elements in the input history :
 ~~~vim
 let g:wheel_config.maxim.input = 200
 ~~~
+
+Default : 500
 
 # Max number of elements in mru
 
@@ -288,6 +319,8 @@ Maximum number of elements in mru :
 let g:wheel_config.maxim.mru = 300
 ~~~
 
+Default : 500
+
 # Max number of elements in yank ring
 
 Maximum number of elements in the yank ring :
@@ -295,6 +328,8 @@ Maximum number of elements in the yank ring :
 ~~~vim
 let g:wheel_config.maxim.yanks = 500
 ~~~
+
+Default : 500
 
 # Max size of a yank in yank ring
 
@@ -304,6 +339,8 @@ Maximum size of each element in the yank ring, in bytes :
 let g:wheel_config.maxim.yank_size = 3000
 ~~~
 
+Default : 3000
+
 # Max layers in dedicated buffers
 
 Maximum size of layer ring in dedicated buffers :
@@ -311,6 +348,8 @@ Maximum size of layer ring in dedicated buffers :
 ~~~vim
 let g:wheel_config.maxim.layers = 5
 ~~~
+
+Default : 5
 
 # Max number of tabs
 
@@ -320,6 +359,8 @@ Maximum number of tabs in tab layouts :
 let g:wheel_config.maxim.tabs = 12
 ~~~
 
+Default : 15
+
 # Max number or horizontal splits
 
 Maximum number of horizontal splits in layouts :
@@ -328,6 +369,8 @@ Maximum number of horizontal splits in layouts :
 let g:wheel_config.maxim.horizontal = 3
 ~~~
 
+Default : 3
+
 # Max number or vertical splits
 
 Maximum number of vertical splits in layouts :
@@ -335,6 +378,8 @@ Maximum number of vertical splits in layouts :
 ~~~vim
 let g:wheel_config.maxim.vertical = 4
 ~~~
+
+Default : 4
 
 # Filter prompt in dedicated buffers
 
