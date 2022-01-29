@@ -528,6 +528,7 @@ let g:wheel_config.maxim.vertical = 4
 let g:wheel_config.display.message = 'one-line'
 " Filter prompt in dedicated buffers
 let g:wheel_config.display.prompt = 'wheel $ '
+let g:wheel_config.display.prompt_writable = 'wheel # '
 " Selection marker in dedicated buffers
 let g:wheel_config.display.selection = '-> '
 " Sign text at wheel locations
