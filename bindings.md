@@ -667,6 +667,7 @@ nmap <silent> <d-b>       <plug>(wheel-dedibuf-buffer-all)
 nmap <silent> <d-k>       <plug>(wheel-dedibuf-markers)
 nmap <silent> <d-j>       <plug>(wheel-dedibuf-jumps)
 nmap <silent> <d-c>       <plug>(wheel-dedibuf-changes)
+nmap <silent> <d-t>       <plug>(wheel-dedibuf-tag)
 
 " narrow
 nmap <silent> <d-n>       <plug>(wheel-dedibuf-narrow-operator)
