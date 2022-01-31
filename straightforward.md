@@ -84,4 +84,7 @@ manually launch the sync-up process. The default mapping is :
 <M-w><M-$>
 ```
 
-This process can be partly automated, see the [follow autocommand](autocommands#auto-follow).
+This process can be partly automated, see :
+
+- [WheelUpdate event](autocommands#update).
+- [follow autocommand](autocommands#auto-follow).

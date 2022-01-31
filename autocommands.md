@@ -5,6 +5,7 @@
 + [Auto group](#auto-group)
 + [Auto read](#auto-read)
 + [Auto write](#auto-write)
++ [Update](#update)
 + [After jump](#after-jump)
 + [Auto follow](#auto-follow)
 	* [Launch it manually](#launch-it-manually)
@@ -48,16 +49,50 @@ To enable autowrite, you need to add an autocommand on vim leave :
 autocmd VimLeave * call wheel#void#exit()
 ```
 
+# Update
+
+By default, locations are only updated manually, with `<M-w><M-$>`. This
+way, you can update the wheel only when you want to do so.
+
+Nevertheless, it is possible to update automatically your locations each
+time you use a wheel navigation function. Just add the update function to
+the `WheelUpdate` user event :
+
+```vim
+autocmd User WheelUpdate call wheel#vortex#update()
+```
+
+This autocmd is run before any jump to a wheel location, as soon as you
+use a wheel navigation function :
+
+- next/previous element
+- switch to element
+- switch in index, history, frecency
+- ...
+
+
 # After jump
 
-The user autocommands `WheelAfterJump` are executed at the end of each
-navigation operation in the Wheel ; basically, each time you jump to
-another file using wheel group functions.
+The `WheelAfterJump` user event happens after any jump to a wheel
+location, as soon as you use a wheel navigation function :
 
-This example fold everything except the cursor line :
+- next/previous element
+- switch to element
+- switch in index, history, frecency
+- ...
+
+You can use it to add a post-jump operation.
+
+This example folds everything except the cursor line :
 
 ```vim
 autocmd User WheelAfterJump norm zMzx
+```
+
+This example opens recursively the folds under the cursor line :
+
+```vim
+autocmd User WheelAfterJump norm zCzO
 ```
 
 # Auto follow
