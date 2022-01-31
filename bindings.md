@@ -239,8 +239,8 @@ Prompting functions :
 | `c`      | `<M-w>c`            | Copy current location   |
 | `<M-c>`  | `<M-w><M-c>`        | Copy current circle     |
 | `C`      | `<M-w>C`            | Copy current torus      |
-| `m`        | `<M-w>m`              | Move current location   |
-| `M`        | `<M-w>M`              | Move current circle     |
+| `m`      | `<M-w>m`            | Move current location   |
+| `M`      | `<M-w>M`            | Move current circle     |
 
 Dedicated buffers :
 
@@ -548,6 +548,9 @@ exe nmap '<m-c-h>       <plug>(wheel-dedibuf-history)'
 exe nmap '<c-^>          <plug>(wheel-alternate-anywhere)'
 exe nmap '<m-^>          <plug>(wheel-alternate-same-circle)'
 exe nmap '<m-c-^>        <plug>(wheel-alternate-same-torus-other-circle)'
+" -- frecency
+exe nmap '<m-e>         <plug>(wheel-prompt-frecency)'
+exe nmap '<m-c-e>       <plug>(wheel-dedibuf-frecency)'
 " ---- navigate with vim native tools
 " -- buffers
 exe nmap '<m-b>          <plug>(wheel-prompt-buffer)'
