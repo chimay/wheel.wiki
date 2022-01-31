@@ -151,8 +151,8 @@ It is not lost : you can reopen it any time with `<m-w><right>`.
 
 Some dedicated buffers will act on selected entries. You can hit :
 
-- `<space>` to toggle the selection of a line
-- `&` to invert the selection of all visible lines
+- `<space>` or `=` to toggle the selection of a line
+- `#` to invert the selection of all visible lines
 - `*` to select all visible lines
 - `|` to clear the selection of all visible lines
 
