@@ -29,6 +29,8 @@
 + [Max number of tabs](#max-number-of-tabs)
 + [Max number or horizontal splits](#max-number-or-horizontal-splits)
 + [Max number or vertical splits](#max-number-or-vertical-splits)
++ [Frecency](#frecency)
+	* [Default](#default-2)
 + [Filter prompt in dedicated buffers](#filter-prompt-in-dedicated-buffers)
 + [Selection marker](#selection-marker)
 + [Signs](#signs)
@@ -380,6 +382,32 @@ let g:wheel_config.maxim.vertical = 4
 ~~~
 
 Default : 4
+
+# Frecency
+
+The frecency (frequent & recent) algorithm is very simple :
+
+- when you jump to a location, its score is increased by a reward
+- the scores of all the other locations of the frecency list are decreased
+  by a penalty
+- when a score dives below 0, the location is removed from the list
+
+You can customize the reward :
+
+```vim
+let g:wheel_config.frecency.reward = 150
+```
+
+and the penalty :
+
+```vim
+let g:wheel_config.frecency.penalty = 1
+```
+
+## Default
+
+- reward : 100
+- penalty : 1
 
 # Filter prompt in dedicated buffers
 
