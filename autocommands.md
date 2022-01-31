@@ -5,7 +5,6 @@
 + [Auto group](#auto-group)
 + [Auto read](#auto-read)
 + [Auto write](#auto-write)
-+ [Update](#update)
 + [After jump](#after-jump)
 + [Auto follow](#auto-follow)
 	* [Launch it manually](#launch-it-manually)
@@ -48,28 +47,6 @@ To enable autowrite, you need to add an autocommand on vim leave :
 ```vim
 autocmd VimLeave * call wheel#void#exit()
 ```
-
-# Update
-
-By default, locations are only updated manually, with `<M-w><M-$>`. This
-way, you can update the wheel only when you want to do so.
-
-Nevertheless, it is possible to update automatically your locations each
-time you use a wheel navigation function. Just add the update function to
-the `WheelUpdate` user event :
-
-```vim
-autocmd User WheelUpdate call wheel#vortex#update()
-```
-
-This autocmd is run before any jump to a wheel location, as soon as you
-use a wheel navigation function :
-
-- next/previous element
-- switch to element
-- switch in index, history, frecency
-- ...
-
 
 # After jump
 
@@ -117,7 +94,7 @@ will do nothing.
 
 ## Launch it manually
 
-You can launch the follow routine manually with `<M-w><M-f>` by default.
+You can launch the follow routine manually with `<M-w><M-$>` by default.
 
 ## Edit & add
 
@@ -148,7 +125,27 @@ autocmd BufEnter * call wheel#projection#follow()
 
 # Auto update
 
-If you want to update your cursor position each time you leave a buffer :
+By default, locations are only updated manually, with `<M-w><M-$>`. This
+way, you can update the wheel only when you want to do so.
+
+Nevertheless, it is possible to update automatically your locations each
+time you use a wheel navigation function. Just add the update function to
+the `WheelUpdate` user event :
+
+```vim
+autocmd User WheelUpdate call wheel#vortex#update()
+```
+
+This autocmd is run before any jump to a wheel location, as soon as you
+use a wheel navigation function :
+
+- next/previous element
+- switch to element
+- switch in index, history, frecency
+- ...
+
+If you want to update your cursor position each time you leave a buffer, you
+can also use the classic BufLeave event :
 
 ```vim
 autocmd BufLeave * call wheel#vortex#update()
