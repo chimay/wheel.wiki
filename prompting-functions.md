@@ -37,6 +37,7 @@
 | switch location in index | index locations              | `<M-w>x`         |
 | switch circle in index   | index circles                | `<M-w><C-x>`     |
 | switch in history        | history entries              | `<M-w>h`         |
+| switch in frecency       | frecency entries             | `<M-w>e`         |
 
 ## Switch file
 

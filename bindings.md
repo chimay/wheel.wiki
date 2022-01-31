@@ -179,6 +179,7 @@ Prompting functions :
 | `x`       | `<M-w>x`            | Switch location in index                 |
 | `<C-x>`   | `<M-w><C-x>`        | Switch circle in index                   |
 | `h`       | `<M-w>h`            | Switch location in history               |
+| `e`       | `<M-w>e`            | Switch location in frecency              |
 
 Dedicated buffers :
 
@@ -191,6 +192,7 @@ Dedicated buffers :
 | `<M-x>`     | `<M-w><M-x>`        | Treeish index with folds                 |
 | `<M-S-x>`   | `<M-w><M-S-x>`      | Index of toruses > circles               |
 | `<M-h>`     | `<M-w><M-h>`        | Go to location in history                |
+| `<M-e>`     | `<M-w><M-e>`        | Go to location in frecency               |
 
 ## Rename
 
