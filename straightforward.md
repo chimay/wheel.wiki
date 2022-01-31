@@ -11,6 +11,7 @@
 + [Sync](#sync)
 	* [Sync down : wheel -> vim state](#sync-down--wheel---vim-state)
 	* [Sync up : current file & position -> wheel](#sync-up--current-file--position---wheel)
+	* [Sync up : update current location line & column](#sync-up--update-current-location-line--column)
 
 <!-- vim-markdown-toc -->
 
@@ -84,7 +85,14 @@ manually launch the sync-up process. The default mapping is :
 <M-w><M-$>
 ```
 
-This process can be partly automated, see :
+This process can be partly automated, see
+[follow autocommand](autocommands#auto-follow).
 
-- [WheelUpdate event](autocommands#update).
-- [follow autocommand](autocommands#auto-follow).
+## Sync up : update current location line & column
+
+The `update` function updates current location to match cursor line & column.
+It is called by the `follow` routine, so you can also use `<M-w><M-$>` to
+launch it.
+
+This process can be partly automated, see
+[WheelUpdate event](autocommands#update).
