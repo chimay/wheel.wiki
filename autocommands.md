@@ -78,7 +78,7 @@ If you wish the wheel to auto-follow the (neo)vim windows you enter,
 you can add this autocommand :
 
 ```vim
-autocmd BufEnter * call wheel#projection#follow()
+autocmd WinEnter * call wheel#projection#follow()
 ```
 
 This means that each time you enter a tab or a window by using a native
