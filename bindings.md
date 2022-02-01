@@ -682,6 +682,10 @@ nmap <silent> <d-t>       <plug>(wheel-dedibuf-tag)
 nmap <silent> <d-n>       <plug>(wheel-dedibuf-narrow-operator)
 vmap <silent> <d-n>       <plug>(wheel-dedibuf-narrow)
 
+" yank ring
+nmap <silent> <d-y>       <plug>(wheel-dedibuf-yank-list)
+nmap <silent> <d-p>       <plug>(wheel-dedibuf-yank-plain)
+
 " undo list
 nmap <silent> <d-u>       <plug>(wheel-dedibuf-undo-list)
 
