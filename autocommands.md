@@ -91,9 +91,6 @@ command (like `gt`, `:tabnext`, `CTRL-W_CTRL-W` and so on), the plugin
 will check if the current file name is in the wheel. If true, it will
 adjust its state to match the file.
 
-Be aware that it will update the wheel cursor position of your previous
-window, which makes sense.
-
 Also note that if the file is not in the wheel, the auto-follow routine
 will do nothing.
 
