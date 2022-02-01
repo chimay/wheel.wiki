@@ -206,5 +206,11 @@ files first, or even better, to work within a VCS repository, like git.
 - `<M-w>Y` : paste from yank ring linewise, before the sursor
 - `<M-w>P` : paste from yank ring charwise, before the sursor
 
+Linewise means that the paste is inserted after the current line.
+
+Charwise means that the paste is inserted into the current line.
+
+See also `linewise` and `charwise` in vim help.
+
 Each candidate of the completion list is one of your yanks, represented
 as a string.

@@ -80,7 +80,6 @@
 	* [Substitution](#substitution-1)
 + [Yank](#yank)
 	* [List mode](#list-mode)
-	* [List mode](#list-mode-1)
 	* [Plain mode](#plain-mode)
 + [Undo list](#undo-list)
 	* [Diff mode](#diff-mode)
@@ -914,25 +913,10 @@ confusion in variable names, for instance.
 As usual, you can filter the elements in insert mode.
 The available local maps are :
 
- - `<enter>` : paste a yank after cursor
- - `g<enter>` : paste a yank after cursor, leave yank ring opened
- - `p` : paste a yank after cursor, leave yank ring opened
- - `P` : paste a yank before cursor, leave yank ring opened
-
-## List mode
-
-The yank ring buffer in list mode is launched by `<M-w>y`.
-
-Each line of the dedicated buffer is one of your yanks, represented as a
-list, one element per line.
-
-In normal mode, the paste is done linewise or characterwise, depending
-on the mapping used :
-
+ - `<Enter>` : paste a yank after cursor
+ - `g<Enter>` : paste a yank after cursor, leave yank ring opened
  - `p` : paste a yank linewise after cursor, leave yank ring opened
  - `P` : paste a yank linewise before cursor, leave yank ring opened
- - `gp` : paste a yank characterwise after cursor, leave yank ring opened
- - `gP` : paste a yank characterwise before cursor, leave yank ring opened
  - `gp` : paste a yank characterwise after cursor, leave yank ring opened
  - `gP` : paste a yank characterwise before cursor, leave yank ring opened
 
@@ -949,8 +933,6 @@ The yank ring buffer in plain mode is launched by `<M-w><M-p>`.
 
 Each line of the dedicated buffer is one of your yanks, represented as a
 string.
-
-All your yanks are concatenated and displayed in the dedicated buffer.
 
 Besides the usual yank maps, you can go to visual mode and paste your
 selection with `p`. The paste is done characterwise.
