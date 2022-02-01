@@ -86,7 +86,7 @@ manually launch the sync-up process. The default mapping is :
 ```
 
 This process can be partly automated, see
-[follow autocommand](autocommands#auto-follow).
+[auto follow](autocommands#auto-follow).
 
 ## Sync up : update current location line & column
 
