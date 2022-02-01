@@ -82,9 +82,9 @@ autocmd User WheelAfterJump norm zCzO
 By default, locations are only updated manually, with `<M-w><M-$>`. This
 way, you can update the wheel only when you want to do so.
 
-Nevertheless, it is possible to update automatically your locations each
-time you use a wheel navigation function. Just add the update function to
-the `WheelUpdate` user event :
+Nevertheless, it is possible to update automatically your locations
+before each jump in a wheel navigation function. Just add the update
+function to the `WheelUpdate` user event : >
 
 ```vim
 autocmd User WheelUpdate call wheel#vortex#update()
