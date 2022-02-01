@@ -95,4 +95,4 @@ The `update` function updates the current location to match cursor line
 `<M-w><M-$>` to launch it.
 
 This process can be partly automated, see
-[WheelUpdate event](autocommands#update).
+[auto-update](autocommands#auto-update).
