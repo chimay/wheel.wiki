@@ -2,6 +2,7 @@
 
 <!-- vim-markdown-toc GFM -->
 
++ [Dummy](#dummy)
 + [Switch](#switch)
 	* [Switch element in the wheel](#switch-element-in-the-wheel)
 	* [Switch file](#switch-file)
@@ -23,8 +24,14 @@
 + [Rename](#rename-1)
 + [Copy](#copy)
 + [Move](#move)
++ [Yank ring](#yank-ring)
 
 <!-- vim-markdown-toc -->
+
+# Dummy
+
+Avoid losing data with auto toc.
+
 # Switch
 ## Switch element in the wheel
 
@@ -191,3 +198,13 @@ files first, or even better, to work within a VCS repository, like git.
 - `<M-w>m`     : copy location to another circle
 - `<M-w>M`   : copy circle to another torus
 
+
+# Yank ring
+
+- `<M-w>y` : paste from yank ring linewise, after the sursor
+- `<M-w>p` : paste from yank ring charwise, after the sursor
+- `<M-w>Y` : paste from yank ring linewise, before the sursor
+- `<M-w>P` : paste from yank ring charwise, before the sursor
+
+Each candidate of the completion list is one of your yanks, represented
+as a string.
