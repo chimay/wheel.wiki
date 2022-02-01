@@ -9,7 +9,7 @@
 + [Variables](#variables)
 	* [Global variables](#global-variables)
 	* [Function local variables](#function-local-variables)
-	* [Buffer local variables](#buffer-local-variables)
+	* [Other variables scopes](#other-variables-scopes)
 + [Lists & dictionaries](#lists--dictionaries)
 	* [Lists](#lists)
 	* [Dictionaries](#dictionaries)
@@ -29,6 +29,7 @@
 	* [Expression](#expression-1)
 	* [Normal mode](#normal-mode)
 	* [Pointer : variable name](#pointer--variable-name)
++ [Options](#options)
 + [File system](#file-system)
 	* [Test](#test)
 	* [File name](#file-name)
@@ -226,7 +227,7 @@ fun! VimVars ()
 endfun
 ```
 
-## Buffer local variables
+## Other variables scopes
 
 You can define and access buffer local vars with the `b:` prefix :
 
@@ -238,7 +239,12 @@ buffer #
 echo b:var
 ```
 
-There are also window local `w:var` and tab local `t:var`.
+Here are the other types of local variables and their prefixes :
+
+- window local : `w:`
+- tab local    : `t:`
+- script local : `s:`
+- vim variable : `v:`
 
 # Lists & dictionaries
 ## Lists
@@ -631,6 +637,24 @@ let var = 'hello'
 let ptr = 'var'
 echo {ptr}
 ```
+
+# Options
+
+Access global option value with ampersand and `g:` prefix :
+
+```vim
+let &g:modifiable = 1
+echo &g:modifiable
+```
+
+Access local option value with ampersand and `l:` prefix :
+
+```vim
+let &l:modifiable = 1
+echo &l:modifiable
+```
+
+See also `setglobal`, `setlocal` and `let-&`.
 
 # File system
 ## Test
