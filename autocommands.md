@@ -84,12 +84,7 @@ autocmd BufLeave * call wheel#vortex#update()
 # After jump
 
 The `WheelAfterJump` user event happens after any jump to a wheel
-location, as soon as you use a wheel navigation function :
-
-- next/previous element
-- switch to element
-- switch in index, history, frecency
-- ...
+location, as soon as you use a wheel navigation function.
 
 You can use it to add a post-jump operation.
 
