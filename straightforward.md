@@ -90,9 +90,9 @@ This process can be partly automated, see
 
 ## Sync up : update current location line & column
 
-The `update` function updates current location to match cursor line & column.
-It is called by the `follow` routine, so you can also use `<M-w><M-$>` to
-launch it.
+The `update` function updates the current location to match cursor line
+& column.  It is called by the `follow` routine, so you can also use
+`<M-w><M-$>` to launch it.
 
 This process can be partly automated, see
 [WheelUpdate event](autocommands#update).
