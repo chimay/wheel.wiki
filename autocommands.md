@@ -74,8 +74,8 @@ autocmd User WheelAfterJump norm zCzO
 
 # Auto follow
 
-If you wish the wheel to auto-follow the (neo)vim windows you enter,
-you can add this autocommand :
+If you wish the wheel location to auto-follow the current buffer each
+time you enter a window, you can add this autocommand :
 
 ```vim
 autocmd WinEnter * call wheel#projection#follow()
