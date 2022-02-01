@@ -7,11 +7,11 @@
 + [Auto read](#auto-read)
 + [Auto write](#auto-write)
 + [After jump](#after-jump)
++ [Auto update](#auto-update)
 + [Auto follow](#auto-follow)
 	* [Launch it manually](#launch-it-manually)
 	* [Edit & add](#edit--add)
 	* [Other events](#other-events)
-+ [Auto update](#auto-update)
 + [MRU files](#mru-files)
 + [Yank ring](#yank-ring)
 + [Example](#example)
@@ -77,6 +77,34 @@ This example opens recursively the folds under the cursor line :
 autocmd User WheelAfterJump norm zCzO
 ```
 
+# Auto update
+
+By default, locations are only updated manually, with `<M-w><M-$>`. This
+way, you can update the wheel only when you want to do so.
+
+Nevertheless, it is possible to update automatically your locations each
+time you use a wheel navigation function. Just add the update function to
+the `WheelUpdate` user event :
+
+```vim
+autocmd User WheelUpdate call wheel#vortex#update()
+```
+
+This autocmd is run before any jump to a wheel location, as soon as you
+use a wheel navigation function :
+
+- next/previous element
+- switch to element
+- switch in index, history, frecency
+- ...
+
+If you want to update your cursor position each time you leave a buffer, you
+can also use the classic BufLeave event :
+
+```vim
+autocmd BufLeave * call wheel#vortex#update()
+```
+
 # Auto follow
 
 If you wish the wheel location to auto-follow the current buffer each
@@ -120,34 +148,6 @@ Same thing when you enter a buffer with a native vim command (like
 
 ```vim
 autocmd BufEnter * call wheel#projection#follow()
-```
-
-# Auto update
-
-By default, locations are only updated manually, with `<M-w><M-$>`. This
-way, you can update the wheel only when you want to do so.
-
-Nevertheless, it is possible to update automatically your locations each
-time you use a wheel navigation function. Just add the update function to
-the `WheelUpdate` user event :
-
-```vim
-autocmd User WheelUpdate call wheel#vortex#update()
-```
-
-This autocmd is run before any jump to a wheel location, as soon as you
-use a wheel navigation function :
-
-- next/previous element
-- switch to element
-- switch in index, history, frecency
-- ...
-
-If you want to update your cursor position each time you leave a buffer, you
-can also use the classic BufLeave event :
-
-```vim
-autocmd BufLeave * call wheel#vortex#update()
 ```
 
 # MRU files
