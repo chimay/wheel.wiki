@@ -80,8 +80,8 @@
 	* [Substitution](#substitution-1)
 + [Yank](#yank)
 	* [List mode](#list-mode)
+	* [List mode](#list-mode-1)
 	* [Plain mode](#plain-mode)
-	* [Visual mode](#visual-mode)
 + [Undo list](#undo-list)
 	* [Diff mode](#diff-mode)
 	* [Fields](#fields-13)
@@ -933,19 +933,27 @@ on the mapping used :
  - `P` : paste a yank linewise before cursor, leave yank ring opened
  - `gp` : paste a yank characterwise after cursor, leave yank ring opened
  - `gP` : paste a yank characterwise before cursor, leave yank ring opened
+ - `gp` : paste a yank characterwise after cursor, leave yank ring opened
+ - `gP` : paste a yank characterwise before cursor, leave yank ring opened
+
+## List mode
+
+The yank ring buffer in list mode is launched by `<M-w><M-y>`.
+
+Each line of the dedicated buffer is one of your yanks, represented as a
+list.
 
 ## Plain mode
 
-The yank ring buffer in plain mode is launched by `<M-w>p`.
+The yank ring buffer in plain mode is launched by `<M-w><M-p>`.
+
+Each line of the dedicated buffer is one of your yanks, represented as a
+string.
 
 All your yanks are concatenated and displayed in the dedicated buffer.
 
-The mappings are the same as those of the yank ring buffer in list mode.
-
-## Visual mode
-
-You can also go to visual mode and paste your selection. The paste is
-done characterwise.
+Besides the usual yank maps, you can go to visual mode and paste your
+selection with `p`. The paste is done characterwise.
 
 # Undo list
 
