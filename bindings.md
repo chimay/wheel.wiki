@@ -502,10 +502,10 @@ adapt them to your taste and add them to your init file.
 | `<M-S-u>`         | Undo list                                     |
 | `<M-!>`           | Buffer with output of ex or shell command     |
 | `<M-&>`           | Async shell command in dedicated buffer       |
-| `<M-Tab>`         | Save (push) dedicated buffer                  |
-| `<M-Backspace>`   | Remove (pop) dedicated buffer                 |
-| `<M-Home>`        | Cycle dedicated buffers, leftward             |
-| `<M-End>`         | Cycle dedicated buffers, rightward            |
+| `<M-Tab>`         | Add a new dedicated buffer                    |
+| `<M-Backspace>`   | Delete current dedicated buffer               |
+| `<M-Left>`        | Cycle dedicated buffers, leftward             |
+| `<M-Right>`       | Cycle dedicated buffers, rightward            |
 | `<M-Up>`          | Switch dedicated buffer                       |
 | `<M-z>`           | Zoom : one tab, one window                    |
 | `<C-Up>`          | Rotate windows counter clockwise              |
@@ -711,7 +711,7 @@ nmap <silent> k :call wheel#mandala#wrap_up()<cr>
 nmap <silent> j :call wheel#mandala#wrap_down()<cr>
 
 " clear search highlight and center the cursor with Fibonacci ratio
-nmap <silent> <c-l> :nohl<cr><plug>(wheel-spiral-cursor)
+nmap <silent> <c-l> :nohlsearch<cr><plug>(wheel-spiral-cursor)
 " same in insert mode
-imap <silent> <c-l> <esc>:nohl<cr><plug>(wheel-spiral-cursor)a
+imap <silent> <c-l> <esc>:nohlsearch<cr><plug>(wheel-spiral-cursor)a
 ~~~
