@@ -850,13 +850,14 @@ error number | line number | column number | filename | line content
 
 This function narrow the current file lines. In the dedicated buffer, you can :
 
-- navigate to the selected line(s)
 - filter the lines
+- select lines
+- navigate to current or selected line(s)
 - edit visible lines
 
-You can edit the existing lines as much as you want, but not the line
-number field. There is also a limited support to add line with buffer
-local maps :
+You can edit the existing lines contents as much as you want, but avoid
+modifying the line number field. There is also a limited support to add
+line with buffer local maps :
 
 - `o` : add line below current one
 - `O` : add line above current one
@@ -903,15 +904,16 @@ confusion in variable names, for instance.
 This function narrow the lines of all circle files. In the dedicated
 buffer, you can :
 
-- navigate to the selected line(s)
 - filter the lines
+- select lines
+- navigate to current or selected line(s)
 - edit visible lines
 
-This is similar as `wheel-dedicated-buffers-grep-edit`, but it provides
-a powerful filter in the first line.
+You can see it as a combination of the grep and grep edit mode dedicated
+buffers.
 
-You can edit the lines content as much as you want, but not the other
-fields. Adding or removing lines is currently not supported.
+You can edit the lines content as much as you want, but avoid modifying
+the other fields. Adding or removing lines is currently not supported.
 
 Just `:write` the buffer to propagate your changes to the original file.
 
