@@ -8,12 +8,11 @@
 	* [Action](#action)
 	* [Reload](#reload)
 	* [Quit](#quit)
-+ [Tools](#tools)
-	* [Select entries](#select-entries)
-	* [Filtering](#filtering)
-		- [Special keywords](#special-keywords)
-		- [Input history](#input-history)
-	* [Preview](#preview)
++ [Selection](#selection)
++ [Filtering](#filtering)
+	* [Special keywords](#special-keywords)
++ [Input history](#input-history)
++ [Preview](#preview)
 	* [Follow mode](#follow-mode)
 + [Buffer ring](#buffer-ring)
 + [Layer ring](#layer-ring)
@@ -146,8 +145,7 @@ Press `q` to quit the dedicated buffer.
 
 It is not lost : you can reopen it any time with `<m-w><right>`.
 
-# Tools
-## Select entries
+# Selection
 
 Some dedicated buffers will act on selected entries. You can hit :
 
@@ -160,7 +158,7 @@ If a line is selected, it will begin with a distinctive marker.
 
 You can open all selected files in tabs, splits or vertical splits.
 
-## Filtering
+# Filtering
 
 In most dedicated buffers, the first line is left almost empty, with
 just a prompt : it is used as an input line to filter the buffer. You
@@ -192,7 +190,7 @@ For example, if you have the completion list `small flower`, `big flower`,
 - the patterns `all !ower` will narrow down to `small fruit`
 - the patterns `al|owe` will narrow down to `small flower`, `small fruit`, `big flower`
 
-### Special keywords
+## Special keywords
 
 Special filtering keywords are available :
 
@@ -206,7 +204,7 @@ If `small flower` and `big fruit` are selected :
 - the patterns `=s bi` will narrow down to `big fruit`
 - the patterns `!=s bi` will narrow down to `big flower`
 
-### Input history
+# Input history
 
 An input history is available in the filter line. You can insert the
 previous/next input in insert mode with `<Up>`/`<Down>` or `<M-p>`/`<M-n>`.
@@ -215,7 +213,7 @@ The keys `<PageUp>`/`PageDown` or `<M-r>`/`<M-s>` will insert the
 previous/next input matching the beginning of the inserted line, until
 the cursor.
 
-## Preview
+# Preview
 
 In navigation buffers, you can preview the buffer/location matching the
 cursor line with `p`. It is displayed in the previous window.
