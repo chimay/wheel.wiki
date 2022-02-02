@@ -25,6 +25,7 @@
 + [Navigation](#navigation)
 	* [Mappings](#mappings)
 	* [Folding](#folding)
++ [Non writable](#non-writable)
 + [Writable](#writable)
 	* [Filter](#filter)
 	* [Range](#range)
@@ -380,6 +381,16 @@ reflect the tree structure of the Wheel : toruses, circles and locations.
 
 Filtering in that buffer will keep surrounding folds ; only non mathing
 empty folds will be removed.
+
+# Non writable
+
+Some dedicated buffers are not intended to be edited, except on the filter
+line.
+
+The `'readonly'` and `'nomodifiable'` are set, except when you use the
+filter on the first line.
+
+For example, navigation-only mandalas are non writable.
 
 # Writable
 
