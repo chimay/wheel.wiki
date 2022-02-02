@@ -43,7 +43,7 @@
 
 # Dummy
 
-abc
+Avoid losing data with auto toc.
 
 # Levels
 
@@ -676,6 +676,9 @@ nmap <silent> <d-h>       <plug>(wheel-dedibuf-history)
 nmap <silent> <d-^>       <plug>(wheel-alternate-other-torus)
 " frecency
 nmap <silent> <d-e>       <plug>(wheel-dedibuf-frecency)
+
+" visible buffers in tabs & windows
+nmap <silent> <d-v>       <plug>(wheel-dedibuf-tabwin)
 
 nmap <silent> <d-o>       <plug>(wheel-dedibuf-occur)
 nmap <silent> <d-b>       <plug>(wheel-dedibuf-buffer-all)
