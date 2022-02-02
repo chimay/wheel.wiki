@@ -10,6 +10,9 @@
 	* [Quit](#quit)
 + [Selection](#selection)
 + [Filtering](#filtering)
+	* [Going to filter line](#going-to-filter-line)
+	* [Update candidates](#update-candidates)
+	* [Patterns](#patterns)
 	* [Special keywords](#special-keywords)
 + [Input history](#input-history)
 + [Preview](#preview)
@@ -163,21 +166,41 @@ You can open all selected files in tabs, splits or vertical splits.
 In most dedicated buffers, the first line is left almost empty, with
 just a prompt : it is used as an input line to filter the buffer. You
 can go to insert mode and filter the elements with each pattern you
-enter on the input (first) line. Typing `<space>`, `<esc>` or `<enter>`
-will update the candidates. Note that `<C-c>` is not mapped, in case
-you need to go to normal mode without triggering the filter function.
+enter on the input (first) line.
 
-Pressing `i` or `a` will move the cursor to the first line and go to
-insert mode.
+## Going to filter line
+
+- pressing `i` or `a` moves the cursor to the first line
+  and starts insert mode
+- pressing `cc` moves the cursor to the first line,
+  starts insert mode and clear the line content, except the prompt
+
+## Update candidates
+
+Typing :
+
+- `<Space>`
+- `<C-w>`
+- `<C-u>`
+- `<Esc>`
+- `<Enter>`
+
+updates the candidates. Note that `<C-w>` and `<C-u>` do not delete
+the prompt.
+
+The key `<C-c>` is not mapped, in case you need to go to normal mode
+without triggering the filter function.
+
+## Patterns
 
 A space between two patterns is a logical and. So, `one two` will
 display lines containing both `one` and `two`.
 
-A pipe `|` in the middle of a pattern is a logical or. So, `one|two` will
+A pipe `|` between two patterns is a logical or. So, `one|two` will
 display lines containing `one` or `two`.
 
-A bang `!` beginning a filtering pattern is a logical not : all lines matching
-this pattern will be removed from the buffer.
+A bang `!` beginning a filtering pattern is a logical not : all lines
+matching this pattern will be removed from the buffer.
 
 Here, `one` and `two` can be any vim regex. Most of the time, they are
 simply part of the result you want.
