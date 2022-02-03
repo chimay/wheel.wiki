@@ -3,15 +3,15 @@
 <!-- vim-markdown-toc GFM -->
 
 + [Within the wheel](#within-the-wheel)
++ [Buffers](#buffers)
+	* [Fields](#fields)
++ [Tabs and windows in tree mode](#tabs-and-windows-in-tree-mode)
++ [Tabs & windows](#tabs--windows)
+	* [Fields](#fields-1)
 + [Locate](#locate)
 + [Find](#find)
 + [Async find](#async-find)
 + [MRU](#mru)
-	* [Fields](#fields)
-+ [Buffers](#buffers)
-	* [Fields](#fields-1)
-+ [Tabs and windows in tree mode](#tabs-and-windows-in-tree-mode)
-+ [Tabs & windows](#tabs--windows)
 	* [Fields](#fields-2)
 + [Occur](#occur)
 	* [Fields](#fields-3)
@@ -75,6 +75,40 @@ The dedicated buffers that allow us to navigate in the wheel are :
 - `<M-w><M-h>`     : history
 - `<M-w><M-e>`     : frecency
 
+# Buffers
+
+Go to buffer.
+
+The default mapping are :
+
+- `<M-w><M-b>` for ordinary buffers
+- `<M-w><C-b>` for all buffers, included unlisted ones
+
+## Fields
+
+This buffer displays the following columns :
+
+buffer number | indicator | line number | filename
+
+# Tabs and windows in tree mode
+
+Switch to visible buffer, displayed in a tab or window. Folding mode
+matching the tree of tabs and windows.
+
+The default mapping is `<M-w><M-v>`.
+
+# Tabs & windows
+
+Switch to visible buffer, displayed in a tab or window.
+
+The default mapping is `<M-w><C-v>`.
+
+## Fields
+
+This buffer displays the following columns :
+
+tab number | window number | filename
+
 # Locate
 
 Search files with locate.
@@ -135,40 +169,6 @@ The default mapping is `<M-w><M-u>`.
 This buffer displays the following columns :
 
 date & time of last edit | filename
-
-# Buffers
-
-Go to buffer.
-
-The default mapping are :
-
-- `<M-w><M-b>` for ordinary buffers
-- `<M-w><C-b>` for all buffers, included unlisted ones
-
-## Fields
-
-This buffer displays the following columns :
-
-buffer number | indicator | line number | filename
-
-# Tabs and windows in tree mode
-
-Switch to visible buffer, displayed in a tab or window. Folding mode
-matching the tree of tabs and windows.
-
-The default mapping is `<M-w><M-v>`.
-
-# Tabs & windows
-
-Switch to visible buffer, displayed in a tab or window.
-
-The default mapping is `<M-w><C-v>`.
-
-## Fields
-
-This buffer displays the following columns :
-
-tab number | window number | filename
 
 # Occur
 
