@@ -1045,7 +1045,6 @@ echo number->{ x -> 2 * x }()
 echo number->{ x, y -> x + y }(4)
 ```
 
-
 ## Closure
 
 ```vim
