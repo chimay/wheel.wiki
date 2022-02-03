@@ -265,7 +265,7 @@ Wheel manages a dedicated buffers ring. You can :
 - add a new dedicated buffer as default one with `<M-w><Tab>`
 - switch to another dedicated buffer with `<M-w><M-Space>`, completion is available
 - cycle the dedicated buffers with `<M-w><home>` (left) or `<M-w><end>` (right)
-    + reopen the current dedicated buffer in a new window if it is closed
+    + reopens the current dedicated buffer in a new window if it is closed
 - remove the current dedicated buffer with `<M-w><Backspace>`
   + it is removed from the stack and wiped from vim buffers
 
