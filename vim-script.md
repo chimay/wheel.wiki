@@ -47,13 +47,13 @@
 	* [List content into a file](#list-content-into-a-file)
 + [Functions](#functions)
 	* [Name](#name)
+	* [References](#references)
 	* [Arguments](#arguments)
 	* [Optional arguments](#optional-arguments)
 		- [Named optional argument](#named-optional-argument)
 		- [Anonymous optional arguments](#anonymous-optional-arguments)
 		- [Mixed](#mixed)
 	* [Autoload](#autoload)
-	* [References](#references)
 	* [Lambda](#lambda)
 	* [Method](#method)
 	* [Closure](#closure)
@@ -891,6 +891,42 @@ let fun = 'strftime'
 echo {fun}('%H:%M')
 ```
 
+## References
+
+Funcref by name or reference :
+
+```vim
+let Funcname = function('Fun')
+let Funcref = funcref('Fun')
+```
+
+If `Fun` is redefined :
+
+- function() will refer to the new function having the same name
+- funcref() will refer to the old function
+
+`Fun` can also be defined after the call to `function()`
+
+Funcref by name :
+
+```vim
+let list = range(3)
+let Fun = function('add')
+echo Fun(list, 4)
+echo list
+```
+
+With predefined argument(s) :
+
+```vim
+let list = range(3)
+" add(list, element)
+let Fun = function('add', [list])
+echo Fun(4)
+echo Fun(5)
+echo list
+```
+
 ## Arguments
 
 Inside a function definition, arguments are accessed with a `a:` prefix :
@@ -971,42 +1007,6 @@ endfun
 ```
 
 The `autoload/myfolder` has to be somewhere in your `runtimepath`.
-
-## References
-
-Funcref by name or reference :
-
-```vim
-let Funcname = function('Fun')
-let Funcref = funcref('Fun')
-```
-
-If `Fun` is redefined :
-
-- function() will refer to the new function having the same name
-- funcref() will refer to the old function
-
-`Fun` can also be defined after the call to `function()`
-
-Funcref by name :
-
-```vim
-let list = range(3)
-let Fun = function('add')
-echo Fun(list, 4)
-echo list
-```
-
-With predefined argument(s) :
-
-```vim
-let list = range(3)
-" add(list, element)
-let Fun = function('add', [list])
-echo Fun(4)
-echo Fun(5)
-echo list
-```
 
 ## Lambda
 
