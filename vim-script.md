@@ -948,6 +948,17 @@ echo call('add', [list, element])
 echo list
 ```
 
+Also works with a funcref :
+
+```vim
+let list = range(5)
+let Fun = function('add')
+let element = 'new'
+" synonym of add(list, element)
+echo call(Fun, [list, element])
+echo list
+```
+
 ## Optional arguments
 ### Named optional argument
 
