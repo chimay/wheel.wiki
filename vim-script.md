@@ -974,7 +974,21 @@ The `autoload/myfolder` has to be somewhere in your `runtimepath`.
 
 ## References
 
-Funcref :
+Funcref by name or reference :
+
+```vim
+let Funcname = function('Fun')
+let Funcref = funcref('Fun')
+```
+
+If `Fun` is redefined :
+
+- function() will refer to the new function having the same name
+- funcref() will refer to the old function
+
+`Fun` can also be defined after the call to `function()`
+
+Funcref by name :
 
 ```vim
 let list = range(3)
