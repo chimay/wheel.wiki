@@ -25,7 +25,8 @@
 	* [Main menu](#main-menu)
 	* [Meta menu](#meta-menu)
 + [Context menus](#context-menus)
-+ [Navigation](#navigation)
+	* [Navigation](#navigation)
++ [Navigation](#navigation-1)
 	* [Mappings](#mappings)
 	* [Folding](#folding)
 + [Non writable](#non-writable)
@@ -299,24 +300,18 @@ You can filter the menu lines by entering patterns in insert mode.
 
 ## Action
 
-In menu buffers, `<tab>` is a synonym for `<enter>` : trigger action.
+In menu buffers, `<Tab>` is a shortcut for `g<Enter>` : trigger action,
+and leave the menu opened.
 
-Since there is no need to select multiple elements, `<space>` is a
-shortcut for `g<enter>` : launch action and leave the menu opened.
+Since there is no need to select multiple elements, `<Space>` is also
+a synonym of `g<Enter>`.
 
 ## Main menu
 
 The main menu is triggered with `<M-w><M-m>` by default. From there,
-you can launch an action by pressing `<enter>` on its line. Same thing
-for `g<enter>`, but it will leave the dedicated buffer opened.
+you can launch an action by pressing `<Enter>` on its line.
 
-The available actions are grouped by themes and folded. Just open a fold to
-access its content.
-
-## Meta menu
-
-Press `<M-w>=` to open the meta menu : each line in this buffer will
-launch a sub-menu. Each sub-menu holds actions of the same category :
+The available actions are grouped by themes and folded :
 
 - wheel help
 - wheel status
@@ -336,11 +331,22 @@ launch a sub-menu. Each sub-menu holds actions of the same category :
   + in windows
   + in tabs & windows
 
+Just open a fold to access its content.
+
+## Meta menu
+
+Press `<M-w>=` to open the meta menu.
+
+Hitting `<Enter>` on a line launches a sub-menu. Each sub-menu holds
+actions of the same category.
+
+These categories are the same as in the main menu.
+
 In these sub-menus, you can use the keys :
 
-- `<enter>`             : launch the action on the cursor line
-- `g<enter>`, `<space>`   : launch action and leave the menu opened
-- `<backspace>`         : leads you back to the meta menu
+- `<Enter>`                      : launch the action on the cursor line
+- `g<Enter>`, `<Tab>`, `<Space>` : launch action and leave the menu opened
+- `<Backspace>`                  : leads you back to the meta menu
 
 # Context menus
 
@@ -349,6 +355,17 @@ Some dedicated buffers have context menu support. In that case, pressing
 apply to the selected or cursor line(s).
 
 If you change your mind and wish to come back, just press `<backspace>`.
+
+## Navigation
+
+Context menu of a navigation buffer :
+
+- open selection
+- open in tab(s)
+- open in horizontal split(s)
+- open in vertical split(s)
+- open in horizontal golden split(s)
+- open in vertical golden split(s)
 
 # Navigation
 
