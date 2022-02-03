@@ -346,7 +346,8 @@ In these sub-menus, you can use the keys :
 
 - `<Enter>`                      : launch the action on the cursor line
 - `g<Enter>`, `<Tab>`, `<Space>` : launch action and leave the menu opened
-- `<Backspace>`                  : leads you back to the meta menu
+- `H`                            : leads you back to the meta menu
+- `<Backspace>`                  : leads you back to the meta menu, delete submenu layer
 
 # Context menus
 
