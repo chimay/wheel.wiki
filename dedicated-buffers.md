@@ -4,10 +4,11 @@
 
 + [Dummy](#dummy)
 + [Introduction](#introduction)
-	* [Wrapping up things](#wrapping-up-things)
 	* [Action](#action)
 	* [Reload](#reload)
 	* [Quit](#quit)
+	* [Recall](#recall)
+	* [Wrapping up things](#wrapping-up-things)
 + [Selection](#selection)
 + [Filtering](#filtering)
 	* [Going to filter line](#going-to-filter-line)
@@ -122,13 +123,6 @@ The available actions depend on the buffer type :
   + edit narrow of current file
   + edit narrow of all circle files
 
-## Wrapping up things
-
-In normal mode, the keys `j`/`k` and `<up>`/`<down>` wrap the buffer :
-
-- if on the first line, `k` or `<up>` will go to the last line
-- if on the last line, `j` or `<down>` will go to the first line
-
 ## Action
 
 The main keys are :
@@ -146,7 +140,19 @@ Available on most dedicated buffers.
 
 Press `q` to quit the dedicated buffer.
 
-It is not lost : you can reopen it any time with `<m-w><right>`.
+## Recall
+
+When you quit a dedicated buffer, its window is closed but it's not
+lost : it's still there, hidden. You can recall it in a new split with
+`<M-w><left>` or `<M-w><Right>`. See [buffer ring](#buffer-ring) for
+more information.
+
+## Wrapping up things
+
+In normal mode, the keys `j`/`k` and `<up>`/`<down>` wrap the buffer :
+
+- if on the first line, `k` or `<up>` will go to the last line
+- if on the last line, `j` or `<down>` will go to the first line
 
 # Selection
 
@@ -256,10 +262,10 @@ should go back automatically to the original buffer.
 
 Wheel manages a dedicated buffers ring. You can :
 
-- push a new dedicated buffer as default one with `<M-w><Tab>`
+- add a new dedicated buffer as default one with `<M-w><Tab>`
 - switch to another dedicated buffer with `<M-w><M-Space>`, completion is available
 - cycle the dedicated buffers with `<M-w><home>` (left) or `<M-w><end>` (right)
-    + open the current dedicated buffer if it is closed
+    + reopen the current dedicated buffer in a new window if it is closed
 - remove the current dedicated buffer with `<M-w><Backspace>`
   + it is removed from the stack and wiped from vim buffers
 
