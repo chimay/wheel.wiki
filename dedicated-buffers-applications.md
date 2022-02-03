@@ -111,7 +111,7 @@ tab number | window number | filename
 
 # Locate
 
-Search files with locate.
+Search files with unix `locate` command.
 
 The default mapping is `<M-w>l`.
 
@@ -136,7 +136,7 @@ The default mapping is `<M-w>f`.
 
 # Async find
 
-Search files with find in async mode.
+Search files with unix `find` command in async mode.
 
 If you enter `pattern` at the prompt, the glob used to find files will be :
 
