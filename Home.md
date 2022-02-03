@@ -10,6 +10,8 @@
 
 [[dedicated-buffers]]
 
+[[dedicated-buffers-applications]]
+
 [[configuration]]
 
 [[autocommands]]
