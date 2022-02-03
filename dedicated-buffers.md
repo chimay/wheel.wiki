@@ -259,6 +259,79 @@ each time you press `j` or `k`.
 It's a toggle key : press `f` again and the follow mode is disabled. You
 should go back automatically to the original buffer.
 
+# Non writable
+
+Some dedicated buffers are not intended to be edited, except on the filter
+line.
+
+The `'readonly'` and `'nomodifiable'` are set, except when you use the
+filter on the first line.
+
+For example, navigation-only mandalas are non writable.
+
+# Writable
+
+Some dedicated buffers are writable, i.e. they have a `BufWriteCmd`
+autocommand, triggered when you `:write` the buffer.
+
+Saving such a buffer will reflect the changes on the objects represented by
+the buffer lines.
+
+For instance, saving a rename/location buffer will rename the involved
+locations in the wheel.
+
+## Prompt
+
+To distinguish non-writable and writable dedicated buffers, the prompt are
+different. You can customize them, see
+[prompt configuration](configuration#filter-prompt-in-dedicated-buffers)
+
+## Filter
+
+On most writable buffers, a filter line is available. In that case,
+some adjustement are made to the local maps, so that you can edit the
+buffer with the usual vim keys.
+
+Some keys are not mapped :
+
+- `i` and `a` are not mapped in normal mode : press `<M-i>` or `<Ins>` instead
+
+Some keys have a distinct meaning if the cursor is on the first line or in
+another one.
+
+On the first line :
+
+- `<Enter>`, `<Esc>`, `<Space>`, `<C-w>` and `<C-u>` update the filter
+- `<C-u>` does not delete the prompt
+
+On the other lines :
+
+- `<Enter>`, `<Esc>`, `<Space>` and `<C-w>` have their usual vim meaning
+- `<C-u>` does nothing, to avoid erasing a complete line by accident
+
+## Range
+
+If you use an ex command to perform an operation on all the visible lines
+of a buffer with filter functionality, don't forget to skip the first line.
+
+E.g. :
+
+- `2,$substiture/before/after/g`
+- `2,$sort`
+
+## Pressed the wrong button ?
+
+If something goes wrong, you can quit the dedicated buffer and :
+
+- re-read the wheel variables with `<M-w>r`, if your changes implied the wheel
+- undo your changes in the buffers, or quit (neo)vim without saving your files
+  with `:qa!` if your changes implied files content
+
+Anyway, it's always a good thing to do a backup :
+
+- of the wheel, with `<M-w>w`
+- of your files, or even better, to work within a VCS repository, like git
+
 # Buffer ring
 
 Wheel manages a dedicated buffers ring. You can :

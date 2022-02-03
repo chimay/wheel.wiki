@@ -426,7 +426,7 @@ Default : '☯ '
 For writable dedicated buffer, _with_ `BufWriteCmd` autocommand :
 
 ```vim
-let g:wheel_config.display.prompt = 'wheel # '
+let g:wheel_config.display.prompt_writable = 'wheel # '
 ```
 
 Default : '☈ '
