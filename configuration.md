@@ -274,25 +274,6 @@ let g:wheel_config.grep = 'grep'
 
 Default : internal vimgrep, in case external grep is not available.
 
-# Messages
-
-Whether you accept multi-line messages or not :
-
-```vim
-let g:wheel_config.message = 'one-line'
-" or
-let g:wheel_config.message = 'multi-line'
-```
-
-Default : `one-line`
-
-if you set this option to multi-line, I recommend you set `'cmdheight'`
-option to a minimum of 3 :
-
-```vim
-    set cmdheight=3
-```
-
 # Max number of elements in history
 
 Maximum number of elements in the wheel history :
@@ -410,6 +391,37 @@ The higher the reward/penaly ratio, the bigger your frecency list will be.
 
 - reward : 50
 - penalty : 1
+
+# Messages
+
+Whether you accept multi-line messages or not :
+
+```vim
+let g:wheel_config.display.message = 'one-line'
+" or
+let g:wheel_config.display.message = 'multi-line'
+```
+
+Default : `one-line`
+
+if you set this option to multi-line, I recommend you set `'cmdheight'`
+option to a minimum of 3 :
+
+```vim
+    set cmdheight=3
+```
+
+# Statusline in dedicated buffers
+
+By default, dedicated buffers status is displayed in the statusline. If
+you'd rather have it printed in the echo area, just set the option to
+zero : >
+
+  let g:wheel_config.display.statusline = 0
+<
+
+Default : 1
+
 
 # Filter prompt in dedicated buffers
 
@@ -559,6 +571,8 @@ let g:wheel_config.maxim.vertical = 4
 let g:wheel_config.frecency.reward = 120
 let g:wheel_config.frecency.penalty = 1
 
+" Mandala & leaf status in statusline ?
+let g:wheel_config.display.statusline = 1
 " Wheel message : all in one-line or accept multi-line
 let g:wheel_config.display.message = 'one-line'
 " Filter prompt in dedicated buffers
