@@ -407,10 +407,11 @@ The higher the reward/penaly ratio, the bigger your frecency list will be.
 
 By default, dedicated buffers status is displayed in the statusline. If
 you'd rather have it printed in the echo area, just set the option to
-zero : >
+zero :
 
-  let g:wheel_config.display.statusline = 0
-<
+```vim
+let g:wheel_config.display.statusline = 0
+```
 
 Default : 1
 
