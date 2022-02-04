@@ -415,6 +415,9 @@ let g:wheel_config.display.statusline = 0
 
 Default : 1
 
+The highlight group is `WheelStatusLine`. You can customize it :
+
+    highlight WheelStatusLine guifg=#5b3c11 guibg=#0 gui=bold,reverse
 
 # Messages
 
