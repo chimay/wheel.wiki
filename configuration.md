@@ -597,6 +597,7 @@ let g:wheel_config.display.prompt_writable = 'wheel # '
 " Selection marker in dedicated buffers
 let g:wheel_config.display.selection = '-> '
 " Sign text at wheel locations
+let g:wheel_config.display.sign.switch = 1
 let g:wheel_config.display.sign.settings = { 'text' : '@' }
 ~~~
 
