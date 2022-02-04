@@ -417,7 +417,9 @@ Default : 1
 
 The highlight group is `WheelStatusLine`. You can customize it :
 
-    highlight WheelStatusLine guifg=#5b3c11 guibg=#0 gui=bold,reverse
+```vim
+highlight WheelStatusLine guifg=#5b3c11 guibg=#0 gui=bold,reverse
+```
 
 # Messages
 
