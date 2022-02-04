@@ -589,7 +589,7 @@ let g:wheel_config.frecency.penalty = 1
 
 " Mandala & leaf status in statusline ?
 let g:wheel_config.display.statusline = 1
-" Wheel message : all in one-line or accept multi-line
+" Wheel messages : one-line or multi-line
 let g:wheel_config.display.message = 'one-line'
 " Filter prompt in dedicated buffers
 let g:wheel_config.display.prompt = 'wheel $ '
@@ -599,3 +599,4 @@ let g:wheel_config.display.selection = '-> '
 " Sign text at wheel locations
 let g:wheel_config.display.sign.settings = { 'text' : '@' }
 ~~~
+
