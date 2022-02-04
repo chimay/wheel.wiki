@@ -475,7 +475,7 @@ By default, signs are displayed at wheel locations. You can disable it
 if you want :
 
 ```vim
-let g:wheel_config.display.sign.switch = v:false
+let g:wheel_config.display.sign.switch = 0
 ```
 
 The sign settings for wheel location can also be modified :
