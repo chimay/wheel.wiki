@@ -19,7 +19,6 @@
 + [Project markers](#project-markers)
 + [Locate database](#locate-database)
 + [Grep ex command](#grep-ex-command)
-+ [Messages](#messages)
 + [Max number of elements in history](#max-number-of-elements-in-history)
 + [Max number of elements in input history](#max-number-of-elements-in-input-history)
 + [Max number of elements in mru](#max-number-of-elements-in-mru)
@@ -31,6 +30,8 @@
 + [Max number or vertical splits](#max-number-or-vertical-splits)
 + [Frecency](#frecency)
 	* [Default](#default-2)
++ [Statusline in dedicated buffers](#statusline-in-dedicated-buffers)
++ [Messages](#messages)
 + [Filter prompt in dedicated buffers](#filter-prompt-in-dedicated-buffers)
 + [Selection marker](#selection-marker)
 + [Signs](#signs)
@@ -392,6 +393,18 @@ The higher the reward/penaly ratio, the bigger your frecency list will be.
 - reward : 50
 - penalty : 1
 
+# Statusline in dedicated buffers
+
+By default, dedicated buffers status is displayed in the statusline. If
+you'd rather have it printed in the echo area, just set the option to
+zero : >
+
+  let g:wheel_config.display.statusline = 0
+<
+
+Default : 1
+
+
 # Messages
 
 Whether you accept multi-line messages or not :
@@ -410,18 +423,6 @@ option to a minimum of 3 :
 ```vim
     set cmdheight=3
 ```
-
-# Statusline in dedicated buffers
-
-By default, dedicated buffers status is displayed in the statusline. If
-you'd rather have it printed in the echo area, just set the option to
-zero : >
-
-  let g:wheel_config.display.statusline = 0
-<
-
-Default : 1
-
 
 # Filter prompt in dedicated buffers
 
