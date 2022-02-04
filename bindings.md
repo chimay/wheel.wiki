@@ -664,7 +664,8 @@ It’s also available in the help section of the main or meta menu, as
 
 # Other ideas
 
-Some bindings that you may find useful :
+Some maps that you may find useful if the `<D-*>` bindings work in your
+setup :
 
 ~~~vim
 " index of locations in torus > circle > location format
