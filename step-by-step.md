@@ -2,6 +2,7 @@
 
 <!-- vim-markdown-toc GFM -->
 
++ [Dummy](#dummy)
 + [Prefix](#prefix)
 + [One map to ring them all](#one-map-to-ring-them-all)
 + [First circles](#first-circles)
@@ -14,6 +15,10 @@
 + [Tags](#tags)
 
 <!-- vim-markdown-toc -->
+
+# Dummy
+
+Avoid losing data with auto toc.
 
 # Prefix
 
