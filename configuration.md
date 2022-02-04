@@ -418,11 +418,15 @@ Default : 1
 
 # Messages
 
-Whether you accept multi-line messages or not :
+You can ask wheel to print one-line messages when possible :
 
 ```vim
 let g:wheel_config.display.message = 'one-line'
-" or
+```
+
+or to accept multi-line messages :
+
+```vim
 let g:wheel_config.display.message = 'multi-line'
 ```
 
