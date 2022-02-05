@@ -33,6 +33,7 @@
 	* [Layouts](#layouts)
 + [Level 10](#level-10)
 + [Level 20](#level-20)
++ [Define your own maps](#define-your-own-maps)
 + [Exhaustive list](#exhaustive-list)
 	* [In the menus](#in-the-menus)
 	* [Plugs](#plugs)
@@ -652,9 +653,6 @@ You can find an exhaustive list of these maps in :
 ```vim
 :help wheel-mappings-exhaustive-list
 ```
-
-It’s also available in the help section of the main or meta menu, as
-`available mappings (plugs)`.
 
 # Other ideas
 
