@@ -2,7 +2,6 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Dummy](#dummy)
 + [Introduction](#introduction)
 + [Help](#help)
 + [Expression](#expression)
@@ -79,10 +78,6 @@
 	* [Let it be](#let-it-be)
 
 <!-- vim-markdown-toc -->
-
-# Dummy
-
-Avoid losing data with auto toc.
 
 # Introduction
 

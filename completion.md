@@ -2,16 +2,11 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Dummy](#dummy)
 + [Introduction](#introduction)
 + [Patterns](#patterns)
 + [Example](#example)
 
 <!-- vim-markdown-toc -->
-
-# Dummy
-
-Avoid losing data with auto toc.
 
 # Introduction
 

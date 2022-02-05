@@ -2,7 +2,6 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Dummy](#dummy)
 + [Within the wheel](#within-the-wheel)
 + [Buffers](#buffers)
 	* [Fields](#fields)
@@ -62,10 +61,6 @@
 	* [Async mode](#async-mode)
 
 <!-- vim-markdown-toc -->
-
-# Dummy
-
-Avoid losing data with auto toc.
 
 # Within the wheel
 

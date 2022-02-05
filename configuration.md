@@ -2,7 +2,6 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Dummy](#dummy)
 + [Vim options](#vim-options)
 + [Dictionary](#dictionary)
 + [File](#file)
@@ -44,10 +43,6 @@
 + [Example](#example)
 
 <!-- vim-markdown-toc -->
-
-# Dummy
-
-Avoid losing data with auto toc.
 
 # Vim options
 

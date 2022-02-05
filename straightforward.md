@@ -2,7 +2,6 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Dummy](#dummy)
 + [Navigation](#navigation)
 	* [Next](#next)
 	* [Previous](#previous)
@@ -14,10 +13,6 @@
 	* [Sync up : update current location line & column](#sync-up--update-current-location-line--column)
 
 <!-- vim-markdown-toc -->
-
-# Dummy
-
-Avoid losing data with auto toc.
 
 # Navigation
 ## Next

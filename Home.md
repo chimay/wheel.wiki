@@ -2,6 +2,8 @@
 
 [[step-by-step]]
 
+[[workflow]]
+
 [[straightforward]]
 
 [[completion]]

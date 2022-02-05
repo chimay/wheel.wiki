@@ -2,7 +2,6 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Dummy](#dummy)
 + [Switch](#switch)
 	* [Switch element in the wheel](#switch-element-in-the-wheel)
 	* [Switch file](#switch-file)
@@ -27,10 +26,6 @@
 + [Yank ring](#yank-ring)
 
 <!-- vim-markdown-toc -->
-
-# Dummy
-
-Avoid losing data with auto toc.
 
 # Switch
 ## Switch element in the wheel

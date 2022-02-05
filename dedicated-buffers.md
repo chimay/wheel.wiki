@@ -2,7 +2,6 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Dummy](#dummy)
 + [Introduction](#introduction)
 	* [Action](#action)
 	* [Reload](#reload)
@@ -42,10 +41,6 @@
 	* [Folding](#folding)
 
 <!-- vim-markdown-toc -->
-
-# Dummy
-
-Avoid losing data with auto toc.
 
 # Introduction
 

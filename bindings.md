@@ -2,7 +2,6 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Dummy](#dummy)
 + [Levels](#levels)
 + [Prefix](#prefix)
 + [Mnemonic](#mnemonic)
@@ -40,10 +39,6 @@
 + [Other ideas](#other-ideas)
 
 <!-- vim-markdown-toc -->
-
-# Dummy
-
-Avoid losing data with auto toc.
 
 # Levels
 

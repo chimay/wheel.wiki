@@ -2,7 +2,6 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Dummy](#dummy)
 + [Auto group](#auto-group)
 + [Auto read](#auto-read)
 + [Auto write](#auto-write)
@@ -17,10 +16,6 @@
 + [Example](#example)
 
 <!-- vim-markdown-toc -->
-
-# Dummy
-
-Avoid losing data with auto toc.
 
 # Auto group
 

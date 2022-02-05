@@ -2,16 +2,11 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Dummy](#dummy)
 + [Plugin](#plugin)
 + [After](#after)
 + [Autoload](#autoload)
 
 <!-- vim-markdown-toc -->
-
-# Dummy
-
-Avoid losing data with auto toc.
 
 # Plugin
 

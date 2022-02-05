@@ -2,7 +2,6 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Dummy](#dummy)
 + [Display some locations in tabs](#display-some-locations-in-tabs)
 + [Display matching files in splits](#display-matching-files-in-splits)
 + [Search and replace in grep edit mode](#search-and-replace-in-grep-edit-mode)
@@ -13,10 +12,6 @@
 + [List all tags of a kind](#list-all-tags-of-a-kind)
 
 <!-- vim-markdown-toc -->
-
-# Dummy
-
-Avoid losing data with auto toc.
 
 # Display some locations in tabs
 
