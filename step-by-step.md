@@ -37,9 +37,6 @@ you can perform. Insert mode is used to filter the lines. Press enter
 in normal mode to trigger an action (if you know what you’re doing),
 or `q` to quit the menu.
 
-If you prefer the meta menu leading you to thematic sub-menus, you can
-launch it with `<M-w>=`.
-
 To learn more about menus, see the
 [dedicated buffers menus](dedicated-buffers#menu-buffers).
 
@@ -80,7 +77,8 @@ simply launch `<M-w><S-a>`, and answer `Books` to the prompt.
 ## Adding quicker
 
 If you want to edit a file and add it at the same time, you can use
-`<M-w>+f` ; a file completion is available at the prompt.
+`<M-w>+f` ; a file completion is available at the prompt. This map can
+also be used to edit a new file and add it to the wheel at once.
 
 If you want to add a buffer, you can use `<M-w>+b` ; a buffer completion
 is available.
@@ -113,13 +111,11 @@ map them to `<S-Home>` and `<S-End>`.
 
 ## Switching
 
-You can switch :
+You can also switch wheel element by name :
 
-- location with `<M-w><Enter>`
-- circle with `<M-w><C-Enter>`
-- torus with `<M-w><S-Enter>`
-- to any location in the wheel index with `<M-w>x`
-- to any circle in the wheel index with `<M-w><C-x>`
+- `<M-w><Enter>`   : switch location by name
+- `<M-w><C-Enter>` : switch circle by name
+- `<M-w><S-Enter>` : switch torus by name
 
 A completion is available, see [completion](completion).
 
@@ -166,18 +162,11 @@ probably prefer the alternate functions :
 | `<M-w><C-^>`   | alternate anywhere                            |
 | `<M-w><M-^>`   | alternate in the same circle                  |
 | `<M-w><M-C-^>` | alternate in in same torus but another circle |
-|                | alternate in the same torus                   |
-|                | alternate in another circle                   |
-|                | alternate in another torus                    |
 | `<M-w>^`       | alternate menu                                |
 
-You can also use the meta or main menu.
-
-I strongly suggest you map a convenient key, like `<C-^>`,
-to `<plug>(wheel-alternate-anywhere)`, it’s one of
-the most often used binding. Same thing with `<M-C-^>` and
-`<plug>(wheel-alternate-same-torus-other-circle)`.  These bindings are
-included in the [level 10 mappings](bindings#level-10).
+I strongly suggest you map a convenient key, like `<C-^>`, to
+alternate-anywhere, it's one of the most often used binding. Same
+thing with `<M-C-^>` and alternate-same-torus-other-circle.
 
 A common case is to alternate two files in the same circle, and two
 circles in the same torus. So, you have the square :
