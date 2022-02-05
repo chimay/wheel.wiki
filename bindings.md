@@ -647,7 +647,7 @@ command output collector though, you can't launch any map from there.
 
 ## Plugs
 
-You can find an exhaustive list of these maps in :
+You can find an exhaustive list of plugs maps in :
 
 ```vim
 :help wheel-mappings-exhaustive-list
