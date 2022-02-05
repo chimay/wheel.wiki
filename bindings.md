@@ -640,7 +640,7 @@ not work with `:nnoremap`.
 In the help submenu of the main or meta menu, you have access to :
 
 - the list of current wheel mappings
-- the list of available mappings
+- the list of available plugs mappings
 
 You can then browse the maps and plugs in a dedicated wheel buffer. It
 is only a command output collector though, you can't launch any map
