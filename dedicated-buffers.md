@@ -26,6 +26,9 @@
 	* [Pressed the wrong button ?](#pressed-the-wrong-button-)
 + [Buffer ring](#buffer-ring)
 + [Layer ring](#layer-ring)
++ [Folds](#folds)
+	* [Wheel tree](#wheel-tree)
+	* [Tabs & windows](#tabs--windows)
 + [Menu](#menu)
 	* [Action](#action-1)
 	* [Main menu](#main-menu)
@@ -33,7 +36,8 @@
 + [Context menus](#context-menus)
 	* [Navigation](#navigation)
 + [Navigation](#navigation-1)
-	* [Mappings](#mappings)
+	* [Writable dedicated buffers](#writable-dedicated-buffers)
+	* [Launching maps](#launching-maps)
 	* [Folding](#folding)
 
 <!-- vim-markdown-toc -->
@@ -318,6 +322,29 @@ So, there are two levels :
 
 A layer in a dedicated buffer is also called a leaf.
 
+# Folds
+
+Some dedicated buffers use folding to reflect the treeish structure of the
+represented objects.
+
+Filtering in these buffers will keep surrounding folds ; only non matching
+empty folds will be removed.
+
+## Wheel tree
+
+The index/tree buffer use folds to reflect the tree structure of the
+Wheel : toruses, circles and locations.
+
+Default map : `<M-w><M-x>`
+
+## Tabs & windows
+
+The tabwin/tree buffer use folds to reflect the tree structure of tabs
+and windows in (neo)vim.
+
+Default map : `<M-w><M-v>`
+
+
 # Menu
 
 ## Action
@@ -418,7 +445,28 @@ Same keys as above, but leave the navigation buffer opened :
 The navigation buffers also have context menus support.
 See the [context menus](#context-menus).
 
-## Mappings
+## Writable dedicated buffers
+
+When a writable dedicated buffer has navigation abilities, local maps
+are adapted :
+
+- `<Enter>` : open element in current window
+- `<M-t>`   : open element in a new tab
+- `<M-h>`   : open element in a new split
+- `<M-v>`   : open element in a new vsplit
+- `<M-S-h>` : open element in a new split with golden ratio
+- `<M-S-v>` : open element in a new vsplit with golden ratio
+
+Same keys as above, but leave the navigation buffer opened :
+
+- `g<Enter>` : same as `<Enter>`
+- `g<M-t>`   : same as `<M-t>`
+- `g<M-h>`   : same as `<M-h>`
+- `g<M-v>`   : same as `<M-v>`
+- `g<M-S-h>` : same as `<M-S-h>`
+- `g<M-S-v>` : same as `<M-S-v>`
+
+## Launching maps
 
 The default mappings launching navigation buffers are :
 
