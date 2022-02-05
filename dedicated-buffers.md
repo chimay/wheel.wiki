@@ -18,6 +18,10 @@
 + [Input history](#input-history)
 + [Preview](#preview)
 	* [Follow mode](#follow-mode)
++ [Folds](#folds)
+	* [Main menu](#main-menu)
+	* [Wheel tree](#wheel-tree)
+	* [Tabs & windows](#tabs--windows)
 + [Non writable](#non-writable)
 + [Writable](#writable)
 	* [Prompt](#prompt)
@@ -26,10 +30,6 @@
 	* [Pressed the wrong button ?](#pressed-the-wrong-button-)
 + [Buffer ring](#buffer-ring)
 + [Layer ring](#layer-ring)
-+ [Folds](#folds)
-	* [Main menu](#main-menu)
-	* [Wheel tree](#wheel-tree)
-	* [Tabs & windows](#tabs--windows)
 + [Menu](#menu)
 	* [Action](#action-1)
 	* [Main menu](#main-menu-1)
@@ -208,6 +208,35 @@ each time you press `j` or `k`.
 It's a toggle key : press `f` again and the follow mode is disabled. You
 should go back automatically to the original buffer.
 
+# Folds
+
+Some dedicated buffers use folding to reflect the treeish structure of the
+represented objects.
+
+Filtering in these buffers will keep surrounding folds ; only non matching
+empty folds will be removed.
+
+## Main menu
+
+In the main menu, each fold contains a category of actions.
+
+Default map : `<M-w>m`
+
+## Wheel tree
+
+The index/tree buffer use folds to reflect the tree structure of the
+Wheel : toruses, circles and locations.
+
+Default map : `<M-w><M-x>`
+
+## Tabs & windows
+
+The tabwin/tree buffer use folds to reflect the tree structure of tabs
+and windows in (neo)vim.
+
+Default map : `<M-w><M-v>`
+
+
 # Non writable
 
 Some dedicated buffers are not intended to be edited, except on the filter
@@ -322,35 +351,6 @@ So, there are two levels :
 - a layer ring in each dedicated buffer
 
 A layer in a dedicated buffer is also called a leaf.
-
-# Folds
-
-Some dedicated buffers use folding to reflect the treeish structure of the
-represented objects.
-
-Filtering in these buffers will keep surrounding folds ; only non matching
-empty folds will be removed.
-
-## Main menu
-
-In the main menu, each fold contains a category of actions.
-
-Default map : `<M-w>m`
-
-## Wheel tree
-
-The index/tree buffer use folds to reflect the tree structure of the
-Wheel : toruses, circles and locations.
-
-Default map : `<M-w><M-x>`
-
-## Tabs & windows
-
-The tabwin/tree buffer use folds to reflect the tree structure of tabs
-and windows in (neo)vim.
-
-Default map : `<M-w><M-v>`
-
 
 # Menu
 
