@@ -655,8 +655,8 @@ You can find an exhaustive list of plugs maps in :
 
 # Other ideas
 
-Some maps that you may find useful if the `<D-*>` bindings work in your
-setup :
+Some maps that you may find useful if the super key `<D-*>` bindings
+work in your setup :
 
 ~~~vim
 " index of locations in torus > circle > location format
