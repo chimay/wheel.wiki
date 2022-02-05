@@ -12,8 +12,14 @@
 Wheel offers a threefold approach :
 
 - straightforward functions : for action that does not require any user input
-- prompting functions : require user input at prompt, advanced completion is available
+- prompting functions : require user input at prompt
+    + advanced completion is available
 - dedicated buffers : for more advanced operations
+    + full power of (neo)vim buffer
+    + filter
+    + selection
+    + context menus
+    + edit mode
 
 # Mappings
 
