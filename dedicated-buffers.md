@@ -287,6 +287,13 @@ Wheel manages a dedicated buffers ring. You can :
 - remove the current dedicated buffer with `<M-w><Backspace>`
   + it is removed from the stack and wiped from vim buffers
 
+When switching, you can complete by dedicated buffer labels & types, wich
+will lead you to the buffer you want. Example of completion candidates :
+
+0 | index/tree
+1 | history
+2 | yank/plain
+
 A wheel dedicated buffer is also called a mandala.
 
 # Layer ring

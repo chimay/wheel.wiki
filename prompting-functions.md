@@ -96,17 +96,6 @@ You must be in a dedicated buffer to launch it. The local mapping is
 
 See also [layer ring](dedicated-buffers#layer-ring).
 
-You can complete by layer types, wich will lead you to
-the layer you want.
-
-Example of layer type :
-
-- history
-- tree
-- buffers
-- yank/plain
-- ...
-
 # Add
 ## Add a new torus
 
