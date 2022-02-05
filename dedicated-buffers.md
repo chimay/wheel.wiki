@@ -335,6 +335,8 @@ empty folds will be removed.
 
 In the main menu, each fold contains a category of actions.
 
+Default map : `<M-w>m`
+
 ## Wheel tree
 
 The index/tree buffer use folds to reflect the tree structure of the
