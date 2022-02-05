@@ -27,11 +27,12 @@
 + [Buffer ring](#buffer-ring)
 + [Layer ring](#layer-ring)
 + [Folds](#folds)
+	* [Main menu](#main-menu)
 	* [Wheel tree](#wheel-tree)
 	* [Tabs & windows](#tabs--windows)
 + [Menu](#menu)
 	* [Action](#action-1)
-	* [Main menu](#main-menu)
+	* [Main menu](#main-menu-1)
 	* [Meta menu](#meta-menu)
 + [Context menus](#context-menus)
 	* [Navigation](#navigation)
@@ -329,6 +330,10 @@ represented objects.
 
 Filtering in these buffers will keep surrounding folds ; only non matching
 empty folds will be removed.
+
+## Main menu
+
+In the main menu, each fold contains a category of actions.
 
 ## Wheel tree
 
