@@ -299,7 +299,7 @@ as a kind of dedicated buffer history. You can :
 
 - go back to the previous layer (and associated wheel function) by pressing `H`
 - go forward to the next layer by pressing `L`
-- switch to another layer with `<M-l>`, completion is available
+- switch to another layer with `<M-Down>`, completion is available
 - destroy current layer and go back to the previous one by pressing `<backspace>`
 
 The maximum size of the layer ring is determined by `g:wheel_config.maxim.layers`
