@@ -324,9 +324,10 @@ Wheel manages a dedicated buffers ring. You can :
 When switching, you can complete by dedicated buffer labels & types, wich
 will lead you to the buffer you want. Example of completion candidates :
 
-0 | index/tree
-1 | history
-2 | yank/plain
+0    | index/tree
+1    | history
+yank | yank/plain
+menu | menu/main
 
 A wheel dedicated buffer is also called a mandala.
 
@@ -342,6 +343,10 @@ as a kind of dedicated buffer history. You can :
 - go back to the previous layer by pressing `<M-k>`, or `<M-Up>`
 - switch to another layer with `<M-l>` or `<C-Down>`, completion is available
 - destroy current layer and go back to the previous one by pressing `<Backspace>`
+
+0 | index/tree
+1 | history
+2 | yank/plain
 
 The maximum size of the layer ring is determined by `g:wheel_config.maxim.layers`
 
