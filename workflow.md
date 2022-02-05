@@ -17,3 +17,24 @@ Wheel offers a threefold approach :
 
 # Mappings
 
+To avoid conflict with your personal bindings, wheel mappings until
+level 2 included are all using a generic prefix.
+
+This is useful, but can quickly become tedious for often used
+functions. In that case, prefix-less shortcuts are welcome.
+
+All of these shortcuts are inside level 10. There is a lot of them,
+so they would most likely interfere with your config. However, they
+can be used to choose functions you're interested in, or as a source
+of inspiration.
+
+So, two solutions :
+
+- you're happy with all these shortcuts, and set `g:wheel_config.mappings` to 10
+- you set `g:wheel_config.mappings` to 2 or less, and cherrypick in level 10
+
+If you wonder how to define your own quick maps, see
+`wheel-mappings-define-your-own-maps` in vim help.
+
+If you're looking for a specific Wheel function, see
+`wheel-mappings-exhaustive-list` in vim help.
