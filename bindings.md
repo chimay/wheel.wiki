@@ -621,6 +621,18 @@ For debugging only.
 | --------- | ------------------- | ------------------------------------ |
 | `Z`       | `<M-w>Z`            | Reset wheel variables to empty wheel |
 
+# Define your own maps
+
+The recommended approach is to use plug maps. Example :
+
+```vim
+nmap <silent> <M-m> <Plug>(wheel-menu-main)
+```
+
+Plug maps are middle men between wheel autoload functions and user
+mappings, so you have to use recursive maps. The above example would
+not work with `:nnoremap`.
+
 # Exhaustive list
 ## In the menus
 
@@ -634,15 +646,6 @@ is only a command output collector though, you can't launch any map
 from there.
 
 ## Plugs
-
-Plug maps are middle men between wheel autoload functions and user
-mappings. Example of key binding using a plug map :
-
-~~~vim
-nmap <M-m> <Plug>(wheel-menu-main)
-~~~
-
-Do not use `:nnoremap`, it would not work.
 
 You can find an exhaustive list of these maps in :
 
