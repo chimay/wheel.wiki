@@ -91,7 +91,8 @@ Example of pseudo-filenames :
 
 ## Switch layer in ring
 
-You must be in a dedicated buffer to launch it. The local mapping is `<M-Down>`.
+You must be in a dedicated buffer to launch it. The local mapping is
+`<M-l>`, or `<C-Down>`.
 
 See also [layer ring](dedicated-buffers#layer-ring).
 
