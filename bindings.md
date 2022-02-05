@@ -506,10 +506,8 @@ adapt them to your taste and add them to your init file.
 | `<M-Backspace>`   | Delete current dedicated buffer               |
 | `<M-Left>`        | Cycle dedicated buffers, leftward             |
 | `<M-Right>`       | Cycle dedicated buffers, rightward            |
-| `<M-Up>`          | Switch dedicated buffer                       |
+| `<C-Up>`          | Switch dedicated buffer                       |
 | `<M-z>`           | Zoom : one tab, one window                    |
-| `<C-Up>`          | Rotate windows counter clockwise              |
-| `<C-Down>`        | Rotate windows clockwise                      |
 
 Below is the default level 10. To customize it, first set your
 mapping level to less than 10, then copy and adapt the following lines :
@@ -615,11 +613,9 @@ exe nmap '<m-tab>        <plug>(wheel-mandala-add)'
 exe nmap '<m-backspace>  <plug>(wheel-mandala-delete)'
 exe nmap '<m-left>       <plug>(wheel-mandala-backward)'
 exe nmap '<m-right>      <plug>(wheel-mandala-forward)'
-exe nmap '<m-up>         <plug>(wheel-mandala-switch)'
+exe nmap '<c-up>         <plug>(wheel-mandala-switch)'
 " ---- layouts
 exe nmap '<m-z>          <plug>(wheel-zoom)'
-exe nmap '<c-up>         <plug>(wheel-rotate-counter-clockwise)'
-exe nmap '<c-down>       <plug>(wheel-rotate-clockwise)'
 ~~~
 
 # Level 20
