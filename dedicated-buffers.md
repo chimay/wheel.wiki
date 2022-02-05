@@ -309,8 +309,8 @@ Each time you launch a wheel function involving a dedicated buffer, a new
 associated layer is added to a stack local to the buffer. You can see it
 as a kind of dedicated buffer history. You can :
 
-- go back to the previous layer by pressing `H`, or `<M-Up>`
-- go forward to the next layer by pressing `L`, or `<M-Down>`
+- go forward to the next layer by pressing `<M-j>`, or `<M-Down>`
+- go back to the previous layer by pressing `<M-k>`, or `<M-Up>`
 - switch to another layer with `<M-l>` or `<C-Down>`, completion is available
 - destroy current layer and go back to the previous one by pressing `<Backspace>`
 
