@@ -1077,9 +1077,9 @@ fun! Fundict (arg) dict
 endfun
 " associate it with a dict
 let dict = {'name' : 'John'}
-let dict.fn = function('Fundict')
+let dict.fun = function('Fundict')
 " call it
-call dict.fn('Doe')
+call dict.fun('Doe')
 " function ref
 let F = function('Fundict', dict)
 call F('Smith')
