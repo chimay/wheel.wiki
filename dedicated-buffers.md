@@ -11,6 +11,7 @@
 + [Selection](#selection)
 + [Filtering](#filtering)
 	* [Going to filter line](#going-to-filter-line)
+	* [Reset filter](#reset-filter)
 	* [Update candidates](#update-candidates)
 	* [Patterns](#patterns)
 	* [Special keywords](#special-keywords)
@@ -127,6 +128,11 @@ enter on the input (first) line.
   + same thing with `<M-i>` and `<Ins>`
 - pressing `cc` moves the cursor to the first line,
   starts insert mode and clear the line content, except the prompt
+
+## Reset filter
+
+Pressing `dd` clear the filter line, except the prompt, and show all
+unfiltered lines.
 
 ## Update candidates
 
