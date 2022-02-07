@@ -23,6 +23,7 @@
 	* [Tabs & windows](#tabs--windows)
 + [Non writable](#non-writable)
 + [Writable](#writable)
+	* [Confirmation before writing](#confirmation-before-writing)
 	* [Prompt](#prompt)
 	* [Filter](#filter)
 	* [Range](#range)
@@ -252,6 +253,16 @@ the buffer lines.
 
 For instance, saving a rename/location buffer will rename the involved
 locations in the wheel.
+
+## Confirmation before writing
+
+A confirmation is asked if you use `:w`, but not if you use the bang
+version `:w!`.
+
+There are also the local maps :
+
+- `<leader>w`, equivalent to `:w`
+- `<leader>W`, equivalent to `:w!`
 
 ## Prompt
 
