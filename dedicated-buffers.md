@@ -285,9 +285,9 @@ On most writable buffers, a filter line is available. In that case,
 some adjustement are made to the local maps, so that you can edit the
 buffer with the usual vim keys.
 
-Some keys are not mapped :
+To access the filter line, press `<M-i>` or `<Ins>` instead of `i` and `a`.
 
-- `i` and `a` are not mapped in normal mode : press `<M-i>` or `<Ins>` instead
+The key `dd` is not mapped.
 
 Some keys have a distinct meaning if the cursor is on the first line or in
 another one.
