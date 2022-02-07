@@ -264,7 +264,7 @@ There are also the local maps :
 - `<leader>w`, equivalent to `:w`
 - `<leader>W`, equivalent to `:w!`
 
-Be careful with |:wa!| though, for it would save without warning any
+Be careful with `:wa!` though, for it would save without warning any
 modified writable mandala.
 
 ## Prompt
