@@ -117,9 +117,8 @@ You can open all selected files in tabs, splits or vertical splits.
 # Filtering
 
 In most dedicated buffers, the first line is left almost empty, with
-just a prompt : it is used as an input line to filter the buffer. You
-can go to insert mode and filter the elements with each pattern you
-enter on the input (first) line.
+just a prompt. In insert mode, it is used as an input line to filter
+all the other lines with each pattern you enter.
 
 ## Going to filter line
 
