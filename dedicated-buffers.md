@@ -259,7 +259,7 @@ locations in the wheel.
 A confirmation is asked if you use `:write`, but not if you use the bang
 version `:write!`.
 
-There are also the local maps :
+These buffer local maps are also defined :
 
 - `<leader>w`, equivalent to `:write`
 - `<leader>W`, equivalent to `:write!`
