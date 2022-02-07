@@ -289,6 +289,8 @@ Some keys are not mapped :
 
 - `i` and `a` are not mapped in normal mode : press `<M-i>` or `<Ins>` instead
 
+The key `dd` deletes the current lines, it doesn't reset the filter.
+
 Some keys have a distinct meaning if the cursor is on the first line or in
 another one.
 
