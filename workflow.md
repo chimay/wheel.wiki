@@ -11,10 +11,11 @@
 
 Wheel offers a threefold approach :
 
-- straightforward functions : for action that does not require any user input
-- prompting functions : require user input at prompt
+- [straightforward functions](straightforward) : for action that
+  does not require any user input
+- [prompting functions](prompting-functions) : require user input at prompt
     + advanced completion is available
-- dedicated buffers : for more advanced operations
+- [dedicated buffers](dedicated-buffers) : for more advanced operations
     + full power of (neo)vim buffer
     + filter
     + selection
@@ -40,7 +41,7 @@ So, two solutions :
 - you set `g:wheel_config.mappings` to 2 or less, and cherrypick in level 10
 
 If you wonder how to define your own quick maps, see
-`wheel-mappings-define-your-own-maps` in vim help.
+[define your own maps](bindings#define-your-own-maps).
 
-If you're looking for a specific Wheel function, see
-`wheel-mappings-exhaustive-list` in vim help.
+If you're looking for a specific Wheel function, see the
+[plugs exhaustive list](bindings#exhaustive-list).
