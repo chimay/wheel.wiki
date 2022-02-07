@@ -136,7 +136,7 @@ and show all unfiltered lines.
 
 ## Update candidates
 
-Typing :
+In insert mode, typing :
 
 - `<Space>`
 - `<C-w>`
