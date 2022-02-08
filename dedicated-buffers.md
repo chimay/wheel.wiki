@@ -29,7 +29,7 @@
 	* [Filter](#filter)
 	* [Range](#range)
 	* [Pressed the wrong button ?](#pressed-the-wrong-button-)
-+ [Buffer ring](#buffer-ring)
++ [Dedicated buffers ring](#dedicated-buffers-ring)
 + [Layer ring](#layer-ring)
 + [Menu](#menu)
 	* [Action](#action-1)
@@ -325,7 +325,7 @@ Anyway, it's always a good thing to do a backup :
 - of the wheel, with `<M-w>w`
 - of your files, or even better, to work within a VCS repository, like git
 
-# Buffer ring
+# Dedicated buffers ring
 
 Wheel manages a dedicated buffers ring. You can :
 
