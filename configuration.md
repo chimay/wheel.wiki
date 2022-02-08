@@ -314,11 +314,23 @@ Default : 500
 
 Maximum number of elements in the yank ring :
 
+Default : 500
+
+Maximum number of elements in the yank ring for default (unnamed) register :
+
 ~~~vim
-let g:wheel_config.maxim.yanks = 500
+let g:wheel_config.maxim.default_yanks = 700
 ~~~
 
 Default : 500
+
+Maximum number of elements in the yank ring for other registers :
+
+~~~vim
+let g:wheel_config.maxim.other_yanks = 100
+~~~
+
+Default : 50
 
 # Max size of a yank in yank ring
 

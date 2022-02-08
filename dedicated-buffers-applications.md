@@ -52,6 +52,7 @@
 	* [Fields](#fields-12)
 	* [Substitution](#substitution-1)
 + [Yank](#yank)
+	* [Switching register](#switching-register)
 	* [List mode](#list-mode)
 	* [Plain mode](#plain-mode)
 + [Undo list](#undo-list)
@@ -536,6 +537,14 @@ The available local maps are :
  - `P` : paste a yank linewise before cursor, leave yank ring opened
  - `gp` : paste a yank characterwise after cursor, leave yank ring opened
  - `gP` : paste a yank characterwise before cursor, leave yank ring opened
+ - `s` : switch register
+
+## Switching register
+
+A yank dedicated buffer starts with the default, unnamed register.
+
+When you switch, the buffer content is replaced by the yank ring of the
+new register.
 
 ## List mode
 
