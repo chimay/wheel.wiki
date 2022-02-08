@@ -334,6 +334,7 @@ Wheel manages a dedicated buffers ring. You can :
 - cycle the dedicated buffers with `<M-w><home>` (left) or `<M-w><end>` (right)
     + reopens the current dedicated buffer in a new window if it is closed
 - change the buffer label with `<M-n>`
+  + displayed in dedicated buffer statusline, or in the echo area
   + defaults to a unique buffer id
 - remove the current dedicated buffer with `<M-w><Backspace>`
   + it is removed from the stack and wiped from vim buffers
