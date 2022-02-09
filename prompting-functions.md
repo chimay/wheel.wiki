@@ -186,10 +186,11 @@ files first, or even better, to work within a VCS repository, like git.
 
 # Yank ring
 
-- `<M-w>y` : paste from yank ring linewise, after the sursor
-- `<M-w>p` : paste from yank ring charwise, after the sursor
-- `<M-w>Y` : paste from yank ring linewise, before the sursor
-- `<M-w>P` : paste from yank ring charwise, before the sursor
+- `<M-w>y`     : paste from yank ring linewise, after the sursor
+- `<M-w>p`     : paste from yank ring charwise, after the sursor
+- `<M-w>Y`     : paste from yank ring linewise, before the sursor
+- `<M-w>P`     : paste from yank ring charwise, before the sursor
+- `<M-w><C-y>` : switch register to use in yank prompts (default : unnamed)
 
 Linewise means that the paste is inserted after the current line.
 

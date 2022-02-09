@@ -541,12 +541,12 @@ The available local maps are :
 
 ## Switching register
 
-A yank dedicated buffer starts with the default, unnamed register.
+A yank dedicated buffer starts with the unnamed register.
 
 If you press `s`, a prompt asks you to which register you want to switch.
 Completion is available with the register full names as candidates :
 
-default    : "
+unnamed    : "
 clipboard  : +
 primary    : *
 small      : -
