@@ -492,6 +492,9 @@ Third, if the replacing word is already present in the buffer, it will
 ask you confirmation before running the substitution. That way, you can
 avoid confusion in variable names, for instance.
 
+Only visible lines are affected for this function : it's just a wrapper
+for `:substitute`
+
 # Narrow all circle files
 
 This function narrow the lines of all circle files. In the dedicated
