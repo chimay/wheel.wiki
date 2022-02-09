@@ -289,6 +289,8 @@ To access the filter line, press `<M-i>` or `<Ins>` instead of `i` and `a`.
 
 The key `dd` is not mapped.
 
+The input history is available only with `<M-p>`/`<M-n>` and `<M-r>`/`<M-s>`.
+
 Some keys have a distinct meaning if the cursor is on the first line or in
 another one.
 
