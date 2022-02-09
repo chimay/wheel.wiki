@@ -330,7 +330,7 @@ Dedicated buffers :
 
 | Prefix + | With default prefix | Action                                           |
 | -------- | ------------------- | ------------------------------------------------ |
-| <C-y>    | <M-w><C-y>          | Switch default register to use in yank functions |
+| `<C-y>`  | `<M-w><C-y>`        | Switch default register to use in yank functions |
 | `y`      | `<M-w>y`            | Yank ring prompt, linewise after                 |
 | `p`      | `<M-w>p`            | Yank ring prompt, charwise after                 |
 | `Y`      | `<M-w>Y`            | Yank ring prompt, linewise before                |
