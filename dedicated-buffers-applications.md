@@ -541,7 +541,10 @@ The available local maps are :
 
 ## Switching register
 
-A yank dedicated buffer starts with the unnamed register.
+A yank dedicated buffer starts with the yank ring of the wheel default
+register.
+
+A yank dedicated buffer starts with the default register.
 
 If you press `s`, a prompt asks you to which register you want to switch.
 Completion is available with the register full names as candidates :
@@ -558,6 +561,9 @@ file       : %
 alternate  : #
 
 The buffer content is then replaced by the yank ring of the new register.
+
+If you press `<M-w><C-y>`, a prompt will ask you for a new starting
+default register. Register completion is available.
 
 ## List mode
 
