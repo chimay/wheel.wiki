@@ -25,3 +25,5 @@
 [[files]]
 
 [[vim-script]]
+
+[[release-notes]]
