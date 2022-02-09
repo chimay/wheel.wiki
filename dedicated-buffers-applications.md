@@ -563,7 +563,8 @@ alternate  : #
 The buffer content is then replaced by the yank ring of the new register.
 
 If you press `<M-w><C-y>`, a prompt will ask you for a new starting
-default register. Register completion is available.
+default register. Register completion is there to help you. This map is
+also available in any regular buffer.
 
 ## List mode
 
