@@ -127,7 +127,7 @@ used to find files will be : >
 **/*word-1*word-2*
 ```
 
-The default mapping is `<M-w>f`.
+The default mapping is `<M-w><M-f>`.
 
 # Async find
 

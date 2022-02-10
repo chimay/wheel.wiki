@@ -260,11 +260,12 @@ Dedicated buffers :
 
 | Prefix + | With default prefix | Action                                      |
 | -------- | ------------------- | ------------------------------------------- |
-| `l`      | `<M-w>l`            | Search files with locate                    |
-| `f`      | `<M-w>f`            | Find files in current directory using glob  |
+| `b`      | `<M-w>b`            | Buffers (opened files)                      |
+| `f`      | `<M-w>f`            | Find file in current directory tree, prompt |
+| `<M-f>`  | `<M-w><M-f>`        | Find file, dedicated buffer                 |
 | `&f`     | `<M-w>&f`           | Search files with find in async mode        |
 | `u`      | `<M-w><M-u>`        | Most recently used files not found in wheel |
-| `b`      | `<M-w>b`            | Buffers (opened files)                      |
+| `l`      | `<M-w>l`            | Search files with locate                    |
 
 ## Search inside files
 
@@ -416,7 +417,7 @@ with `<M-w>z`.
 | `z<C-l>`  | `<M-w>z<C-l>`       | Circles in main left layout           |
 | `zL`      | `<M-w>zL`           | Toruses in main left layout           |
 | `zg`      | `<M-w>zg`           | Locations in grid layout              |
-| `z<C-g>`  | `<M-w>z<C-g>        | Circles in grid layout                |
+| `z<C-g>`  | `<M-w>z<C-g>`       | Circles in grid layout                |
 | `zG`      | `<M-w>zG`           | Toruses in grid layout                |
 | `z&`      | `<M-w>z&`           | Circles in tabs, locations in windows |
 | `z<M-&>`  | `<M-w>z<M-&>`       | Toruses in tabs, circles in windows   |
@@ -470,7 +471,7 @@ adapt them to your taste and add them to your init file.
 | `<M-v>`           | Go to tab & window, prompt mode               |
 | `<M-C-v>`         | Tabs & windows in tree mode, dedicated buffer |
 | `<M-S-v>`         | Tabs & windows, dedicated buffer              |
-| `<M-singlequote>` | Markers, prompting function                   |
+| `<M-'>`           | Markers, prompting function                   |
 | `<M-k>`           | Markers, prompting function                   |
 | `<M-j>`           | Jumps, prompting function                     |
 | `<M-,>`           | Changes, prompting function                   |
@@ -486,10 +487,11 @@ adapt them to your taste and add them to your init file.
 | `<M-C-g>`         | Grep in edit mode                             |
 | `<M-n>`           | Narrow current file                           |
 | `<M-C-n>`         | Narrow all circle files                       |
-| `<M-l>`           | Locate                                        |
-| `<M-f>`           | Find                                          |
-| `<M-C-f>`         | Async find                                    |
+| `<M-f>`           | Find, prompting function                      |
+| `<M-C-f>`         | Find, dedicated buffer                        |
+| `<M-C-&>`         | Async find                                    |
 | `<M-u>`           | Most Recently Used files not found in wheel   |
+| `<M-l>`           | Locate                                        |
 | `<M-o>`           | Occur in current file, prompting function     |
 | `<M-C-o>`         | Occur in current file, dedicated buffer       |
 | `<M-g>`           | Grep in current circle files                  |
@@ -585,11 +587,12 @@ exe vmap '<m-n>          <plug>(wheel-dedibuf-narrow)'
 exe nmap '<m-c-n>        <plug>(wheel-dedibuf-narrow-circle)'
 " ---- search
 " -- files
-exe nmap '<m-l>          <plug>(wheel-dedibuf-locate)'
-exe nmap '<m-f>          <plug>(wheel-dedibuf-find)'
-exe nmap '<m-c-f>        <plug>(wheel-dedibuf-async-find)'
+exe nmap '<m-f>          <plug>(wheel-prompt-find)'
+exe nmap '<m-c-f>        <plug>(wheel-dedibuf-find)'
+exe nmap '<m-c-&>        <plug>(wheel-dedibuf-async-find)'
 exe nmap '<m-u>          <plug>(wheel-prompt-mru)'
 exe nmap '<m-c-u>        <plug>(wheel-dedibuf-mru)'
+exe nmap '<m-l>          <plug>(wheel-dedibuf-locate)'
 " -- inside files
 exe nmap '<m-o>          <plug>(wheel-prompt-occur)'
 exe nmap '<m-c-o>        <plug>(wheel-dedibuf-occur)'
