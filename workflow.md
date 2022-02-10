@@ -4,6 +4,7 @@
 
 + [Threefold approach](#threefold-approach)
 + [Mappings](#mappings)
++ [Auto read & write](#auto-read--write)
 
 <!-- vim-markdown-toc -->
 
@@ -57,3 +58,21 @@ If you wonder how to define your own maps, see
 
 If you're looking for a specific Wheel function, see the
 [plugs exhaustive list](bindings#exhaustive-list).
+
+# Auto read & write
+
+You probably want to make your files groups persistent. For that, you
+need to enable auto read & write :
+
+```vim
+let g:wheel_config.autoread = 1
+let g:wheel_config.autowrite = 1
+augroup wheel
+	autocmd!
+	autocmd VimEnter * call wheel#void#init()
+	autocmd VimLeave * call wheel#void#exit()
+augroup END
+```
+
+Don't worry about the size : I have 450+ files in my groups, and it is
+still fluid, thanks to on-demand file loading.
