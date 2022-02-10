@@ -38,6 +38,9 @@ let g:wheel_config.prefix = '<D-w>'
 
 " great if you don't use space as map leader
 let g:wheel_config.prefix = '<Space>'
+
+ " if you don't use backslash as map leader
+ let g:wheel_config.prefix = '\'
 ```
 
 This is fine, but can quickly become tedious for often used functions. In
