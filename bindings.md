@@ -113,8 +113,8 @@ trigger all sort of actions on the Wheel. See the
 
 | Prefix + | With default prefix | Action                       |
 | -------- | ------------------- | ---------------------------- |
-| `$`      | `<M-w>$`            | Sync down, jump to location  |
 | `<M-$>`  | `<M-w><M-$>`        | Sync up, follow current file |
+| `$`      | `<M-w>$`            | Sync down, jump to location  |
 
 ## Read / Write file
 
@@ -448,8 +448,8 @@ adapt them to your taste and add them to your init file.
 | `<M-=>`           | Meta menu                                     |
 | `<M-m>`           | Main menu                                     |
 | `<M-i>`           | Wheel dashboard : torus > circle > location   |
-| `<C-$>`           | Sync down : jump to current location          |
 | `<M-$>`           | Sync up : find closest wheel location         |
+| `<C-$>`           | Sync down : jump to current location          |
 | `<M-PageUp>`      | Go to previous location                       |
 | `<M-PageDown>`    | Go to next location                           |
 | `<C-PageUp>`      | Go to previous circle                         |
@@ -530,8 +530,8 @@ exe nmap '<m-m>          <plug>(wheel-menu-main)'
 exe nmap '<m-=>          <plug>(wheel-menu-meta)'
 " Sync
 exe nmap '<m-i>          <plug>(wheel-dashboard)'
-exe nmap '<c-$>          <plug>(wheel-sync-down)'
 exe nmap '<m-$>          <plug>(wheel-sync-up)'
+exe nmap '<c-$>          <plug>(wheel-sync-down)'
 " ---- navigate in the wheel
 " --  next / previous
 exe nmap '<m-pageup>   <plug>(wheel-previous-location)'
