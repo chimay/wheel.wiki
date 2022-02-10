@@ -15,15 +15,15 @@
 	* [Add](#add)
 + [Level 1](#level-1)
 	* [Switch](#switch)
+	* [Reorder](#reorder)
 	* [Rename](#rename)
 	* [Delete](#delete)
 	* [Copy & Move](#copy--move)
-	* [Reorder](#reorder)
 + [Level 2](#level-2)
-	* [Search for files](#search-for-files)
-	* [Search inside files](#search-inside-files)
 	* [Buffers](#buffers)
 	* [Tabs & windows](#tabs--windows)
+	* [Search for files](#search-for-files)
+	* [Search inside files](#search-inside-files)
 	* [(Neo)vim lists](#neovim-lists)
 	* [Yank ring](#yank-ring)
 	* [Reorganizing buffers](#reorganizing-buffers)
@@ -190,6 +190,14 @@ Dedicated buffers :
 | `<M-h>`     | `<M-w><M-h>`        | Go to location in history                |
 | `<M-e>`     | `<M-w><M-e>`        | Go to location in frecency               |
 
+## Reorder
+
+| Prefix +   | With default prefix   | Action                                   |
+| ---------- | --------------------- | ---------------------------------------- |
+| `@o`       | `<M-w>@o`             | Reorder locations in current circle      |
+| `@<C-o>`   | `<M-w>@<C-o>`         | Reorder circles in current torus         |
+| `@O`       | `<M-w>@O`             | Reorder toruses in wheel                 |
+
 ## Rename
 
 Prompting functions :
@@ -247,20 +255,43 @@ Dedicated buffers :
 | `@C`       | `<M-w>@C`             | Copy or move toruses in wheel            |
 
 
-## Reorder
-
-| Prefix +   | With default prefix   | Action                                   |
-| ---------- | --------------------- | ---------------------------------------- |
-| `@o`       | `<M-w>@o`             | Reorder locations in current circle      |
-| `@<C-o>`   | `<M-w>@<C-o>`         | Reorder circles in current torus         |
-| `@O`       | `<M-w>@O`             | Reorder toruses in wheel                 |
-
 # Level 2
+## Buffers
+
+Prompting functions :
+
+| Prefix + | With default prefix | Action                               |
+| -------- | ------------------- | ------------------------------------ |
+| `b`      | `<M-w>b`            | Buffers (opened files)               |
+
+Dedicated buffers :
+
+| Prefix + | With default prefix | Action                               |
+| -------- | ------------------- | ------------------------------------ |
+| `<M-b>`  | `<M-w><M-b>`        | Buffers                              |
+| `<C-b>`  | `<M-w><C-b>`        | All buffers, including unlisted ones |
+
+## Tabs & windows
+
+Visible buffers displayed in tabs & windows.
+
+Prompting functions :
+
+| Prefix + | With default prefix | Action                     |
+| -------- | ------------------- | -------------------------- |
+| `v`      | `<M-w>v`            | Switch to visible buffer   |
+
+Dedicated buffers :
+
+| Prefix + | With default prefix | Action                            |
+| -------- | ------------------- | --------------------------------- |
+| `<M-v>`  | `<M-w><M-v>`        | Tree view of tabs & windows       |
+| `<C-v>`  | `<M-w><C-v>`        | Visible buffers in tabs & windows |
+
 ## Search for files
 
 | Prefix + | With default prefix | Action                                      |
 | -------- | ------------------- | ------------------------------------------- |
-| `b`      | `<M-w>b`            | Buffers (opened files)                      |
 | `f`      | `<M-w>f`            | Find file in current directory tree, prompt |
 | `<M-f>`  | `<M-w><M-f>`        | Find file, dedicated buffer                 |
 | `&f`     | `<M-w>&f`           | Search files with find in async mode        |
@@ -282,30 +313,6 @@ Dedicated buffer :
 | `<M-o>`  | `<M-w><M-o>`        | Occur : search lines in current file  |
 | `g`      | `<M-w>g`            | Search in circle files with grep      |
 | `<C-o>`  | `<M-w><C-o>`        | Outline : folds, markdown, org mode   |
-
-## Buffers
-
-| Prefix + | With default prefix | Action                               |
-| -------- | ------------------- | ------------------------------------ |
-| `b`      | `<M-w>b`            | Buffers                              |
-| `<C-b>`  | `<M-w><C-b>`        | All buffers, including unlisted ones |
-
-## Tabs & windows
-
-Visible buffers displayed in tabs & windows.
-
-Prompting functions :
-
-| Prefix + | With default prefix | Action                     |
-| -------- | ------------------- | -------------------------- |
-| `v`      | `<M-w>v`            | Switch to visible buffer   |
-
-Dedicated buffers :
-
-| Prefix + | With default prefix | Action                            |
-| -------- | ------------------- | --------------------------------- |
-| `<M-v>`  | `<M-w><M-v>`        | Tree view of tabs & windows       |
-| `<C-v>`  | `<M-w><C-v>`        | Visible buffers in tabs & windows |
 
 ## (Neo)vim lists
 
