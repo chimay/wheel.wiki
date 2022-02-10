@@ -25,9 +25,9 @@ Wheel offers a threefold approach :
 
 # Mappings
 
-To avoid conflict with your personal bindings, wheel mappings until
-level 2 included are all using a generic prefix. The first step is to
-choose a prefix you are comfortable with :
+To avoid conflict with your personal bindings, wheel mappings until level
+2 included are all using a generic prefix. The first step is to choose
+a prefix you are comfortable with. Here are some ideas you could use :
 
 ```vim
 " default
