@@ -291,12 +291,20 @@ Dedicated buffers :
 
 ## Search for files
 
+Prompting functions :
+
 | Prefix + | With default prefix | Action                                      |
 | -------- | ------------------- | ------------------------------------------- |
-| `f`      | `<M-w>f`            | Find file in current directory tree, prompt |
-| `<M-f>`  | `<M-w><M-f>`        | Find file, dedicated buffer                 |
+| `f`      | `<M-w>f`            | Find file in current directory tree         |
+| `u`      | `<M-w>u`            | Most recently used files not found in wheel |
+
+Dedicated buffers :
+
+| Prefix + | With default prefix | Action                                      |
+| -------- | ------------------- | ------------------------------------------- |
+| `<M-f>`  | `<M-w><M-f>`        | Find file in current directory tree         |
 | `&f`     | `<M-w>&f`           | Search files with find in async mode        |
-| `u`      | `<M-w><M-u>`        | Most recently used files not found in wheel |
+| `<M-u>`  | `<M-w><M-u>`        | Most recently used files not found in wheel |
 | `l`      | `<M-w>l`            | Search files with locate                    |
 
 ## Search inside files
@@ -714,8 +722,8 @@ nmap <silent> <d-n>       <plug>(wheel-dedibuf-narrow-operator)
 vmap <silent> <d-n>       <plug>(wheel-dedibuf-narrow)
 
 " yank ring
-nmap <silent> <d-y>       <plug>(wheel-dedibuf-yank-list)
-nmap <silent> <d-p>       <plug>(wheel-dedibuf-yank-plain)
+nmap <silent> <d-y>       <plug>(wheel-dedibuf-yank-plain)
+nmap <silent> <d-p>       <plug>(wheel-dedibuf-yank-list)
 
 " undo list
 nmap <silent> <d-u>       <plug>(wheel-dedibuf-undo-list)
