@@ -25,8 +25,9 @@
 	* [Search for files](#search-for-files)
 	* [Search inside files](#search-inside-files)
 	* [(Neo)vim lists](#neovim-lists)
-	* [Yank ring](#yank-ring)
 	* [Reorganizing buffers](#reorganizing-buffers)
+	* [Narrow](#narrow)
+	* [Yank ring](#yank-ring)
 	* [Undo](#undo)
 	* [Command output buffer](#command-output-buffer)
 	* [Managing dedicated buffers](#managing-dedicated-buffers)
@@ -334,27 +335,20 @@ Dedicated buffers :
 | `;`                | `<M-w>;`                | Changes    |
 | `<M-t>`            | `<M-w><M-t>`            | Tags       |
 
-## Yank ring
-
-| Prefix + | With default prefix | Action                                           |
-| -------- | ------------------- | ------------------------------------------------ |
-| `<C-y>`  | `<M-w><C-y>`        | Switch default register to use in yank functions |
-| `y`      | `<M-w>y`            | Yank ring prompt, linewise after                 |
-| `p`      | `<M-w>p`            | Yank ring prompt, charwise after                 |
-| `Y`      | `<M-w>Y`            | Yank ring prompt, linewise before                |
-| `P`      | `<M-w>P`            | Yank ring prompt, charwise before                |
-| `<M-y>`  | `<M-w><M-y>`        | Yank ring in list mode, dedicated buffer         |
-| `<M-p>`  | `<M-w><M-p>`        | Yank ring in plain mode, dedicated buffer        |
-
 ## Reorganizing buffers
 
 | Prefix + | With default prefix | Action                    |
 | -------- | ------------------- | ------------------------- |
 | `<M-r>`  | `<M-w><M-r>`        | Reorganize wheel elements |
 | `<C-r>`  | `<M-w><C-r>`        | Reorganize tabs & windows |
-| `<M-g>`  | `<M-w><M-g>`        | Grep edit mode            |
+
+## Narrow
+
+| Prefix + | With default prefix | Action                    |
+| -------- | ------------------- | ------------------------- |
 | `-%`     | `<M-w>-%`           | Narrow current file       |
 | `-c`     | `<M-w>-c`           | Narrow all circle files   |
+| `<M-g>`  | `<M-w><M-g>`        | Grep edit mode            |
 
 Operator command, waiting for a move :
 
@@ -367,6 +361,18 @@ Visual mode :
 | Prefix + | With default prefix | Action               |
 | -------- | ------------------- | -------------------- |
 | `--`     | `<M-w>--`           | Narrow current file  |
+
+## Yank ring
+
+| Prefix + | With default prefix | Action                                           |
+| -------- | ------------------- | ------------------------------------------------ |
+| `<C-y>`  | `<M-w><C-y>`        | Switch default register to use in yank functions |
+| `y`      | `<M-w>y`            | Yank ring prompt, linewise after                 |
+| `p`      | `<M-w>p`            | Yank ring prompt, charwise after                 |
+| `Y`      | `<M-w>Y`            | Yank ring prompt, linewise before                |
+| `P`      | `<M-w>P`            | Yank ring prompt, charwise before                |
+| `<M-y>`  | `<M-w><M-y>`        | Yank ring in list mode, dedicated buffer         |
+| `<M-p>`  | `<M-w><M-p>`        | Yank ring in plain mode, dedicated buffer        |
 
 ## Undo
 
