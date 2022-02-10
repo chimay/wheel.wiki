@@ -8,11 +8,11 @@
 + [Tabs and windows in tree mode](#tabs-and-windows-in-tree-mode)
 + [Tabs & windows](#tabs--windows)
 	* [Fields](#fields-1)
-+ [Locate](#locate)
 + [Find](#find)
 + [Async find](#async-find)
 + [MRU](#mru)
 	* [Fields](#fields-2)
++ [Locate](#locate)
 + [Occur](#occur)
 	* [Fields](#fields-3)
 + [Grep](#grep)
@@ -110,12 +110,6 @@ This buffer displays the following columns :
 
 tab number | window number | filename
 
-# Locate
-
-Search files with unix `locate` command.
-
-The default mapping is `<M-w>l`.
-
 # Find
 
 Search files with `glob()`.
@@ -170,6 +164,12 @@ The default mapping is `<M-w><M-u>`.
 This buffer displays the following columns :
 
 date & time of last edit | filename
+
+# Locate
+
+Search files with unix `locate` command.
+
+The default mapping is `<M-w>l`.
 
 # Occur
 
