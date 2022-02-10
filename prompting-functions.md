@@ -4,12 +4,13 @@
 
 + [Switch](#switch)
 	* [Switch element in the wheel](#switch-element-in-the-wheel)
-	* [Switch file](#switch-file)
-	* [Switch inside file](#switch-inside-file)
 	* [Switch buffer](#switch-buffer)
 	* [Switch in (neo)vim lists](#switch-in-neovim-lists)
 	* [Switch dedicated buffer](#switch-dedicated-buffer)
 	* [Switch layer in ring](#switch-layer-in-ring)
++ [Search](#search)
+	* [Search file](#search-file)
+	* [Search inside file](#search-inside-file)
 + [Add](#add)
 	* [Add a new torus](#add-a-new-torus)
 	* [Add a circle to the current torus](#add-a-circle-to-the-current-torus)
@@ -40,18 +41,6 @@
 | switch circle in index   | index circles                | `<M-w><C-x>`     |
 | switch in history        | history entries              | `<M-w>h`         |
 | switch in frecency       | frecency entries             | `<M-w>e`         |
-
-## Switch file
-
-| Function         | Completion list                     | Default binding |
-| ---------------- | ----------------------------------- | --------------- |
-| switch mru file  | most recently used, non wheel files | <M-w>u          |
-
-## Switch inside file
-
-| Function            | Completion list                   | Default binding |
-| ----------------    | --------------------------------- | --------------- |
-| occur : switch line | lines of current buffer           | <M-w>o          |
 
 ## Switch buffer
 
@@ -90,6 +79,20 @@ You must be in a dedicated buffer to launch it. The local mapping is
 `<M-l>`, or `<C-Down>`.
 
 See also [layer ring](dedicated-buffers#layer-ring).
+
+# Search
+## Search file
+
+| Function         | Completion list                     | Default binding |
+| ---------------- | ----------------------------------- | --------------- |
+| find file        | find file in current dir tree       | `<M-w>f`        |
+| mru file         | most recently used, non wheel files | `<M-w>u`        |
+
+## Search inside file
+
+| Function            | Completion list                   | Default binding |
+| ----------------    | --------------------------------- | --------------- |
+| occur : switch line | lines of current buffer           | `<M-w>o`        |
 
 # Add
 ## Add a new torus

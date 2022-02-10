@@ -112,20 +112,10 @@ tab number | window number | filename
 
 # Find
 
-Search files with `glob()`.
+Search files in current directory tree with `glob()`.
 
-If you enter `pattern` at the prompt, the glob used to find files will be :
-
-```
-**/*pattern*
-```
-
-If you enter several words at the prompt, say `word-1 word-2` , the glob
-used to find files will be : >
-
-```
-**/*word-1*word-2*
-```
+You can enter a single or multiple word(s) pattern at the prompt : the files
+are filtered by each word. See [completion](completion).
 
 The default mapping is `<M-w><M-f>`.
 
