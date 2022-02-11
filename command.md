@@ -96,7 +96,7 @@ Save session in file
 # Prompt
 
 ```vim
-:Wheel prompt {action}						*:Wheel-prompt*
+:Wheel prompt {action}
 ```
 
 Launch prompting function given by action. Examples :
@@ -109,7 +109,7 @@ Launch prompting function given by action. Examples :
 # Dedicated buffers
 
 ```vim
-:Wheel dedibuf {action}						*:Wheel-dedibuf*
+:Wheel dedibuf {action}
 ```
 
 Launch dedicated buffer function given by action. Examples :
@@ -122,7 +122,7 @@ Launch dedicated buffer function given by action. Examples :
 # Batch
 
 ```vim
-:Wheel batch {my_command}			      *:Wheel-batch*
+:Wheel batch {my_command}
 ```
 
 Use the argument list to execute {my_command} on each location of the
@@ -136,7 +136,7 @@ Uses `:argdo` under the hood.
 # Autogroup
 
 ```vim
-:Wheel-autogroup				       *:Wheel-autogroup*
+:Wheel-autogroup
 ```
 
 Autogroup locations of current torus using filename extensions or
@@ -171,7 +171,7 @@ Delete a file
 # Wheel tree in disc
 
 ```vim
-:Wheel tree-script				*:WheelTreeScript*
+:Wheel tree-script
 ```
 
 Write a shell script that generates a tree of links or copies following
@@ -181,14 +181,14 @@ The generated script is a lot faster than `:WheelSymlinkTree` or
 
 
 ```vim
-:Wheel symlink-tree				*:WheelSymlinkTree*
+:Wheel symlink-tree
 ```
 
 Generate a tree of symlinks following the wheel hierarchy :
 torus/circle/link-to-location-file.  Unix systems only.
 
 ```vim
-:Wheel copied-tree				*:WheelCopiedTree*
+:Wheel copied-tree
 ```
 
 Generate a tree of copies following the wheel hierarchy :
