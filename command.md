@@ -129,7 +129,9 @@ Use the argument list to execute {my_command} on each location of the
 current circle. The command can be a vim `:command` or an external shell
 `!command`. The ouput is displayed in a dedicated buffer. Examples :
 
-- :Wheel batch !wc %
+```vim
+:Wheel batch !wc %
+```
 
 Uses `:argdo` under the hood.
 
