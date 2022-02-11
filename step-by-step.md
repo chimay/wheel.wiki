@@ -4,6 +4,7 @@
 
 + [Prefix](#prefix)
 + [One map to ring them all](#one-map-to-ring-them-all)
++ [One command to launch them all](#one-command-to-launch-them-all)
 + [First circles](#first-circles)
 	* [Adding quicker](#adding-quicker)
 + [Moving around](#moving-around)
@@ -34,6 +35,33 @@ or `q` to quit the menu.
 
 To learn more about menus, see the
 [dedicated buffers menus](dedicated-buffers#menu-buffers).
+
+# One command to launch them all
+
+The `:Wheel` command can be used to launch any wheel functionality. The
+general syntax is :
+
+```vim
+:Wheel {subcommand}
+" or
+:Wheel {subcommand} {action}
+```
+
+To see all possibilities, just hit tab after a space, e.g. :
+
+```vim
+:Wheel <tab>
+" or
+:Wheel {subcommand} <tab>
+```
+
+For example, you can use :
+
+```vim
+:Wheel dedibuf menu-main
+```
+
+to launch the main menu.
 
 # First circles
 
