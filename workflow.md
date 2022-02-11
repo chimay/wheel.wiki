@@ -2,15 +2,16 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Approach](#approach)
++ [Interfaces](#interfaces)
 + [Mappings](#mappings)
+	* [Define your own maps](#define-your-own-maps)
 + [Auto read & write](#auto-read--write)
 
 <!-- vim-markdown-toc -->
 
-# Approach
+# Interfaces
 
-Wheel offers a threefold approach :
+Wheel has four main interfaces :
 
 - [straightforward functions](straightforward) : for action that
   does not require any user input
@@ -57,8 +58,21 @@ So, two solutions :
 - you're happy with all of them : you can set `g:wheel_config.mappings` to 10
 - you set `g:wheel_config.mappings` to 2 or less, and cherrypick in level 10
 
-If you wonder how to define your own maps, see
-[define your own maps](bindings#define-your-own-maps).
+## Define your own maps
+
+Two possibilities here, either you use the plugs, like this :
+
+```vim
+nmap <silent> <M-m> <Plug>(wheel-menu-main)
+```
+
+or the meta-command :
+
+```vim
+nnoremap <silent> <M-m> :Wheel dedibuf menu-main<cr>
+```
+
+See also [define your own maps](bindings#define-your-own-maps).
 
 If you're looking for a specific Wheel function, see the
 [plugs exhaustive list](bindings#exhaustive-list).

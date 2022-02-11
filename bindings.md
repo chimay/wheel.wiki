@@ -672,6 +672,15 @@ Plug maps are middle men between wheel autoload functions and user
 mappings, so you have to use recursive maps. The above example would
 not work with `:nnoremap`.
 
+
+You can also use the meta-command :
+
+```vim
+nnoremap <silent> <M-m> :Wheel dedibuf menu-main<cr>
+```
+
+In that case, no need for a recursive map.
+
 # Exhaustive list
 ## In the menus
 
