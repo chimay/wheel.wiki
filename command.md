@@ -19,11 +19,12 @@
 The main command is :
 
 ```vim
-:Wheel {subcommand}						*:Wheel*
-    Meta command that accepts a serie of sub-commands, described in
-    the following sections. Completion of sub-commands and subsequent
-    is available.
+:Wheel {subcommand}
 ```
+
+This is a meta command that accepts a serie of sub-commands, described
+in the following sections. Completion of sub-commands and subsequent
+is available.
 
 There is a slight difference with the usual completion however : if you
 want to filter with multi-patterns, separate them with a comma instead
@@ -45,41 +46,60 @@ Some subcommands demand a third word :
 # Wheel status
 
 ```vim
-:Wheel info						*:Wheel-info*
-	Print information of the current wheel status in the format
-	`torus > circle > location`.
-
-:Wheel jump						*:Wheel-jump*
-	Jump to current wheel location
-
-:Wheel follow						*:Wheel-follow*
-	Find closest location in wheel matching current file & cursor
+:Wheel info
 ```
+
+Print information of the current wheel status in the format :
+
+```vim
+torus > circle > location : file:line:col
+```
+
+```vim
+:Wheel jump
+```
+
+Jump to current wheel location
+
+```vim
+:Wheel follow
+```
+
+Find closest location in wheel matching current file & cursor
 
 # Read and write
 
 ```vim
-:Wheel read						*:Wheel-read*
-	Load wheel from file
-
-:Wheel write						*:Wheel-write*
-	Save wheel in file
-
-:Wheel read-session					*:Wheel-read-session*
-	Load session from file
-
-:Wheel write-session					*:Wheel-write-session*
-	Save session in file
+:Wheel read
 ```
+
+Load wheel from file
+
+```vim
+:Wheel write
+```
+
+Save wheel in file
+
+```vim
+:Wheel read-session
+```
+
+Load session from file
+
+```vim
+:Wheel write-session
+```
+
+Save session in file
 
 # Prompt
 
 ```vim
 :Wheel prompt {action}						*:Wheel-prompt*
-    Launch prompting function given by action.
 ```
 
-Examples :
+Launch prompting function given by action. Examples :
 
 ```vim
 :Wheel prompt location
@@ -90,10 +110,9 @@ Examples :
 
 ```vim
 :Wheel dedibuf {action}						*:Wheel-dedibuf*
-    Launch dedicated buffer function given by action.
 ```
 
-Examples :
+Launch dedicated buffer function given by action. Examples :
 
 ```vim
 :Wheel dedibuf index-location
@@ -104,12 +123,11 @@ Examples :
 
 ```vim
 :Wheel batch {my_command}			      *:Wheel-batch*
-	Use the argument list to execute {my_command} on each location of the
-	current circle. The command can be a vim `:command` or an external shell
-	`!command`. The ouput is displayed in a dedicated buffer.
 ```
 
-Examples :
+Use the argument list to execute {my_command} on each location of the
+current circle. The command can be a vim `:command` or an external shell
+`!command`. The ouput is displayed in a dedicated buffer. Examples :
 
 - :Wheel batch !wc %
 
@@ -119,46 +137,60 @@ Uses `:argdo` under the hood.
 
 ```vim
 :Wheel-autogroup				       *:Wheel-autogroup*
-	Autogroup locations of current torus using filename extensions or directories.
-	Creates a new torus where each group will occupy a circle.
 ```
+
+Autogroup locations of current torus using filename extensions or
+directories.  Creates a new torus where each group will occupy a circle.
 
 # Dics operation
 
 ```vim
-:WheelMkdir {dirname}
-	Create recursively a directory if non existent
-
-:WheelRename {source} {dest}
-	Rename a file
-
-:WheelCopy {source} {dest}
-	Copy a file
-
-:WheelDelete {filename}
-	Delete a file
+:Wheel mkdir {dirname}
 ```
+
+Create recursively a directory if non existent
+
+```vim
+:Wheel rename {source} {dest}
+```
+
+Rename a file
+
+```vim
+:Wheel copy {source} {dest}
+```
+
+Copy a file
+
+``` vim
+:Wheel delete {filename}
+```
+
+Delete a file
 
 # Wheel tree in disc
 
 ```vim
-:WheelTreeScript				*:WheelTreeScript*
-	Write a shell script that generates a tree of links or copies
-	following the wheel hierarchy : torus/circle/location.
-	Unix systems only.
-	The generated script is a lot faster than
-	|:WheelSymlinkTree| or |:WheelCopiedTree|.
-
-
-:WheelSymlinkTree				*:WheelSymlinkTree*
-	Generate a tree of symlinks following the wheel hierarchy :
-	torus/circle/link-to-location-file.
-	Unix systems only.
-
-
-:WheelCopiedTree				*:WheelCopiedTree*
-	Generate a tree of copies following the wheel hierarchy :
-	torus/circle/link-to-location-file.
-	Unix systems only.
-	Useful to make a backup of the wheel files.
+:Wheel tree-script				*:WheelTreeScript*
 ```
+
+Write a shell script that generates a tree of links or copies following
+the wheel hierarchy : torus/circle/location.  Unix systems only.
+The generated script is a lot faster than `:WheelSymlinkTree` or
+`:WheelCopiedTree`.
+
+
+```vim
+:Wheel symlink-tree				*:WheelSymlinkTree*
+```
+
+Generate a tree of symlinks following the wheel hierarchy :
+torus/circle/link-to-location-file.  Unix systems only.
+
+```vim
+:Wheel copied-tree				*:WheelCopiedTree*
+```
+
+Generate a tree of copies following the wheel hierarchy :
+torus/circle/link-to-location-file.  Unix systems only.  Useful to make
+a backup of the wheel files.
