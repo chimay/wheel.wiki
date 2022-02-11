@@ -14,6 +14,8 @@
 
 [[dedicated-buffers-applications]]
 
+[[command]]
+
 [[configuration]]
 
 [[autocommands]]
