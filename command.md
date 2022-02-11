@@ -44,6 +44,9 @@ Some subcommands demand a third word :
 :Wheel subcommand {action or file ...}
 ```
 
+In the help submenu of the main or meta menu, you have access to the
+list of available subcommands and actions for `:Wheel`.
+
 # Wheel status
 
 ```vim
@@ -197,8 +200,3 @@ torus/circle/link-to-location-file.  Unix systems only.
 Generate a tree of copies following the wheel hierarchy :
 torus/circle/link-to-location-file.  Unix systems only.  Useful to make
 a backup of the wheel files.
-
-# Subcommands list
-
-In the help submenu of the main or meta menu, you have access to the
-list of available subcommands and actions for `:Wheel`.
