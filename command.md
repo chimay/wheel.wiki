@@ -11,6 +11,7 @@
 + [Autogroup](#autogroup)
 + [Dics operation](#dics-operation)
 + [Wheel tree in disc](#wheel-tree-in-disc)
++ [Subcommands list](#subcommands-list)
 
 <!-- vim-markdown-toc -->
 
@@ -196,3 +197,8 @@ torus/circle/link-to-location-file.  Unix systems only.
 Generate a tree of copies following the wheel hierarchy :
 torus/circle/link-to-location-file.  Unix systems only.  Useful to make
 a backup of the wheel files.
+
+# Subcommands list
+
+In the help submenu of the main or meta menu, you have access to the
+list of available subcommands and actions for `:Wheel`.

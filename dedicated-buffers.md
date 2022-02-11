@@ -3,6 +3,7 @@
 <!-- vim-markdown-toc GFM -->
 
 + [Introduction](#introduction)
+	* [Help](#help)
 	* [Action](#action)
 	* [Reload](#reload)
 	* [Quit](#quit)
@@ -69,6 +70,12 @@ The available actions depend on the buffer type :
   + edit grep results
   + edit narrow of current file
   + edit narrow of all circle files
+
+## Help
+
+The key `<F1>` display a basic help.
+
+The key `<F2>` displays local maps in a new layer. See [layer ring](#layer-ring).
 
 ## Action
 
