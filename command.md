@@ -138,7 +138,7 @@ Uses `:argdo` under the hood.
 # Autogroup
 
 ```vim
-:Wheel-autogroup
+:Wheel autogroup
 ```
 
 Autogroup locations of current torus using filename extensions or
