@@ -2,13 +2,13 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Threefold approach](#threefold-approach)
++ [Approach](#approach)
 + [Mappings](#mappings)
 + [Auto read & write](#auto-read--write)
 
 <!-- vim-markdown-toc -->
 
-# Threefold approach
+# Approach
 
 Wheel offers a threefold approach :
 
@@ -22,6 +22,7 @@ Wheel offers a threefold approach :
     + selection
     + context menus
     + edit mode
+- [meta-command](command) : with subcommands, actions and advanced completion
 
 # Mappings
 
