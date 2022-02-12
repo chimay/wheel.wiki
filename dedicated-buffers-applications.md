@@ -48,10 +48,10 @@
 + [Narrow current file](#narrow-current-file)
 	* [Fields](#fields-11)
 	* [Substitution](#substitution)
-+ [Context](#context)
 + [Narrow all circle files](#narrow-all-circle-files)
 	* [Fields](#fields-12)
 	* [Substitution](#substitution-1)
++ [Context](#context)
 + [Yank](#yank)
 	* [Switching register](#switching-register)
 	* [Plain mode](#plain-mode)
@@ -486,11 +486,6 @@ avoid confusion in variable names, for instance.
 Only visible lines are affected for this function : it's just a wrapper
 for `:substitute`
 
-# Context
-
-The map `<M-c>` adds context lines to each grep result. You're asked
-how many lines to add.
-
 # Narrow all circle files
 
 This function narrow the lines of all circle files. In the dedicated
@@ -524,6 +519,11 @@ buffer number | line number | filename | line content
 The map `<M-s>` launch a `:substitute` wrapper. There are a few advantages
 to use it instead of a plain `:s/.../.../g`, see
 [narrow file substitution](#narrow-current-file)
+
+# Context
+
+The map `<M-c>` adds context lines to each grep result. You're asked
+how many lines to add.
 
 # Yank
 
