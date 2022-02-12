@@ -48,6 +48,7 @@
 + [Narrow current file](#narrow-current-file)
 	* [Fields](#fields-11)
 	* [Substitution](#substitution)
++ [Context](#context)
 + [Narrow all circle files](#narrow-all-circle-files)
 	* [Fields](#fields-12)
 	* [Substitution](#substitution-1)
@@ -484,6 +485,11 @@ avoid confusion in variable names, for instance.
 
 Only visible lines are affected for this function : it's just a wrapper
 for `:substitute`
+
+# Context
+
+The map `<M-c>` adds context lines to each grep result. You're asked
+how many lines to add.
 
 # Narrow all circle files
 
