@@ -51,7 +51,7 @@
 + [Narrow all circle files](#narrow-all-circle-files)
 	* [Fields](#fields-12)
 	* [Substitution](#substitution-1)
-+ [Context](#context)
+	* [Context](#context)
 + [Yank](#yank)
 	* [Switching register](#switching-register)
 	* [Plain mode](#plain-mode)
@@ -520,7 +520,7 @@ The map `<M-s>` launch a `:substitute` wrapper. There are a few advantages
 to use it instead of a plain `:s/.../.../g`, see
 [narrow file substitution](#narrow-current-file)
 
-# Context
+## Context
 
 The map `<M-c>` adds context lines to each grep result. You're asked
 how many lines to add.
