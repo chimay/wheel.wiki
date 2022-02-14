@@ -3,8 +3,9 @@
 <!-- vim-markdown-toc GFM -->
 
 + [Introduction](#introduction)
-+ [Patterns](#patterns)
-+ [Example](#example)
++ [Multi-patterns](#multi-patterns)
+	* [Example](#example)
++ [File completion](#file-completion)
 
 <!-- vim-markdown-toc -->
 
@@ -21,7 +22,7 @@ the nature of the asked entry :
 
 Hitting `'wildchar'` (most likely `<tab>`), will trigger the completion.
 
-# Patterns
+# Multi-patterns
 
 You can enter one or more patterns before hitting `'wildchar'` to narrow
 the completion list :
@@ -36,7 +37,7 @@ the completion list :
 Here, `one` and `two` can be any vim regex. Most of the time, they are
 simply litteral parts of the wanted result.
 
-# Example
+## Example
 
 For example, if you have the completion list `small flower`, `big flower`,
 `small fruit` and `big fruit` :
@@ -45,3 +46,15 @@ For example, if you have the completion list `small flower`, `big flower`,
 - the patterns `sm fl` will narrow down to `small flower`
 - the patterns `all !ower` will narrow down to `small fruit`
 - the patterns `al|owe` will narrow down to `small flower`, `small fruit`, `big flower`
+
+# File completion
+
+Files and directories completes in different ways depending on the
+beginning fo your input :
+
+| Beginning of input | Completion list                         | Pattern(s) |
+| ------------------ | --------------------------------------- | ---------- |
+| ./                 | files and subdirs in current directory  | single     |
+| /                  | files and subdirs in root directory     | single     |
+| ~ or ~/            | files and subdirs in home directory     | single     |
+| anything else      | current directory tree, recursive       | multi      |
