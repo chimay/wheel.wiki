@@ -304,6 +304,9 @@ To access the filter line, press `<M-i>` or `<Ins>` instead of `i` and `a`.
 
 The key `dd` is not mapped, use `<M-d>` to reset the filter.
 
+To move to begin/end of filter line, use `<M-a>` and `<M-e>` instead of
+`<C-a>` and `<C-e>`.
+
 The input history is available only with `<M-p>`/`<M-n>` and `<M-r>`/`<M-s>`.
 
 Some keys have a distinct meaning if the cursor is on the first line or in
@@ -312,12 +315,12 @@ another one.
 On the first line :
 
 - `<Enter>`, `<Esc>`, `<Space>`, `<C-w>` and `<C-u>` update the filter
-- `<C-u>` does not delete the prompt
+- `cc` and `<C-u>` do not delete the prompt
 
 On the other lines :
 
 - `<Enter>`, `<Esc>`, `<Space>` and `<C-w>` have their usual vim meaning
-- `<C-u>` does nothing, to avoid erasing a complete line by accident
+- `cc` and `<C-u>` delete only the last field of the line
 
 ## Range
 
