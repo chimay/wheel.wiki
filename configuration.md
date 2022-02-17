@@ -99,7 +99,7 @@ either manually or automatically, using the autowrite config.
 
 # Autoread
 
-Auto read torus file on startup if non null :
+Auto read wheel file on startup if non null :
 
 ~~~vim
 let g:wheel_config.autoread = 1
@@ -115,7 +115,7 @@ Default : 0
 
 # Autowrite
 
-Auto write torus file on exit if non null :
+Auto write wheel file on exit if non null :
 
 ~~~vim
 let g:wheel_config.autowrite = 1
@@ -563,9 +563,9 @@ let g:wheel_config.display.sign = {}
 
 " The file where toruses and circles will be stored and read
 let g:wheel_config.file = '~/.local/share/wheel/auto.vim'
-" Auto read torus file on startup if > 0
+" Auto read wheel file on startup if > 0
 let g:wheel_config.autoread = 1
-" Auto write torus file on exit if > 0
+" Auto write wheel file on exit if > 0
 let g:wheel_config.autowrite = 1
 " Number of backups for the wheel file
 let g:wheel_config.backups = 5

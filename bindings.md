@@ -543,6 +543,8 @@ Below is the default level 10. To customize it, first set your
 mapping level to less than 10, then copy and adapt the following lines :
 
 ~~~vim
+let nmap = 'nmap <silent>'
+let vmap = 'vmap <silent>'
 " Menus
 exe nmap '<m-m>          <plug>(wheel-menu-main)'
 exe nmap '<m-=>          <plug>(wheel-menu-meta)'
@@ -633,7 +635,10 @@ exe nmap '<m-s-o>        <plug>(wheel-dedibuf-outline)'
 exe nmap '<m-y>          <plug>(wheel-prompt-yank-plain-linewise-after)'
 exe nmap '<m-p>          <plug>(wheel-prompt-yank-plain-charwise-after)'
 exe nmap '<m-s-y>        <plug>(wheel-prompt-yank-plain-linewise-before)'
-exe nmap '<m-s-p>        <plug>(wheel-prompt-yank-plain-charwise-before)'
+if has('nvim') || has('gui_running')
+	" strange behavior in terminal vim
+	exe nmap '<m-s-p>    <plug>(wheel-prompt-yank-plain-charwise-before)'
+endif
 exe nmap '<m-c-y>        <plug>(wheel-dedibuf-yank-plain)'
 exe nmap '<m-c-p>        <plug>(wheel-dedibuf-yank-list)'
 " ---- undo list
