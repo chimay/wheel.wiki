@@ -666,7 +666,7 @@ If you use vim in a xterm with the fixkey plugin, the map `<M-S-p>`
 can cause a strange in the empty buffer at startup. To avoid it, add :
 
 ```vim
-let g:Fixkey_setupDelay = 200
+let g:Fixkey_setupDelay = 300
 ```
 
 to your vimrc.
