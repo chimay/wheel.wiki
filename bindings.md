@@ -33,6 +33,9 @@
 	* [Managing dedicated buffers](#managing-dedicated-buffers)
 	* [Layouts](#layouts)
 + [Level 10](#level-10)
+	* [Maps table](#maps-table)
+	* [Excerpt of maps definition in centre.vim](#excerpt-of-maps-definition-in-centrevim)
+	* [Trouble with xterm & fixkey](#trouble-with-xterm--fixkey)
 + [Level 20](#level-20)
 + [Define your own maps](#define-your-own-maps)
 + [Exhaustive list](#exhaustive-list)
@@ -457,6 +460,8 @@ The level 10 offers mappings without prefix for the most used wheel
 functions. You can set the mapping level to 10 to activate them, or
 adapt them to your taste and add them to your init file.
 
+## Maps table
+
 | Mapping          | Action                                          |
 | ---------------- | ---------------------------------------------   |
 | `<M-=>`          | Meta menu                                       |
@@ -538,6 +543,8 @@ adapt them to your taste and add them to your init file.
 | `<M-Right>`      | Cycle dedicated buffers, rightward              |
 | `<C-Up>`         | Switch dedicated buffer                         |
 | `<M-z>`          | Zoom : one tab, one window                      |
+
+## Excerpt of maps definition in centre.vim
 
 Below is the default level 10. To customize it, first set your
 mapping level to less than 10, then copy and adapt the following lines :
@@ -635,10 +642,7 @@ exe nmap '<m-s-o>        <plug>(wheel-dedibuf-outline)'
 exe nmap '<m-y>          <plug>(wheel-prompt-yank-plain-linewise-after)'
 exe nmap '<m-p>          <plug>(wheel-prompt-yank-plain-charwise-after)'
 exe nmap '<m-s-y>        <plug>(wheel-prompt-yank-plain-linewise-before)'
-if has('nvim') || has('gui_running')
-	" strange behavior in terminal vim
-	exe nmap '<m-s-p>    <plug>(wheel-prompt-yank-plain-charwise-before)'
-endif
+exe nmap '<m-s-p>        <plug>(wheel-prompt-yank-plain-charwise-before)'
 exe nmap '<m-c-y>        <plug>(wheel-dedibuf-yank-plain)'
 exe nmap '<m-c-p>        <plug>(wheel-dedibuf-yank-list)'
 " ---- undo list
@@ -655,6 +659,17 @@ exe nmap '<c-up>         <plug>(wheel-mandala-switch)'
 " ---- layouts
 exe nmap '<m-z>          <plug>(wheel-zoom)'
 ~~~
+
+## Trouble with xterm & fixkey
+
+If you use vim in a xterm with the fixkey plugin, the map `<M-S-p>`
+can cause a strange in the empty buffer at startup. To avoid it, add :
+
+```vim
+let g:Fixkey_setupDelay = 200
+```
+
+to your vimrc.
 
 # Level 20
 
