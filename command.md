@@ -4,6 +4,8 @@
 
 + [Meta command](#meta-command)
 + [Wheel status](#wheel-status)
++ [Straight navigation](#straight-navigation)
+	* [History](#history)
 + [Read and write](#read-and-write)
 + [Prompt](#prompt)
 + [Dedicated buffers](#dedicated-buffers)
@@ -11,7 +13,6 @@
 + [Autogroup](#autogroup)
 + [Dics operation](#dics-operation)
 + [Wheel tree in disc](#wheel-tree-in-disc)
-+ [Subcommands list](#subcommands-list)
 
 <!-- vim-markdown-toc -->
 
@@ -70,6 +71,50 @@ Jump to current wheel location
 ```
 
 Find closest location in wheel matching current file & cursor
+
+# Straight navigation
+
+```vim
+:Wheel next-location
+	Go to next location
+
+:Wheel previous-location
+	Go to previous location
+
+:Wheel next-circle
+	Go to next circle
+
+:Wheel previous-circle
+	Go to previous circle
+
+:Wheel next-torus
+	Go to next torus
+
+:Wheel previous-torus
+	Go to previous torus
+```
+
+## History
+
+```vim
+:Wheel newer
+	Go to newer location in history
+
+:Wheel older
+	Go to older location in history
+
+:Wheel newer-in-circle
+	Go to newer location in same circle
+
+:Wheel older-in-circle
+	Go to older location in same circle
+
+:Wheel newer-in-torus
+	Go to newer location in same torus
+
+:Wheel older-in-torus
+	Go to older location in same torus
+```
 
 # Read and write
 
