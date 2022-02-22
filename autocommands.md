@@ -7,6 +7,8 @@
 + [Auto write](#auto-write)
 + [Auto update](#auto-update)
 + [Before jump](#before-jump)
++ [Before organize](#before-organize)
++ [Before write](#before-write)
 + [After jump](#after-jump)
 + [Auto follow](#auto-follow)
 	* [Launch it manually](#launch-it-manually)
@@ -79,6 +81,34 @@ function :
 - switch to element
 - switch in index, history, frecency
 - ...
+
+# Before organize
+
+To update automatically your locations before each operation involving a
+wheel element, just add the update function to the `WheelBeforeOrganize`
+user event :
+
+```vim
+autocmd User WheelBeforeOrganize call wheel#vortex#update()
+```
+
+This autocmd is run before each organizing function :
+
+- add
+- rename
+- remove
+- reorder
+- reorganize
+- ...
+
+# Before write
+
+To update automatically your locations before writing the wheel to a file,
+just add the update function to the `WheelBeforeWrite` user event :
+
+```vim
+autocmd User WheelBeforeWrite call wheel#vortex#update()
+```
 
 # After jump
 
@@ -189,6 +219,10 @@ augroup wheel
 	autocmd BufLeave * call wheel#vortex#update()
 	" Executed before jumping to a location
 	autocmd User WheelBeforeJump call wheel#vortex#update()
+	" Executed before organizing the wheel
+	autocmd User WheelBeforeOrganize call wheel#vortex#update()
+	" Executed before writing the wheel
+	autocmd User WheelBeforeWrite call wheel#vortex#update()
 	" Executed after jumping to a location
 	"autocmd User WheelAfterJump norm zMzx
 	" For current wheel location to auto follow window changes
