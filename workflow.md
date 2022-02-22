@@ -2,10 +2,10 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Interfaces](#interfaces)
-+ [Mappings](#mappings)
+* [Interfaces](#interfaces)
+* [Mappings](#mappings)
 	* [Define your own maps](#define-your-own-maps)
-+ [Auto read & write](#auto-read--write)
+* [Auto read & write](#auto-read--write)
 
 <!-- vim-markdown-toc -->
 
@@ -94,3 +94,7 @@ augroup END
 
 Don't worry about the size : I have 450+ files in my groups, and it is
 still fluid, thanks to on-demand file loading.
+
+Generally speaking, this plugin is designed to let the user control the flow.
+If you want to automate more, take a look at the
+[wheel autocommands](autocommands).
