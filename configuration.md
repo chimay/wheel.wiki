@@ -494,21 +494,33 @@ Default : '☰ '
 
 # Signs
 
-By default, signs are displayed at wheel locations. You can disable it
-if you want :
+By default, signs are displayed at :
+
+- wheel locations
+- cursor line after a native jump
+
+You can disable it if you want :
 
 ```vim
 let g:wheel_config.display.sign.switch = 0
 ```
 
-The sign settings for wheel location can also be modified :
-
+The sign settings for wheel location can be modified :
 
 ```vim
 let g:wheel_config.display.sign.settings = { 'text' : '@' }
 ```
 
-Default : '☯'
+Default : { 'text' : '☯' }
+
+Sign settings for native navigation :
+
+
+```vim
+let g:wheel_config.display.sign.native_settings = { 'text' : '*' }
+```
+
+Default : { 'text' : '✻' }
 
 See also `sign.txt` and `:sign` in vim help.
 

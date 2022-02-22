@@ -80,8 +80,10 @@ manually launch the sync-up process. The default mapping is :
 <M-w><M-$>
 ```
 
-This process can be partly automated, see
-[auto follow](autocommands#auto-follow).
+This process can be partly automated, see :
+
+- [auto follow](autocommands#auto-follow)
+- [after native](autocommands#after-native)
 
 ## Sync up : update current location line & column
 
@@ -89,5 +91,7 @@ The `update` function updates the current location to match cursor line
 & column.  It is called by the `follow` routine, so you can also use
 `<M-w><M-$>` to launch it.
 
-This process can be partly automated, see
-[auto-update](autocommands#auto-update).
+This process can be partly automated, see :
+
+- [auto-update](autocommands#auto-update)
+- [before jump](autocommands#before-jump)

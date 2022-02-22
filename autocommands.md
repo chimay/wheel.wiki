@@ -6,11 +6,13 @@
 + [Auto read](#auto-read)
 + [Auto write](#auto-write)
 + [Auto update](#auto-update)
++ [Before jump](#before-jump)
 + [After jump](#after-jump)
 + [Auto follow](#auto-follow)
 	* [Launch it manually](#launch-it-manually)
 	* [Edit & add](#edit--add)
 	* [Other events](#other-events)
++ [After native](#after-native)
 + [MRU files](#mru-files)
 + [Yank ring](#yank-ring)
 + [Example](#example)
@@ -53,12 +55,21 @@ autocmd VimLeave * call wheel#void#exit()
 By default, locations are only updated manually, with `<M-w><M-$>`. This
 way, you can update the wheel only when you want to do so.
 
-Nevertheless, it is possible to update automatically your locations before
-each jump to a new wheel location. Just add the update function to the
-`WheelUpdate` user event :
+Nevertheless, if you want to update your cursor position each time you
+leave a buffer, you can also use the classic BufLeave event :
 
 ```vim
-autocmd User WheelUpdate call wheel#vortex#update()
+autocmd BufLeave * call wheel#vortex#update()
+```
+
+# Before jump
+
+It is possible to update automatically your locations before each jump to
+a new wheel location. Just add the update function to the `WheelBeforeJump`
+user event :
+
+```vim
+autocmd User WheelBeforeJump call wheel#vortex#update()
 ```
 
 This autocmd is run before any jump, as soon as you use a wheel navigation
@@ -68,13 +79,6 @@ function :
 - switch to element
 - switch in index, history, frecency
 - ...
-
-If you want to update your cursor position each time you leave a buffer, you
-can also use the classic BufLeave event :
-
-```vim
-autocmd BufLeave * call wheel#vortex#update()
-```
 
 # After jump
 
@@ -140,6 +144,17 @@ Same thing when you enter a buffer with a native vim command (like
 autocmd BufEnter * call wheel#projection#follow()
 ```
 
+# After native
+
+The `WheelAfterNative` user event happens after any jump using a native
+(neo)vim function.
+
+You can use it to auto-follow after a native operation :
+
+```vim
+autocmd User WheelAfterNative call wheel#projection#follow()
+```
+
 # MRU files
 
 If you want to record a list of the files you edited without adding them
@@ -170,18 +185,20 @@ augroup wheel
 	autocmd VimEnter * call wheel#void#init()
 	" On vim leave, for autowriting
 	autocmd VimLeave * call wheel#void#exit()
+	" Update location line & col before leaving a window
+	autocmd BufLeave * call wheel#vortex#update()
 	" Executed before jumping to a location
-	autocmd User WheelUpdate call wheel#vortex#update()
+	autocmd User WheelBeforeJump call wheel#vortex#update()
 	" Executed after jumping to a location
-	autocmd User WheelAfterJump norm zMzx
+	"autocmd User WheelAfterJump norm zMzx
 	" For current wheel location to auto follow window changes
 	autocmd WinEnter * call wheel#projection#follow()
 	" For current wheel location to follow on editing, buffer loading
-	autocmd BufRead * call wheel#projection#follow()
+	"autocmd BufRead * call wheel#projection#follow()
 	" For current wheel location to follow on entering buffer
-	autocmd BufEnter * call wheel#projection#follow()
-	" Update location line & col before leaving a window
-	autocmd BufLeave * call wheel#vortex#update()
+	"autocmd BufEnter * call wheel#projection#follow()
+	" For current wheel location to follow after a native jump
+	"autocmd User WheelAfterNative call wheel#projection#follow()
 	" Add current non-wheel file to MRU files
 	autocmd BufRead * call wheel#attic#record()
 	" To record your yanks in the yank ring
