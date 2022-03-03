@@ -2,10 +2,10 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Levels](#levels)
-+ [Prefix](#prefix)
-+ [Mnemonic](#mnemonic)
-+ [Level 0](#level-0)
+* [Levels](#levels)
+* [Prefix](#prefix)
+* [Mnemonic](#mnemonic)
+* [Level 0](#level-0)
 	* [Menus](#menus)
 	* [Info](#info)
 	* [Sync](#sync)
@@ -13,13 +13,13 @@
 	* [Next / previous](#next--previous)
 	* [History](#history)
 	* [Add](#add)
-+ [Level 1](#level-1)
+* [Level 1](#level-1)
 	* [Switch](#switch)
 	* [Reorder](#reorder)
 	* [Rename](#rename)
 	* [Delete](#delete)
 	* [Copy & Move](#copy--move)
-+ [Level 2](#level-2)
+* [Level 2](#level-2)
 	* [Buffers](#buffers)
 	* [Tabs & windows](#tabs--windows)
 	* [Search for files](#search-for-files)
@@ -32,16 +32,16 @@
 	* [Command output buffer](#command-output-buffer)
 	* [Managing dedicated buffers](#managing-dedicated-buffers)
 	* [Layouts](#layouts)
-+ [Level 10](#level-10)
+* [Level 10](#level-10)
 	* [Maps table](#maps-table)
 	* [Excerpt of maps definition in centre.vim](#excerpt-of-maps-definition-in-centrevim)
 	* [Trouble with xterm & fixkey](#trouble-with-xterm--fixkey)
-+ [Level 20](#level-20)
-+ [Define your own maps](#define-your-own-maps)
-+ [Exhaustive list](#exhaustive-list)
+* [Level 20](#level-20)
+* [Define your own maps](#define-your-own-maps)
+* [Exhaustive list](#exhaustive-list)
 	* [In the menus](#in-the-menus)
 	* [Plugs](#plugs)
-+ [Other ideas](#other-ideas)
+* [Other ideas](#other-ideas)
 
 <!-- vim-markdown-toc -->
 
@@ -727,6 +727,8 @@ work in your setup :
 ~~~vim
 " index of locations in torus > circle > location format
 nmap <silent> <d-x>       <plug>(wheel-dedibuf-index)
+" index of locations, open in new tab
+nmap <silent> <d-cr>      <cmd>call wheel#vortex#helix('tab')<cr>
 
 " history
 nmap <silent> <d-h>       <plug>(wheel-dedibuf-history)
