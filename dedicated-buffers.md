@@ -2,44 +2,44 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Introduction](#introduction)
+* [Introduction](#introduction)
 	* [Help](#help)
 	* [Action](#action)
 	* [Reload](#reload)
 	* [Quit](#quit)
 	* [Recall](#recall)
 	* [Wrapping up things](#wrapping-up-things)
-+ [Selection](#selection)
-+ [Filtering](#filtering)
+* [Selection](#selection)
+* [Filtering](#filtering)
 	* [Going to filter line](#going-to-filter-line)
 	* [Reset filter](#reset-filter)
 	* [Update candidates](#update-candidates)
 	* [Movements](#movements)
 	* [Patterns](#patterns)
 	* [Special keywords](#special-keywords)
-+ [Input history](#input-history)
-+ [Preview](#preview)
+* [Input history](#input-history)
+* [Preview](#preview)
 	* [Follow mode](#follow-mode)
-+ [Folds](#folds)
+* [Folds](#folds)
 	* [Main menu](#main-menu)
 	* [Wheel tree](#wheel-tree)
 	* [Tabs & windows](#tabs--windows)
-+ [Non writable](#non-writable)
-+ [Writable](#writable)
+* [Non writable](#non-writable)
+* [Writable](#writable)
 	* [Confirmation before writing](#confirmation-before-writing)
 	* [Prompt](#prompt)
 	* [Filter](#filter)
 	* [Range](#range)
 	* [Pressed the wrong button ?](#pressed-the-wrong-button-)
-+ [Dedicated buffers ring](#dedicated-buffers-ring)
-+ [Layer ring](#layer-ring)
-+ [Menu](#menu)
+* [Dedicated buffers ring](#dedicated-buffers-ring)
+* [Layer ring](#layer-ring)
+* [Menu](#menu)
 	* [Action](#action-1)
 	* [Main menu](#main-menu-1)
 	* [Meta menu](#meta-menu)
-+ [Context menus](#context-menus)
+* [Context menus](#context-menus)
 	* [Navigation](#navigation)
-+ [Navigation](#navigation-1)
+* [Navigation](#navigation-1)
 	* [Writable dedicated buffers](#writable-dedicated-buffers)
 	* [Launching maps](#launching-maps)
 	* [Folding](#folding)
@@ -419,9 +419,9 @@ The available actions are grouped by themes and folded :
 - wheel status
 - save & load wheel file, session file
 - wheel navigation
-- native navigation
+- native (neo)vim navigation (buffer, tab, window, marker, jump, change, tag, ...)
 - organize wheel
-- organize native elements
+- organize native (neo)vim elements (tabs, windows, ...)
 - refactoring
 - search file
 - search inside file
