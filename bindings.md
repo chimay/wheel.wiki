@@ -316,6 +316,7 @@ Prompting functions :
 | Prefix + | With default prefix | Action                                |
 | -------- | ------------------- | ------------------------------------- |
 | `o`      | `<M-w>o`            | Occur : search lines in current file  |
+| `<C-o>`  | `<M-w><C-o>`        | Outline : folds, markdown, org mode   |
 
 Dedicated buffer :
 
