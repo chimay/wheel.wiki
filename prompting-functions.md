@@ -2,29 +2,29 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Switch](#switch)
-	* [Switch element in the wheel](#switch-element-in-the-wheel)
-	* [Switch buffer](#switch-buffer)
-	* [Switch in (neo)vim lists](#switch-in-neovim-lists)
-	* [Switch dedicated buffer](#switch-dedicated-buffer)
-	* [Switch layer in ring](#switch-layer-in-ring)
-+ [Search](#search)
-	* [Search file](#search-file)
-	* [Search inside file](#search-inside-file)
-+ [Add](#add)
-	* [Add a new torus](#add-a-new-torus)
-	* [Add a circle to the current torus](#add-a-circle-to-the-current-torus)
-	* [Add a location to the current circle](#add-a-location-to-the-current-circle)
-+ [Delete](#delete)
-+ [Rename](#rename)
-	* [Rename the current torus](#rename-the-current-torus)
-	* [Rename the current circle](#rename-the-current-circle)
-	* [Rename the current location](#rename-the-current-location)
-	* [Rename current location & file](#rename-current-location--file)
-+ [Rename](#rename-1)
-+ [Copy](#copy)
-+ [Move](#move)
-+ [Yank ring](#yank-ring)
+* [Switch](#switch)
+    * [Switch element in the wheel](#switch-element-in-the-wheel)
+    * [Switch buffer](#switch-buffer)
+    * [Switch in (neo)vim lists](#switch-in-neovim-lists)
+    * [Switch dedicated buffer](#switch-dedicated-buffer)
+    * [Switch layer in ring](#switch-layer-in-ring)
+* [Search](#search)
+    * [Search file](#search-file)
+    * [Search inside file](#search-inside-file)
+* [Add](#add)
+    * [Add a new torus](#add-a-new-torus)
+    * [Add a circle to the current torus](#add-a-circle-to-the-current-torus)
+    * [Add a location to the current circle](#add-a-location-to-the-current-circle)
+* [Delete](#delete)
+* [Rename](#rename)
+    * [Rename the current torus](#rename-the-current-torus)
+    * [Rename the current circle](#rename-the-current-circle)
+    * [Rename the current location](#rename-the-current-location)
+    * [Rename current location & file](#rename-current-location--file)
+* [Rename](#rename-1)
+* [Copy](#copy)
+* [Move](#move)
+* [Yank ring](#yank-ring)
 
 <!-- vim-markdown-toc -->
 
@@ -83,10 +83,11 @@ See also [layer ring](dedicated-buffers#layer-ring).
 # Search
 ## Search file
 
-| Function         | Completion list                     | Default binding |
-| ---------------- | ----------------------------------- | --------------- |
-| find file        | find file in current dir tree       | `<M-w>f`        |
-| mru file         | most recently used, non wheel files | `<M-w>u`        |
+| Function         | Completion list                           | Default binding |
+| ---------------- | ----------------------------------------- | --------------- |
+| find file        | find file in current dir tree             | `<M-w>f`        |
+| mru file         | most recently used, non wheel files       | `<M-w>u`        |
+| outline          | outline for folds, markdown, org, vimwiki | `<M-w><C-o>`    |
 
 ## Search inside file
 

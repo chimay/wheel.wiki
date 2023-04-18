@@ -6,41 +6,41 @@
 * [Prefix](#prefix)
 * [Mnemonic](#mnemonic)
 * [Level 0](#level-0)
-	* [Menus](#menus)
-	* [Info](#info)
-	* [Sync](#sync)
-	* [Read / Write file](#read--write-file)
-	* [Next / previous](#next--previous)
-	* [History](#history)
-	* [Add](#add)
+    * [Menus](#menus)
+    * [Info](#info)
+    * [Sync](#sync)
+    * [Read / Write file](#read--write-file)
+    * [Next / previous](#next--previous)
+    * [History](#history)
+    * [Add](#add)
 * [Level 1](#level-1)
-	* [Switch](#switch)
-	* [Reorder](#reorder)
-	* [Rename](#rename)
-	* [Delete](#delete)
-	* [Copy & Move](#copy--move)
+    * [Switch](#switch)
+    * [Reorder](#reorder)
+    * [Rename](#rename)
+    * [Delete](#delete)
+    * [Copy & Move](#copy--move)
 * [Level 2](#level-2)
-	* [Buffers](#buffers)
-	* [Tabs & windows](#tabs--windows)
-	* [Search for files](#search-for-files)
-	* [Search inside files](#search-inside-files)
-	* [(Neo)vim lists](#neovim-lists)
-	* [Reorganizing buffers](#reorganizing-buffers)
-	* [Narrow](#narrow)
-	* [Yank ring](#yank-ring)
-	* [Undo](#undo)
-	* [Command output buffer](#command-output-buffer)
-	* [Managing dedicated buffers](#managing-dedicated-buffers)
-	* [Layouts](#layouts)
+    * [Buffers](#buffers)
+    * [Tabs & windows](#tabs--windows)
+    * [Search for files](#search-for-files)
+    * [Search inside files](#search-inside-files)
+    * [(Neo)vim lists](#neovim-lists)
+    * [Reorganizing buffers](#reorganizing-buffers)
+    * [Narrow](#narrow)
+    * [Yank ring](#yank-ring)
+    * [Undo](#undo)
+    * [Command output buffer](#command-output-buffer)
+    * [Managing dedicated buffers](#managing-dedicated-buffers)
+    * [Layouts](#layouts)
 * [Level 10](#level-10)
-	* [Maps table](#maps-table)
-	* [Excerpt of maps definition in centre.vim](#excerpt-of-maps-definition-in-centrevim)
-	* [Trouble with xterm & fixkey](#trouble-with-xterm--fixkey)
+    * [Maps table](#maps-table)
+    * [Excerpt of maps definition in centre.vim](#excerpt-of-maps-definition-in-centrevim)
+    * [Trouble with xterm & fixkey](#trouble-with-xterm--fixkey)
 * [Level 20](#level-20)
 * [Define your own maps](#define-your-own-maps)
 * [Exhaustive list](#exhaustive-list)
-	* [In the menus](#in-the-menus)
-	* [Plugs](#plugs)
+    * [In the menus](#in-the-menus)
+    * [Plugs](#plugs)
 * [Other ideas](#other-ideas)
 
 <!-- vim-markdown-toc -->
@@ -323,7 +323,7 @@ Dedicated buffer :
 | -------- | ------------------- | ------------------------------------- |
 | `<M-o>`  | `<M-w><M-o>`        | Occur : search lines in current file  |
 | `g`      | `<M-w>g`            | Search in circle files with grep      |
-| `<C-o>`  | `<M-w><C-o>`        | Outline : folds, markdown, org mode   |
+| `<S-o>`  | `<M-w><S-o>`        | Outline : folds, markdown, org mode   |
 
 ## (Neo)vim lists
 
@@ -637,7 +637,8 @@ exe nmap '<m-l>          <plug>(wheel-dedibuf-locate)'
 exe nmap '<m-o>          <plug>(wheel-prompt-occur)'
 exe nmap '<m-c-o>        <plug>(wheel-dedibuf-occur)'
 exe nmap '<m-g>          <plug>(wheel-dedibuf-grep)'
-exe nmap '<m-s-o>        <plug>(wheel-dedibuf-outline)'
+exe nmap '<m-s-o>        <plug>(wheel-prompt-outline)'
+exe nmap '<c-s-o>        <plug>(wheel-dedibuf-outline)'
 " ---- yank ring
 exe nmap '<m-y>          <plug>(wheel-prompt-yank-plain-linewise-after)'
 exe nmap '<m-p>          <plug>(wheel-prompt-yank-plain-charwise-after)'
