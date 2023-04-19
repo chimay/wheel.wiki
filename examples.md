@@ -66,7 +66,6 @@ You can of course reuse the `shell` group for later refactoring.
 Simply use the `:global` command in invert mode `:vglobal` (|:v| in
 short form) in combination with `:substitute` :
 
-SEARCH AND REPLACE WITH NARROW CIRCLE    *wheel-examples-search-replace-narrow*
 ```vim
 :v/my_file/s/old_var_name/new_var_name/g
 ```
