@@ -201,6 +201,8 @@ without the `l:` prefix :
 ```vim
 let var = 1
 let box = 2
+echo 'var from outide : ' var
+echo 'box from outside : ' box
 fun! Locals ()
 	let var = 3
 	let l:box = 4
@@ -209,8 +211,8 @@ fun! Locals ()
 	echo 'box from inside : ' box
 endfun
 call Locals ()
-echo 'var : ' var
-echo 'box : ' box
+echo 'var from outide : ' var
+echo 'box from outside : ' box
 ```
 
 The `l:` can sometimes be useful however, for instance to avoid
@@ -655,6 +657,13 @@ echo &l:modifiable
 ```
 
 See also `setglobal`, `setlocal` and `let-&`.
+
+
+Don't confuse :
+
+- the buffer local `l:` prefix in options
+- the function local `l:` prefix in variables
+- the buffer local `b:` prefix in variables
 
 # File system
 ## Test

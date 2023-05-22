@@ -51,6 +51,19 @@ For example, if you have the completion list `small flower`, `big flower`,
 - the patterns `all !ower` will narrow down to `small fruit`
 - the patterns `al|owe` will narrow down to `small flower`, `small fruit`, `big flower`
 
+## Vowels
+
+If `g:wheel_config.completion.vocalize` is greater than 0, the plugin adds
+vowels patterns between the chars you enter, to enable a kind of vowels-fuzzy
+completion.
+
+This way, if you have the completion list `profile`, `proof`, `wheel`
+and `organize` :
+
+- the pattern `prf` will narrow down to `profile`, `proof`
+- the pattern `hl` will narrow down to `wheel`
+- the pattern `gn` will narrow down to `organize`
+
 ## Builtin patterns
 
 All builtin patterns remain available.
