@@ -475,13 +475,13 @@ highlight WheelStatusLine guifg=#5b3c11 guibg=#0 gui=bold,reverse
 You can ask wheel to print one-line messages when possible :
 
 ```vim
-let g:wheel_config.display.dedibuf = 'one-line'
+let g:wheel_config.display.dedibuf_msg = 'one-line'
 ```
 
 or to accept multi-line messages :
 
 ```vim
-let g:wheel_config.display.dedibuf = 'multi-line'
+let g:wheel_config.display.dedibuf_msg = 'multi-line'
 ```
 
 Default : `one-line`
@@ -659,7 +659,7 @@ let g:wheel_config.frecency.penalty = 1
 " Mandala & leaf status in statusline ?
 let g:wheel_config.display.statusline = 1
 " Wheel messages : one-line or multi-line
-let g:wheel_config.display.dedibuf = 'one-line'
+let g:wheel_config.display.dedibuf_msg = 'one-line'
 " Filter prompt in dedicated buffers
 "let g:wheel_config.display.prompt = 'wheel $ '
 "let g:wheel_config.display.prompt_writable = 'wheel # '
