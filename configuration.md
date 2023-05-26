@@ -2,46 +2,47 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Vim options](#vim-options)
-+ [Dictionary](#dictionary)
-+ [File](#file)
-	* [Default](#default)
-+ [Autoread](#autoread)
-+ [Autowrite](#autowrite)
-+ [Session file](#session-file)
-	* [Default](#default-1)
-+ [Autoread session](#autoread-session)
-+ [Autowrite session](#autowrite-session)
-+ [Backups](#backups)
-+ [Mappings](#mappings)
-+ [Prefix](#prefix)
-+ [Auto chdir project](#auto-chdir-project)
-	* [Deprecated](#deprecated)
-+ [Project markers](#project-markers)
-+ [Locate database](#locate-database)
-+ [Grep ex command](#grep-ex-command)
-+ [Max number of elements in history](#max-number-of-elements-in-history)
-+ [Max number of elements in input history](#max-number-of-elements-in-input-history)
-+ [Max number of elements in mru](#max-number-of-elements-in-mru)
-+ [Max number of elements in yank ring](#max-number-of-elements-in-yank-ring)
-+ [Maximum number of lines of a yank](#maximum-number-of-lines-of-a-yank)
-+ [Maximum size of a yank](#maximum-size-of-a-yank)
-+ [Max layers in dedicated buffers](#max-layers-in-dedicated-buffers)
-+ [Max number of tabs](#max-number-of-tabs)
-+ [Max number or horizontal splits](#max-number-or-horizontal-splits)
-+ [Max number or vertical splits](#max-number-or-vertical-splits)
-+ [Frecency](#frecency)
-	* [Default](#default-2)
-+ [Statusline in dedicated buffers](#statusline-in-dedicated-buffers)
-+ [Messages](#messages)
-+ [Filter prompt in dedicated buffers](#filter-prompt-in-dedicated-buffers)
-+ [Selection marker](#selection-marker)
-+ [Signs](#signs)
-+ [Tabline](#tabline)
-	* [Text](#text)
-	* [Gui tabs of gvim](#gui-tabs-of-gvim)
-	* [Gui tabs of nvim-qt](#gui-tabs-of-nvim-qt)
-+ [Example](#example)
+* [Vim options](#vim-options)
+* [Dictionary](#dictionary)
+* [File](#file)
+    * [Default](#default)
+* [Autoread](#autoread)
+* [Autowrite](#autowrite)
+* [Session file](#session-file)
+    * [Default](#default-1)
+* [Autoread session](#autoread-session)
+* [Autowrite session](#autowrite-session)
+* [Backups](#backups)
+* [Mappings](#mappings)
+* [Prefix](#prefix)
+* [Auto chdir project](#auto-chdir-project)
+    * [Deprecated](#deprecated)
+* [Project markers](#project-markers)
+* [Locate database](#locate-database)
+* [Grep ex command](#grep-ex-command)
+* [Max number of elements in history](#max-number-of-elements-in-history)
+* [Max number of elements in input history](#max-number-of-elements-in-input-history)
+* [Max number of elements in mru](#max-number-of-elements-in-mru)
+* [Max number of elements in yank ring](#max-number-of-elements-in-yank-ring)
+* [Maximum number of lines of a yank](#maximum-number-of-lines-of-a-yank)
+* [Maximum size of a yank](#maximum-size-of-a-yank)
+* [Max layers in dedicated buffers](#max-layers-in-dedicated-buffers)
+* [Max number of tabs](#max-number-of-tabs)
+* [Max number or horizontal splits](#max-number-or-horizontal-splits)
+* [Max number or vertical splits](#max-number-or-vertical-splits)
+* [Completion](#completion)
+* [Frecency](#frecency)
+    * [Default](#default-2)
+* [Statusline in dedicated buffers](#statusline-in-dedicated-buffers)
+* [Messages](#messages)
+* [Filter prompt in dedicated buffers](#filter-prompt-in-dedicated-buffers)
+* [Selection marker](#selection-marker)
+* [Signs](#signs)
+* [Tabline](#tabline)
+    * [Text](#text)
+    * [Gui tabs of gvim](#gui-tabs-of-gvim)
+    * [Gui tabs of nvim-qt](#gui-tabs-of-nvim-qt)
+* [Example](#example)
 
 <!-- vim-markdown-toc -->
 
@@ -393,6 +394,36 @@ let g:wheel_config.maxim.vertical = 4
 
 Default : 4
 
+# Completion
+
+To enable a kind of fuzzy-vowels completion :
+
+```vim
+let g:wheel_config.completion.vocalize = 1
+```
+
+Default : 0
+
+To enable a kind of fuzzy-word completion : >
+
+```vim
+ let g:wheel_config.completion.wordize = 1
+```
+
+Overrrides `g:wheel_config.completion.vocalize`.
+
+Default : 0
+
+To enable full fuzzy completion : >
+
+```vim
+ let g:wheel_config.completion.fuzzy = 1
+```
+
+Overrrides vocalize and wordize settings.
+
+Default : 0
+
 # Frecency
 
 The frecency (frequent & recent) algorithm is very simple :
@@ -444,13 +475,13 @@ highlight WheelStatusLine guifg=#5b3c11 guibg=#0 gui=bold,reverse
 You can ask wheel to print one-line messages when possible :
 
 ```vim
-let g:wheel_config.display.message = 'one-line'
+let g:wheel_config.display.dedibuf = 'one-line'
 ```
 
 or to accept multi-line messages :
 
 ```vim
-let g:wheel_config.display.message = 'multi-line'
+let g:wheel_config.display.dedibuf = 'multi-line'
 ```
 
 Default : `one-line`
@@ -628,7 +659,7 @@ let g:wheel_config.frecency.penalty = 1
 " Mandala & leaf status in statusline ?
 let g:wheel_config.display.statusline = 1
 " Wheel messages : one-line or multi-line
-let g:wheel_config.display.message = 'one-line'
+let g:wheel_config.display.dedibuf = 'one-line'
 " Filter prompt in dedicated buffers
 "let g:wheel_config.display.prompt = 'wheel $ '
 "let g:wheel_config.display.prompt_writable = 'wheel # '

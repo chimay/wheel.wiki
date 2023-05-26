@@ -78,10 +78,24 @@ and `organize` :
 
 Kind of a step between classic & full fuzzy completion.
 
+# Word fuzzy
+
+If `g:wheel_config.completion.wordize` is greater than 0, the plugin
+adds word-characterss patterns between the chars you enter, to enable
+a kind of word-fuzzy completion.
+
+This way, if you have the completion list `profile`, `proof`, `wheel`
+and `organize` :
+
+- the pattern `pof` will narrow down to `profile`, `proof`
+- the pattern `we` will narrow down to `wheel`
+- the pattern `oai` will narrow down to `organize`
+
 # Fuzzy
 
 If `g:wheel_config.completion.fuzzy` is greater than 0, a full fuzzy
-completion is enabled.
+completion is enabled, using `matchfuzzy()`. Beware that the or `|` operator
+is not available in this mode.
 
 # File completion
 
