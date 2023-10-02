@@ -88,8 +88,6 @@ File to save or load the wheel :
 let g:wheel_config.file = '~/.local/share/wheel/auto.vim'
 ~~~
 
-Note that the directory `~/.local/share/wheel` must exist.
-
 It is highly recommended to define this file and regularly save it,
 either manually or automatically, using the autowrite config.
 
@@ -130,6 +128,24 @@ autocmd VimLeave * call wheel#void#exit()
 
 Default : 0
 
+# Session directory
+
+Wheel can save your tabs & windows layout in session files.
+
+You can have as many session files as you want, they will be stored in
+a session directory.
+
+Directory where your sessions will be saved :
+
+~~~vim
+let g:wheel_config.session_dir = '~/.local/share/wheel'
+~~~
+
+## Default
+
+- vim : '~/.vim/wheel'
+- nvim : '~/.local/share/nvim/wheel'
+
 # Session file
 
 Wheel can save your tabs & windows layout in a session file.
@@ -139,8 +155,6 @@ File to save or load the session :
 ~~~vim
 let g:wheel_config.session_file = '~/.local/share/wheel/session.vim'
 ~~~
-
-Note that the directory `~/.local/share/wheel` must exist.
 
 You can define this file and regularly save it, either manually or
 automatically, using the autowrite_session config.
