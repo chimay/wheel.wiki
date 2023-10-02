@@ -145,8 +145,8 @@ let g:wheel_config.session_dir = '~/.local/share/wheel'
 
 ## Default
 
-- vim : '~/.vim/wheel'
-- nvim : '~/.local/share/nvim/wheel'
+- vim : '~/.vim/wheel/session'
+- nvim : '~/.local/share/nvim/wheel/session'
 
 # Session file
 
@@ -161,8 +161,8 @@ automatically, using the autowrite_session config.
 
 ## Default
 
-- vim : '~/.vim/wheel/session.vim'
-- nvim : '~/.local/share/nvim/wheel/session.vim'
+- vim : '~/.vim/wheel/session/default.vim'
+- nvim : '~/.local/share/nvim/wheel/session/default.vim'
 
 # Autoread session
 
