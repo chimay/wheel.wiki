@@ -153,7 +153,7 @@ let g:wheel_config.session_dir = '~/.local/share/wheel'
 File to save or load the default session :
 
 ~~~vim
-let g:wheel_config.session_file = '~/.local/share/wheel/session.vim'
+let g:wheel_config.session_file = '~/.local/share/wheel/layout.vim'
 ~~~
 
 You can define this file and regularly save it, either manually or
