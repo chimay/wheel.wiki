@@ -150,9 +150,7 @@ let g:wheel_config.session_dir = '~/.local/share/wheel'
 
 # Session file
 
-Wheel can save your tabs & windows layout in a session file.
-
-File to save or load the session :
+File to save or load the default session :
 
 ~~~vim
 let g:wheel_config.session_file = '~/.local/share/wheel/session.vim'
@@ -168,7 +166,7 @@ automatically, using the autowrite_session config.
 
 # Autoread session
 
-Auto read session file on startup if non null :
+Auto read default session file on startup if non null :
 
 ~~~vim
 let g:wheel_config.autoread_session = 1
@@ -184,7 +182,7 @@ Default : 0
 
 # Autowrite session
 
-Auto write session file on exit if non null :
+Auto write default session file on exit if non null :
 
 ~~~vim
 let g:wheel_config.autowrite_session = 1
