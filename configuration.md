@@ -180,8 +180,8 @@ wheel, either manually or automatically, using the autowrite config.
 
 ## Default
 
-- vim : '~/.vim/wheel'
-- nvim : '~/.local/share/nvim/wheel'
+- vim : `~/.vim/wheel`
+- nvim : `~/.local/share/nvim/wheel`
 
 # Wheel name
 
@@ -242,8 +242,8 @@ Folder where your sessions will be saved :
 
 ## Default
 
-- vim : '~/.vim/wheel/session'
-- nvim : '~/.local/share/nvim/wheel/session'
+- vim : `~/.vim/wheel/session`
+- nvim : `~/.local/share/nvim/wheel/session`
 
 # Session name
 
