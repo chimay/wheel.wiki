@@ -247,8 +247,7 @@ Name for the default session file :
 let g:wheel_config.storage.session.name = 'session.vim'
 ~~~
 
-You can define this file and regularly save it, either manually or
-automatically, using the autowrite_session config.
+This file will be located in `g:wheel_config.storage.session.folder`
 
 Default : 'session.vim'
 
