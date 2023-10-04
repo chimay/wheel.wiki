@@ -151,7 +151,7 @@ Default : `'.git'`
 
 # Auto chdir project
 
-Try to change directory to project root if > 0 : >
+Try to change directory to project root if > 0 :
 
 ```vim
     let g:wheel_config.project.auto_chdir = 1
@@ -169,7 +169,7 @@ The plugin can save your wheel catégories & groups in wheel files.
 You can have as many wheel files as you want, they will be stored in
 a wheel folder.
 
-Folder where your wheels will be saved : >
+Folder where your wheels will be saved :
 
 ~~~vim
     let g:wheel_config.storage.wheel.folder = '~/.local/share/wheel'
@@ -185,7 +185,7 @@ wheel, either manually or automatically, using the autowrite config.
 
 # Wheel name
 
-Name for the default wheel file : >
+Name for the default wheel file :
 
 ~~~vim
   let g:wheel_config.storage.wheel.name = 'wheel.vim'
@@ -427,7 +427,7 @@ let g:wheel_config.completion.vocalize = 1
 
 Default : 0
 
-To enable a kind of fuzzy-word completion : >
+To enable a kind of fuzzy-word completion :
 
 ```vim
  let g:wheel_config.completion.wordize = 1
@@ -437,7 +437,7 @@ Overrrides `g:wheel_config.completion.vocalize`.
 
 Default : 0
 
-To enable full fuzzy completion : >
+To enable full fuzzy completion :
 
 ```vim
  let g:wheel_config.completion.fuzzy = 1
@@ -538,7 +538,7 @@ Default : '☈ '
 
 # Selection marker
 
-You can customize the selection marker in dedicated buffers : >
+You can customize the selection marker in dedicated buffers :
 
 ```vim
 let g:wheel_config.display.selection = '-> '

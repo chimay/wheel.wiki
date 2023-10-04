@@ -2,17 +2,17 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Prefix](#prefix)
-+ [One map to ring them all](#one-map-to-ring-them-all)
-+ [One command to launch them all](#one-command-to-launch-them-all)
-+ [First circles](#first-circles)
-	* [Adding quicker](#adding-quicker)
-+ [Moving around](#moving-around)
-	* [Cycling](#cycling)
-	* [Switching](#switching)
-	* [Switching using a dedicated buffer](#switching-using-a-dedicated-buffer)
-+ [Alternate : square the circle](#alternate--square-the-circle)
-+ [Tags](#tags)
+* [Prefix](#prefix)
+* [One map to ring them all](#one-map-to-ring-them-all)
+* [One command to launch them all](#one-command-to-launch-them-all)
+* [First circles](#first-circles)
+  * [Adding quicker](#adding-quicker)
+* [Moving around](#moving-around)
+  * [Cycling](#cycling)
+  * [Switching](#switching)
+  * [Switching using a dedicated buffer](#switching-using-a-dedicated-buffer)
+* [Alternate : square the circle](#alternate--square-the-circle)
+* [Tags](#tags)
 
 <!-- vim-markdown-toc -->
 
