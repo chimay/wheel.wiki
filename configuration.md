@@ -75,10 +75,16 @@ Customization is done using the `g:wheel_config` dictionary. You must
 first initialize it :
 
 ~~~vim
-let g:wheel_config              = {}
-let g:wheel_config.maxim        = {}
-let g:wheel_config.display      = {}
-let g:wheel_config.display.sign = {}
+let g:wheel_config                 = {}
+let g:wheel_config.project         = {}
+let g:wheel_config.storage         = {}
+let g:wheel_config.storage.wheel   = {}
+let g:wheel_config.storage.session = {}
+let g:wheel_config.maxim           = {}
+let g:wheel_config.completion      = {}
+let g:wheel_config.frecency        = {}
+let g:wheel_config.display         = {}
+let g:wheel_config.display.sign    = {}
 ~~~
 
 # Mappings
