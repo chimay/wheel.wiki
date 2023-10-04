@@ -617,6 +617,7 @@ Here is an example of a complete configuration :
 if ! exists("g:wheel_loaded")
   " ---- DONT FORGET TO INITIALIZE DICTS BEFORE USING THEM
   let g:wheel_config                 = {}
+  let g:wheel_config.project         = {}
   let g:wheel_config.storage         = {}
   let g:wheel_config.storage.wheel   = {}
   let g:wheel_config.storage.session = {}
@@ -630,18 +631,19 @@ if ! exists("g:wheel_loaded")
   let g:wheel_config.mappings = 10
   " ---- Prefix for mappings
   let g:wheel_config.prefix = '<M-w>'
-  " ---- Auto cd to project root if > 0
-  let g:wheel_config.auto_chdir_project = 1
-  " ---- Marker of project root
-  "let g:wheel_config.project_markers = '.git'
-  "let g:wheel_config.project_markers = '.project-root'
-  " ---- List of markers
-  " ---- The project dir is found as soon as one marker is found in it
-  let g:wheel_config.project_markers = ['.git', '.project-root']
   " ---- Locate database ; default one if left empty
   let g:wheel_config.locate_db = '~/index/locate/home.db'
   " ---- Grep command : :grep or :vimpgrep
   let g:wheel_config.grep = 'grep'
+
+  " Marker of project root
+  "let g:wheel_config.project.markers = '.git'
+  "let g:wheel_config.project.markers = '.project-root'
+  " List of markers
+  " The project dir is found as soon as one marker is found in it
+  let g:wheel_config.project.markers = ['.hg' , '.git', '.project-root']
+  " Auto cd to project root if > 0
+  let g:wheel_config.project.auto_chdir = 1
 
   " The folder where toruses and circles will be stored and read
   let g:wheel_config.storage.wheel.folder = '~/.local/share/wheel'
@@ -687,6 +689,12 @@ if ! exists("g:wheel_loaded")
   let g:wheel_config.maxim.horizontal = 3
   " ---- Maximum number of vertical splits
   let g:wheel_config.maxim.vertical = 4
+
+  " ---- Completion
+  let g:wheel_config.completion.vocalize = 1
+  let g:wheel_config.completion.wordize = 1
+  let g:wheel_config.completion.fuzzy = 0
+  let g:wheel_config.completion.scores = 1
 
   " ---- Frecency
   let g:wheel_config.frecency.reward = 120
