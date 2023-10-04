@@ -182,7 +182,7 @@ wheel, either manually or automatically, using the autowrite config.
 Name for the default wheel file : >
 
 ~~~vim
-  let g:wheel_config.file = 'wheel.vim'
+  let g:wheel_config.storage.wheel.name = 'wheel.vim'
 ~~~
 
 This file will be located in `g:wheel_config.storage.wheel.folder`
