@@ -82,138 +82,6 @@ let g:wheel_config.display      = {}
 let g:wheel_config.display.sign = {}
 ~~~
 
-# File
-
-File to save or load the wheel :
-
-~~~vim
-let g:wheel_config.file = '~/.local/share/wheel/auto.vim'
-~~~
-
-It is highly recommended to define this file and regularly save it,
-either manually or automatically, using the autowrite config.
-
-## Default
-
-- vim : '~/.vim/wheel/wheel.vim'
-- nvim : '~/.local/share/nvim/wheel/wheel.vim'
-
-# Autoread
-
-Auto read wheel file on startup if non null :
-
-~~~vim
-let g:wheel_config.autoread = 1
-~~~
-
-To enable it, you need to add an autocommand on vim enter :
-
-~~~vim
-autocmd VimEnter * call wheel#void#init()
-~~~
-
-Default : 0
-
-# Autowrite
-
-Auto write wheel file on exit if non null :
-
-~~~vim
-let g:wheel_config.autowrite = 1
-~~~
-
-To enable it, you need to add an autocommand on vim leave :
-
-~~~vim
-autocmd VimLeave * call wheel#void#exit()
-~~~
-
-Default : 0
-
-# Session directory
-
-Wheel can save your tabs & windows layout in session files.
-
-You can have as many session files as you want, they will be stored in
-a session directory.
-
-Directory where your sessions will be saved :
-
-~~~vim
-let g:wheel_config.session_dir = '~/.local/share/wheel'
-~~~
-
-## Default
-
-- vim : '~/.vim/wheel/session'
-- nvim : '~/.local/share/nvim/wheel/session'
-
-# Session file
-
-File to save or load the default session :
-
-~~~vim
-let g:wheel_config.session_file = '~/.local/share/wheel/layout.vim'
-~~~
-
-You can define this file and regularly save it, either manually or
-automatically, using the autowrite_session config.
-
-## Default
-
-- vim : '~/.vim/wheel/session/default.vim'
-- nvim : '~/.local/share/nvim/wheel/session/default.vim'
-
-# Autoread session
-
-Auto read current or default session file on startup if non null :
-
-~~~vim
-let g:wheel_config.autoread_session = 1
-~~~
-
-To enable it, you need to add an autocommand on vim enter :
-
-~~~vim
-autocmd VimEnter * call wheel#void#init()
-~~~
-
-Default : 0
-
-# Autowrite session
-
-Auto write current or default session file on exit if non null :
-
-~~~vim
-let g:wheel_config.autowrite_session = 1
-~~~
-
-To enable it, you need to add an autocommand on vim leave :
-
-~~~vim
-    autocmd VimLeave * call wheel#void#exit()
-~~~
-
-Default : 0
-
-# Backups
-
-Number of backup for wheel & session files :
-
-~~~vim
-let g:wheel_config.backups = 3
-~~~
-
-Assuming your wheel file is `auto.vim`, the backups will be named
-`auto.vim.1`, `auto.vim.2`, `auto.vim.3`, and so on.
-
-Also used for the session file.
-
-It is recommended to use backups, in case things get messed up
-accidentally.
-
-Default : 3
-
 # Mappings
 
 Determine how many default mappings are available :
@@ -239,41 +107,6 @@ for more information.
 
 Default : `<M-w>`
 
-# Auto chdir project
-
-Try to change directory to project root if > 0 :
-
-```vim
-let g:wheel_config.auto_chdir_project = 1
-```
-
-To find the right folder, the plugin looks at files or dirs listed in
-`g:wheel_config.project_markers`, see below.
-
-Default : 0
-
-## Deprecated
-
-This variable replace the deprecated one :
-
-```vim
-g:wheel_config.cd_project
-```
-
-Automatic conversion is made if dedected at (neo)vim start.
-
-# Project markers
-
-File(s) or directories(s) marking a project root. Can take a string or
-list value. :
-
-~~~vim
-let g:wheel_config.project_markers = '.git'
-let g:wheel_config.project_markers = ['.git', '.my-project-root']
-~~~
-
-Default : `'.git'`
-
 # Locate database
 
 If you want to use a custom database when using `locate` :
@@ -295,6 +128,178 @@ let g:wheel_config.grep = 'grep'
 ~~~
 
 Default : internal vimgrep, in case external grep is not available.
+
+# Project markers
+
+File(s) or directories(s) marking a project root. Can take a string or
+list value. :
+
+~~~vim
+    let g:wheel_config.project.markers = '.git'
+    let g:wheel_config.project.markers = ['.git', '.my-project-root']
+~~~
+
+If a list is given, the project directory is found as soon as one marker
+of the list is found in it
+
+Default : `'.git'`
+
+# Auto chdir project
+
+Try to change directory to project root if > 0 : >
+
+```vim
+    let g:wheel_config.project.auto_chdir = 1
+```
+
+To find the right folder, the plugin looks at files or dirs listed in
+`g:wheel_config.project_markers`.
+
+Default : 0
+
+# Wheel folder
+
+The plugin can save your wheel catégories & groups in wheel files.
+
+You can have as many wheel files as you want, they will be stored in
+a wheel folder.
+
+Folder where your wheels will be saved : >
+
+~~~vim
+    let g:wheel_config.storage.wheel.folder = '~/.local/share/wheel'
+~~~
+
+It is highly recommended to define this folder and regularly save the
+wheel, either manually or automatically, using the autowrite config.
+
+## Default
+
+- vim : '~/.vim/wheel'
+- nvim : '~/.local/share/nvim/wheel'
+
+# Wheel name
+
+Name for the default wheel file : >
+
+~~~vim
+  let g:wheel_config.file = 'wheel.vim'
+~~~
+
+This file will be located in `g:wheel_config.storage.wheel.folder`
+
+Default : `wheel.vim`
+
+# Autoread wheel
+
+Auto read wheel file on startup if non null :
+
+~~~vim
+let g:wheel_config.storage.wheel.autoread = 1
+~~~
+
+To enable it, you need to add an autocommand on vim enter :
+
+~~~vim
+autocmd VimEnter * call wheel#void#init()
+~~~
+
+Default : 0
+
+# Autowrite wheel
+
+Auto write wheel file on exit if non null :
+
+~~~vim
+let g:wheel_config.storage.wheel.autowrite = 1
+~~~
+
+To enable it, you need to add an autocommand on vim leave :
+
+~~~vim
+autocmd VimLeave * call wheel#void#exit()
+~~~
+
+Default : 0
+
+# Session folder
+
+Wheel can save your tabs & windows layout in session files.
+
+You can have as many session files as you want, they will be stored in
+a session folder.
+
+Folder where your sessions will be saved :
+
+~~~vim
+    let g:wheel_config.storage.session.folder = '~/.local/share/wheel/session'
+~~~
+
+## Default
+
+- vim : '~/.vim/wheel/session'
+- nvim : '~/.local/share/nvim/wheel/session'
+
+# Session name
+
+Name for the default session file :
+
+~~~vim
+let g:wheel_config.storage.session.name = 'session.vim'
+~~~
+
+You can define this file and regularly save it, either manually or
+automatically, using the autowrite_session config.
+
+Default : 'session.vim'
+
+# Autoread session
+
+Auto read current or default session file on startup if non null :
+
+~~~vim
+let g:wheel_config.storage.session.autoread = 1
+~~~
+
+To enable it, you need to add an autocommand on vim enter :
+
+~~~vim
+autocmd VimEnter * call wheel#void#init()
+~~~
+
+Default : 0
+
+# Autowrite session
+
+Auto write current or default session file on exit if non null :
+
+~~~vim
+let g:wheel_config.storage.session.autowrite = 1
+~~~
+
+To enable it, you need to add an autocommand on vim leave :
+
+~~~vim
+    autocmd VimLeave * call wheel#void#exit()
+~~~
+
+Default : 0
+
+# Backups
+
+Number of backup for wheel & session files :
+
+~~~vim
+let g:wheel_config.storage.backups = 3
+~~~
+
+Assuming your wheel file is `wheel.vim`, the backups will be named
+`wheel.vim.1`, `wheel.vim.2`, `wheel.vim.3`, and so on.
+
+It is recommended to use backups, in case things get messed up
+accidentally.
+
+Default : 3
 
 # Max number of elements in history
 
@@ -613,28 +618,16 @@ Here is an example of a complete configuration :
 ~~~vim
 if ! exists("g:wheel_loaded")
   " ---- DONT FORGET TO INITIALIZE DICTS BEFORE USING THEM
-  let g:wheel_config              = {}
-  let g:wheel_config.maxim        = {}
-  let g:wheel_config.frecency     = {}
-  let g:wheel_config.display      = {}
-  let g:wheel_config.display.sign = {}
+  let g:wheel_config                 = {}
+  let g:wheel_config.storage         = {}
+  let g:wheel_config.storage.wheel   = {}
+  let g:wheel_config.storage.session = {}
+  let g:wheel_config.maxim           = {}
+  let g:wheel_config.completion      = {}
+  let g:wheel_config.frecency        = {}
+  let g:wheel_config.display         = {}
+  let g:wheel_config.display.sign    = {}
 
-  " ---- The file where toruses and circles will be stored and read
-  let g:wheel_config.file = '~/.local/share/wheel/auto.vim'
-  " ---- Auto read wheel file on startup if > 0
-  let g:wheel_config.autoread = 1
-  " ---- Auto write wheel file on exit if > 0
-  let g:wheel_config.autowrite = 1
-  " ---- The directory where sessions will be stored and read
-  let g:wheel_config.session_dir = '~/.local/share/wheel/session'
-  " ---- The file where default session will be stored and read
-  let g:wheel_config.session_file = '~/.local/share/wheel/session/layout.vim'
-  " ---- Auto read current of default session file on startup if > 0
-  let g:wheel_config.autoread_session = 1
-  " ---- Auto write current of default session file on exit if > 0
-  let g:wheel_config.autowrite_session = 1
-  " ---- Number of backups for wheel & session files
-  let g:wheel_config.backups = 5
   " ---- The bigger it is, the more mappings available
   let g:wheel_config.mappings = 10
   " ---- Prefix for mappings
@@ -651,6 +644,25 @@ if ! exists("g:wheel_loaded")
   let g:wheel_config.locate_db = '~/index/locate/home.db'
   " ---- Grep command : :grep or :vimpgrep
   let g:wheel_config.grep = 'grep'
+
+  " The folder where toruses and circles will be stored and read
+  let g:wheel_config.storage.wheel.folder = '~/.local/share/wheel'
+  " Name of the default wheel file
+  let g:wheel_config.storage.wheel.name = 'wheel.vim'
+  " Auto read wheel file on startup if > 0
+  let g:wheel_config.storage.wheel.autoread = 1
+  " Auto write wheel file on exit if > 0
+  let g:wheel_config.storage.wheel.autowrite = 1
+  " The folder where sessions will be stored and read
+  let g:wheel_config.storage.session.folder = '~/.local/share/wheel/session'
+  " Name of the default session file
+  let g:wheel_config.storage.session.name = 'session.vim'
+  " Auto read default session file on startup if > 0
+  let g:wheel_config.storage.session.autoread = 1
+  " Auto write default session file on exit if > 0
+  let g:wheel_config.storage.session.autowrite = 1
+  " Number of backups for wheel & session files
+  let g:wheel_config.storage.backups = 5
 
   " ---- Maximum number of elements in history
   let g:wheel_config.maxim.history = 400
