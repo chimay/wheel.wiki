@@ -285,7 +285,7 @@ Default : 0
 
 # Backups
 
-Number of backup for wheel & session files :
+Number of backups for wheel & session files :
 
 ~~~vim
 let g:wheel_config.storage.backups = 3
