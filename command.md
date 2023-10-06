@@ -2,17 +2,21 @@
 
 <!-- vim-markdown-toc GFM -->
 
-+ [Meta command](#meta-command)
-+ [Wheel status](#wheel-status)
-+ [Straight navigation](#straight-navigation)
-	* [History](#history)
-+ [Read and write](#read-and-write)
-+ [Prompt](#prompt)
-+ [Dedicated buffers](#dedicated-buffers)
-+ [Batch](#batch)
-+ [Autogroup](#autogroup)
-+ [Dics operation](#dics-operation)
-+ [Wheel tree in disc](#wheel-tree-in-disc)
+* [Meta command](#meta-command)
+* [Wheel status](#wheel-status)
+* [Straight navigation](#straight-navigation)
+  * [History](#history)
+* [Prompt](#prompt)
+* [Read and write](#read-and-write)
+  * [Load wheel from file](#load-wheel-from-file)
+  * [Save wheel in file](#save-wheel-in-file)
+  * [Load session from file](#load-session-from-file)
+  * [Save session in file](#save-session-in-file)
+* [Dedicated buffers](#dedicated-buffers)
+* [Batch](#batch)
+* [Autogroup](#autogroup)
+* [Dics operation](#dics-operation)
+* [Wheel tree in disc](#wheel-tree-in-disc)
 
 <!-- vim-markdown-toc -->
 
@@ -116,32 +120,6 @@ Find closest location in wheel matching current file & cursor
 	Go to older location in same torus
 ```
 
-# Read and write
-
-```vim
-:Wheel read
-```
-
-Load wheel from file
-
-```vim
-:Wheel write
-```
-
-Save wheel in file
-
-```vim
-:Wheel read-session
-```
-
-Load session from file
-
-```vim
-:Wheel write-session
-```
-
-Save session in file
-
 # Prompt
 
 ```vim
@@ -154,6 +132,56 @@ Launch prompting function given by action. Examples :
 :Wheel prompt location
 :Wheel prompt history
 ```
+
+# Read and write
+
+## Load wheel from file
+
+```vim
+:Wheel prompt read-wheel
+```
+
+The plugin will ask you the file name.
+
+- File completion in `g:wheel_config.storage.wheel.folder` is available.
+- Leaving empty choose the [file] under brackets.
+- Inserting `=` choose `g:wheel_config.storage.wheel.name`.
+
+## Save wheel in file
+
+```vim
+:Wheel prompt write-wheel
+```
+
+The plugin will ask you the file name.
+
+- File completion in `g:wheel_config.storage.wheel.folder` is available.
+- Leaving empty choose the [file] under brackets.
+- Inserting `=` choose `g:wheel_config.storage.wheel.name`.
+
+## Load session from file
+
+```vim
+:Wheel prompt read-session
+```
+
+The plugin will ask you the file name.
+
+- File completion in `g:wheel_config.storage.wheel.folder` is available.
+- Leaving empty choose the [file] under brackets.
+- Inserting `=` choose `g:wheel_config.storage.session.name`.
+
+## Save session in file
+
+```vim
+:Wheel prompt write-session
+```
+
+The plugin will ask you the file name.
+
+- File completion in `g:wheel_config.storage.wheel.folder` is available.
+- Leaving empty choose the [file] under brackets.
+- Inserting `=` choose `g:wheel_config.storage.session.name`.
 
 # Dedicated buffers
 
