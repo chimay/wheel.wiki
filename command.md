@@ -145,7 +145,7 @@ The plugin will ask you the file name.
 
 - File completion in `g:wheel_config.storage.wheel.folder` is available.
 - Leaving empty choose the [file] under brackets.
-- Inserting `=` choose `g:wheel_config.storage.wheel.name`.
+- Inserting the special value `=` choose `g:wheel_config.storage.wheel.name`.
 
 ## Save wheel in file
 
@@ -157,7 +157,7 @@ The plugin will ask you the file name.
 
 - File completion in `g:wheel_config.storage.wheel.folder` is available.
 - Leaving empty choose the [file] under brackets.
-- Inserting `=` choose `g:wheel_config.storage.wheel.name`.
+- Inserting the special value `=` choose `g:wheel_config.storage.wheel.name`.
 
 ## Load session from file
 
@@ -169,7 +169,7 @@ The plugin will ask you the file name.
 
 - File completion in `g:wheel_config.storage.wheel.folder` is available.
 - Leaving empty choose the [file] under brackets.
-- Inserting `=` choose `g:wheel_config.storage.session.name`.
+- Inserting the special value `=` choose `g:wheel_config.storage.session.name`.
 
 ## Save session in file
 
@@ -181,7 +181,7 @@ The plugin will ask you the file name.
 
 - File completion in `g:wheel_config.storage.wheel.folder` is available.
 - Leaving empty choose the [file] under brackets.
-- Inserting `=` choose `g:wheel_config.storage.session.name`.
+- Inserting the special value `=` choose `g:wheel_config.storage.session.name`.
 
 # Dedicated buffers
 
