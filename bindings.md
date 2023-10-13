@@ -756,6 +756,8 @@ vmap <silent> <d-n>       <plug>(wheel-dedibuf-narrow)
 " yank ring
 nmap <silent> <c-p>       <plug>(wheel-prompt-yank-plain-linewise-before)
 nmap <silent> <c-n>       <plug>(wheel-prompt-yank-plain-linewise-after)
+nmap <silent> g<c-p>      <plug>(wheel-prompt-yank-plain-charwise-before)
+nmap <silent> g<c-n>      <plug>(wheel-prompt-yank-plain-charwise-after)
 nmap <silent> <d-y>       <plug>(wheel-dedibuf-yank-plain)
 nmap <silent> <d-p>       <plug>(wheel-dedibuf-yank-list)
 
