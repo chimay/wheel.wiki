@@ -120,9 +120,9 @@ Find closest location in wheel matching current file & cursor
 	Go to older location in same torus
 ```
 
-# Alternate
+## Alternate
 
-```vim`
+```vim
 :Wheel alternate-anywhere
 	Alternate two last locations in history
 
