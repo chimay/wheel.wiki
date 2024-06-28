@@ -64,6 +64,15 @@ leave a buffer, you can also use the classic BufLeave event :
 autocmd BufLeave * call wheel#vortex#update()
 ```
 
+# Auto update alternate window
+
+If you wish to use the generalized alternate window command, for all windows
+in all tabs :
+
+```vim`
+autocmd BufLeave * call wheel#caduceus#update_window()
+````
+
 # Before jump
 
 It is possible to update automatically your locations before each jump to
