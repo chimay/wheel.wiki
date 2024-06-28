@@ -6,6 +6,7 @@
 * [Wheel status](#wheel-status)
 * [Straight navigation](#straight-navigation)
   * [History](#history)
+  * [Alternate](#alternate)
 * [Prompt](#prompt)
 * [Read and write](#read-and-write)
   * [Load wheel from file](#load-wheel-from-file)
