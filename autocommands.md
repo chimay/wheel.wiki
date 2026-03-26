@@ -160,7 +160,7 @@ You can launch the follow routine manually with `<M-w><M-$>` by default.
 ## Edit & add
 
 If you want to edit a file and add it to the current group (circle),
-you can use `<plug>(wheel-add-file)`. It is bound to `<M-w>+f` by default.
+you can use `<plug>(wheel-add-file)`. It is bound to `<M-w>af` by default.
 
 To edit and add a buffer, you can use `<plug>(wheel-add-buffer)`, bound to
 `<M-w>+b` by default.

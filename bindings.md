@@ -103,6 +103,7 @@ trigger all sort of actions on the Wheel. See the
 
 | Prefix + | With default prefix | Action                  |
 | -------- | ------------------- | ----------------------- |
+| ?        | `<M-w>?`            | List of mappings        |
 | `<M-m>`  | `<M-w><M-m>`        | Main menu               |
 | `=`      | `<M-w>=`            | Meta menu               |
 
